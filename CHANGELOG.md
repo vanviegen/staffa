@@ -3,6 +3,7 @@
 ## 0.23.3
 
 - Pressing a tooltip's anchor (a button, a nav row) hides its tip at once, and it stays hidden until the pointer leaves and comes back, as native tooltips do.
+- Fixed: an auto-growing `S.textarea` cut off text set from code or while hidden, until edited.
 
 ## 0.23.2
 

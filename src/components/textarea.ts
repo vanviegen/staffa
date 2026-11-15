@@ -98,7 +98,16 @@ export function textarea(opts: TextareaOptions = {}): void {
 				applyControlAttrs(opts, id, isInvalid, opts.bind);
 			}) as HTMLTextAreaElement;
 
-			if (grow) requestAnimationFrame(() => fitToContent(el));
+			if (grow) {
+				// Typing aside, refit when the text is set from code (a value loaded
+				// after drawing, a box cleared after sending), and when the box is
+				// shown or changes width, which rewraps the text.
+				A(() => {
+					opts.bind?.value;
+					requestAnimationFrame(() => fitToContent(el));
+				});
+				new ResizeObserver(() => fitToContent(el)).observe(el);
+			}
 		});
 	});
 }
