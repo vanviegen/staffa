@@ -25,7 +25,7 @@
             "height": 43
           },
           "source": "tests/demo.spec.ts:414",
-          "duration": 228
+          "duration": 231
         },
         {
           "type": "describe",
@@ -42,7 +42,7 @@
             "height": 37
           },
           "source": "tests/demo.spec.ts:417",
-          "duration": 195
+          "duration": 200
         }
       ]
     },
@@ -63,7 +63,7 @@
             "height": 24
           },
           "source": "tests/demo.spec.ts:418",
-          "duration": 173
+          "duration": 168
         },
         {
           "type": "action",
@@ -75,7 +75,7 @@
             "height": 37
           },
           "source": "tests/demo.spec.ts:419",
-          "duration": 204
+          "duration": 197
         }
       ]
     },
@@ -96,7 +96,7 @@
             "height": 24
           },
           "source": "tests/demo.spec.ts:420",
-          "duration": 208
+          "duration": 197
         },
         {
           "type": "describe",
@@ -113,7 +113,7 @@
             "height": 18
           },
           "source": "tests/demo.spec.ts:426",
-          "duration": 209
+          "duration": 205
         }
       ]
     },
@@ -134,7 +134,7 @@
             "height": 18
           },
           "source": "tests/demo.spec.ts:427",
-          "duration": 267
+          "duration": 266
         }
       ]
     },
@@ -149,7 +149,7 @@
           "type": "assert",
           "message": "expect count 0 (locator('.s-toast'))",
           "source": "tests/demo.spec.ts:428",
-          "duration": 3005
+          "duration": 2955
         },
         {
           "type": "describe",
@@ -166,7 +166,7 @@
             "height": 37
           },
           "source": "tests/demo.spec.ts:431",
-          "duration": 238
+          "duration": 182
         }
       ]
     },
@@ -187,7 +187,69 @@
             "height": 29
           },
           "source": "tests/demo.spec.ts:432",
-          "duration": 211
+          "duration": 165
+        },
+        {
+          "type": "describe",
+          "message": "Pressing the anchor dismisses its tip until the pointer leaves",
+          "source": "tests/demo.spec.ts:434"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 663,
+            "y": 411,
+            "width": 90,
+            "height": 37
+          },
+          "source": "tests/demo.spec.ts:435",
+          "duration": 194
+        }
+      ]
+    },
+    {
+      "image": "a542feeac49696b8",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect count 0 (locator('.s-tt-tip'))",
+          "source": "tests/demo.spec.ts:436",
+          "duration": 2137
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 300ms",
+          "source": "tests/demo.spec.ts:437",
+          "duration": 427
+        },
+        {
+          "type": "assert",
+          "message": "expect count 0 (locator('.s-tt-tip'))",
+          "source": "tests/demo.spec.ts:438",
+          "duration": 2124
+        },
+        {
+          "type": "action",
+          "message": "hover",
+          "box": {
+            "x": 663,
+            "y": 411,
+            "width": 90,
+            "height": 37
+          },
+          "source": "tests/demo.spec.ts:439",
+          "duration": 183
+        },
+        {
+          "type": "assert",
+          "message": "expect count 0 (locator('.s-tt-tip'))",
+          "source": "tests/demo.spec.ts:440",
+          "duration": 2121
         }
       ]
     },
@@ -201,7 +263,7 @@
         {
           "type": "describe",
           "message": "A button's own `tooltip` option, with its key after it",
-          "source": "tests/demo.spec.ts:439"
+          "source": "tests/demo.spec.ts:446"
         },
         {
           "type": "action",
@@ -212,8 +274,8 @@
             "width": 87,
             "height": 37
           },
-          "source": "tests/demo.spec.ts:440",
-          "duration": 192
+          "source": "tests/demo.spec.ts:447",
+          "duration": 189
         }
       ]
     },
@@ -233,8 +295,8 @@
             "width": 191,
             "height": 29
           },
-          "source": "tests/demo.spec.ts:441",
-          "duration": 185
+          "source": "tests/demo.spec.ts:448",
+          "duration": 155
         }
       ]
     },
@@ -248,7 +310,7 @@
         {
           "type": "describe",
           "message": "A disabled button gets to say why: no hover events natively, so it is aria-disabled",
-          "source": "tests/demo.spec.ts:445"
+          "source": "tests/demo.spec.ts:452"
         },
         {
           "type": "assert",
@@ -259,8 +321,8 @@
             "width": 86,
             "height": 35
           },
-          "source": "tests/demo.spec.ts:447",
-          "duration": 181
+          "source": "tests/demo.spec.ts:454",
+          "duration": 156
         },
         {
           "type": "action",
@@ -271,8 +333,8 @@
             "width": 86,
             "height": 35
           },
-          "source": "tests/demo.spec.ts:448",
-          "duration": 206
+          "source": "tests/demo.spec.ts:455",
+          "duration": 182
         }
       ]
     },
@@ -292,8 +354,8 @@
             "width": 182,
             "height": 29
           },
-          "source": "tests/demo.spec.ts:449",
-          "duration": 176
+          "source": "tests/demo.spec.ts:456",
+          "duration": 170
         }
       ]
     },
@@ -307,7 +369,7 @@
         {
           "type": "describe",
           "message": "An icon button's string tooltip names it for screen readers too",
-          "source": "tests/demo.spec.ts:453"
+          "source": "tests/demo.spec.ts:460"
         },
         {
           "type": "action",
@@ -318,8 +380,8 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:454",
-          "duration": 200
+          "source": "tests/demo.spec.ts:461",
+          "duration": 188
         }
       ]
     },
@@ -339,8 +401,8 @@
             "width": 54,
             "height": 29
           },
-          "source": "tests/demo.spec.ts:455",
-          "duration": 167
+          "source": "tests/demo.spec.ts:462",
+          "duration": 163
         }
       ]
     },
@@ -360,8 +422,8 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:461",
-          "duration": 203
+          "source": "tests/demo.spec.ts:468",
+          "duration": 193
         }
       ]
     },
@@ -375,14 +437,14 @@
         {
           "type": "wait",
           "message": "waitForTimeout 300ms",
-          "source": "tests/demo.spec.ts:462",
-          "duration": 445
+          "source": "tests/demo.spec.ts:469",
+          "duration": 446
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-tt-tip'))",
-          "source": "tests/demo.spec.ts:463",
-          "duration": 2132
+          "source": "tests/demo.spec.ts:470",
+          "duration": 2137
         }
       ]
     },
@@ -396,7 +458,7 @@
         {
           "type": "describe",
           "message": "A nav row's tooltip tells its key too, under its own tip",
-          "source": "tests/demo.spec.ts:466"
+          "source": "tests/demo.spec.ts:473"
         },
         {
           "type": "action",
@@ -407,7 +469,7 @@
             "width": 164,
             "height": 45
           },
-          "source": "tests/demo.spec.ts:467",
+          "source": "tests/demo.spec.ts:474",
           "duration": 199
         }
       ]
@@ -428,8 +490,8 @@
             "width": 233,
             "height": 59
           },
-          "source": "tests/demo.spec.ts:469",
-          "duration": 163
+          "source": "tests/demo.spec.ts:476",
+          "duration": 159
         },
         {
           "type": "assert",
@@ -440,8 +502,8 @@
             "width": 31,
             "height": 14
           },
-          "source": "tests/demo.spec.ts:471",
-          "duration": 169
+          "source": "tests/demo.spec.ts:478",
+          "duration": 176
         },
         {
           "type": "assert",
@@ -452,8 +514,8 @@
             "width": 213,
             "height": 1
           },
-          "source": "tests/demo.spec.ts:472",
-          "duration": 157
+          "source": "tests/demo.spec.ts:479",
+          "duration": 165
         }
       ]
     },
@@ -467,7 +529,7 @@
         {
           "type": "describe",
           "message": "Open the Actions menu, pick an item",
-          "source": "tests/demo.spec.ts:478"
+          "source": "tests/demo.spec.ts:485"
         },
         {
           "type": "action",
@@ -478,8 +540,8 @@
             "width": 117,
             "height": 40
           },
-          "source": "tests/demo.spec.ts:479",
-          "duration": 192
+          "source": "tests/demo.spec.ts:486",
+          "duration": 207
         }
       ]
     },
@@ -499,8 +561,8 @@
             "width": 39,
             "height": 13
           },
-          "source": "tests/demo.spec.ts:481",
-          "duration": 179
+          "source": "tests/demo.spec.ts:488",
+          "duration": 163
         },
         {
           "type": "action",
@@ -511,8 +573,8 @@
             "width": 168,
             "height": 36
           },
-          "source": "tests/demo.spec.ts:482",
-          "duration": 222
+          "source": "tests/demo.spec.ts:489",
+          "duration": 206
         }
       ]
     },
@@ -532,8 +594,8 @@
             "width": 324,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:483",
-          "duration": 258
+          "source": "tests/demo.spec.ts:490",
+          "duration": 255
         }
       ]
     },
@@ -547,7 +609,7 @@
         {
           "type": "describe",
           "message": "The same rows answer their keys with the menu shut",
-          "source": "tests/demo.spec.ts:485"
+          "source": "tests/demo.spec.ts:492"
         },
         {
           "type": "check",
@@ -558,8 +620,8 @@
             "width": 322,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:487",
-          "duration": 211
+          "source": "tests/demo.spec.ts:494",
+          "duration": 177
         }
       ]
     },
@@ -579,8 +641,8 @@
             "width": 324,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:489",
-          "duration": 228
+          "source": "tests/demo.spec.ts:496",
+          "duration": 195
         }
       ]
     },
@@ -594,7 +656,7 @@
         {
           "type": "describe",
           "message": "So does a context menu's, without the right-click that shows it",
-          "source": "tests/demo.spec.ts:491"
+          "source": "tests/demo.spec.ts:498"
         },
         {
           "type": "check",
@@ -605,13 +667,13 @@
             "width": 322,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:493",
-          "duration": 214
+          "source": "tests/demo.spec.ts:500",
+          "duration": 202
         },
         {
           "type": "describe",
           "message": "Right-click the box for its context menu",
-          "source": "tests/demo.spec.ts:495"
+          "source": "tests/demo.spec.ts:502"
         },
         {
           "type": "action",
@@ -622,8 +684,8 @@
             "width": 1008,
             "height": 61
           },
-          "source": "tests/demo.spec.ts:496",
-          "duration": 224
+          "source": "tests/demo.spec.ts:503",
+          "duration": 197
         }
       ]
     },
@@ -643,8 +705,8 @@
             "width": 149,
             "height": 36
           },
-          "source": "tests/demo.spec.ts:497",
-          "duration": 229
+          "source": "tests/demo.spec.ts:504",
+          "duration": 245
         }
       ]
     },
@@ -664,8 +726,8 @@
             "width": 324,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:498",
-          "duration": 268
+          "source": "tests/demo.spec.ts:505",
+          "duration": 266
         }
       ]
     },
@@ -679,7 +741,7 @@
         {
           "type": "page",
           "message": "reload",
-          "source": "tests/demo.spec.ts:504"
+          "source": "tests/demo.spec.ts:511"
         },
         {
           "type": "check",
@@ -690,13 +752,13 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:505",
-          "duration": 222
+          "source": "tests/demo.spec.ts:512",
+          "duration": 212
         },
         {
           "type": "describe",
           "message": "Run the alert(), confirm() and prompt() shortcuts",
-          "source": "tests/demo.spec.ts:507"
+          "source": "tests/demo.spec.ts:514"
         },
         {
           "type": "action",
@@ -707,8 +769,8 @@
             "width": 76,
             "height": 35
           },
-          "source": "tests/demo.spec.ts:508",
-          "duration": 188
+          "source": "tests/demo.spec.ts:515",
+          "duration": 201
         }
       ]
     },
@@ -728,8 +790,8 @@
             "width": 283,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:509",
-          "duration": 224
+          "source": "tests/demo.spec.ts:516",
+          "duration": 206
         },
         {
           "type": "assert",
@@ -740,8 +802,8 @@
             "width": 320,
             "height": 157
           },
-          "source": "tests/demo.spec.ts:511",
-          "duration": 161
+          "source": "tests/demo.spec.ts:518",
+          "duration": 156
         },
         {
           "type": "assert",
@@ -752,8 +814,8 @@
             "width": 320,
             "height": 157
           },
-          "source": "tests/demo.spec.ts:512",
-          "duration": 159
+          "source": "tests/demo.spec.ts:519",
+          "duration": 161
         },
         {
           "type": "action",
@@ -764,8 +826,8 @@
             "width": 56,
             "height": 35
           },
-          "source": "tests/demo.spec.ts:513",
-          "duration": 186
+          "source": "tests/demo.spec.ts:520",
+          "duration": 182
         }
       ]
     },
@@ -785,8 +847,8 @@
             "width": 99,
             "height": 37
           },
-          "source": "tests/demo.spec.ts:519",
-          "duration": 253
+          "source": "tests/demo.spec.ts:526",
+          "duration": 239
         }
       ]
     },
@@ -806,8 +868,8 @@
             "width": 283,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:520",
-          "duration": 208
+          "source": "tests/demo.spec.ts:527",
+          "duration": 207
         },
         {
           "type": "action",
@@ -818,8 +880,8 @@
             "width": 56,
             "height": 37
           },
-          "source": "tests/demo.spec.ts:521",
-          "duration": 196
+          "source": "tests/demo.spec.ts:528",
+          "duration": 186
         }
       ]
     },
@@ -839,8 +901,8 @@
             "width": 118,
             "height": 25
           },
-          "source": "tests/demo.spec.ts:522",
-          "duration": 234
+          "source": "tests/demo.spec.ts:529",
+          "duration": 213
         },
         {
           "type": "action",
@@ -851,8 +913,8 @@
             "width": 96,
             "height": 37
           },
-          "source": "tests/demo.spec.ts:525",
-          "duration": 212
+          "source": "tests/demo.spec.ts:532",
+          "duration": 193
         }
       ]
     },
@@ -872,8 +934,8 @@
             "width": 283,
             "height": 44
           },
-          "source": "tests/demo.spec.ts:526",
-          "duration": 278
+          "source": "tests/demo.spec.ts:533",
+          "duration": 277
         }
       ]
     },
@@ -893,8 +955,8 @@
             "width": 283,
             "height": 44
           },
-          "source": "tests/demo.spec.ts:531",
-          "duration": 164
+          "source": "tests/demo.spec.ts:538",
+          "duration": 185
         },
         {
           "type": "action",
@@ -905,8 +967,8 @@
             "width": 56,
             "height": 37
           },
-          "source": "tests/demo.spec.ts:532",
-          "duration": 192
+          "source": "tests/demo.spec.ts:539",
+          "duration": 183
         }
       ]
     },
@@ -926,8 +988,8 @@
             "width": 132,
             "height": 25
           },
-          "source": "tests/demo.spec.ts:533",
-          "duration": 226
+          "source": "tests/demo.spec.ts:540",
+          "duration": 210
         }
       ]
     },
@@ -941,7 +1003,7 @@
         {
           "type": "describe",
           "message": "Stack a dialog inside a dialog; Escape peels them inside-out",
-          "source": "tests/demo.spec.ts:535"
+          "source": "tests/demo.spec.ts:542"
         },
         {
           "type": "action",
@@ -952,8 +1014,8 @@
             "width": 142,
             "height": 37
           },
-          "source": "tests/demo.spec.ts:536",
-          "duration": 220
+          "source": "tests/demo.spec.ts:543",
+          "duration": 208
         }
       ]
     },
@@ -973,8 +1035,8 @@
             "width": 315,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:537",
-          "duration": 209
+          "source": "tests/demo.spec.ts:544",
+          "duration": 208
         }
       ]
     },
@@ -988,13 +1050,13 @@
         {
           "type": "describe",
           "message": "? over a modal lists only what works right now",
-          "source": "tests/demo.spec.ts:542"
+          "source": "tests/demo.spec.ts:549"
         },
         {
           "type": "assert",
           "message": "expect text /Close this dialog/, /Open secondary/, /This overview/ (locator('.s-keyhelp > div'))",
-          "source": "tests/demo.spec.ts:546",
-          "duration": 151
+          "source": "tests/demo.spec.ts:553",
+          "duration": 145
         }
       ]
     },
@@ -1008,7 +1070,7 @@
         {
           "type": "describe",
           "message": "A key pressed on the open overview closes it and still lands",
-          "source": "tests/demo.spec.ts:548"
+          "source": "tests/demo.spec.ts:555"
         },
         {
           "type": "check",
@@ -1019,8 +1081,8 @@
             "width": 283,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:551",
-          "duration": 161
+          "source": "tests/demo.spec.ts:558",
+          "duration": 151
         },
         {
           "type": "assert",
@@ -1031,8 +1093,8 @@
             "width": 283,
             "height": 35
           },
-          "source": "tests/demo.spec.ts:559",
-          "duration": 163
+          "source": "tests/demo.spec.ts:566",
+          "duration": 151
         }
       ]
     },
@@ -1052,8 +1114,8 @@
             "width": 352,
             "height": 295
           },
-          "source": "tests/demo.spec.ts:563",
-          "duration": 182
+          "source": "tests/demo.spec.ts:570",
+          "duration": 166
         }
       ]
     },
@@ -1067,7 +1129,7 @@
         {
           "type": "describe",
           "message": "An autocomplete in a dialog: its list hangs outside, over the dialog's edge",
-          "source": "tests/demo.spec.ts:568"
+          "source": "tests/demo.spec.ts:575"
         },
         {
           "type": "action",
@@ -1078,8 +1140,8 @@
             "width": 209,
             "height": 37
           },
-          "source": "tests/demo.spec.ts:569",
-          "duration": 188
+          "source": "tests/demo.spec.ts:576",
+          "duration": 181
         }
       ]
     },
@@ -1099,8 +1161,8 @@
             "width": 268,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:572",
-          "duration": 267
+          "source": "tests/demo.spec.ts:579",
+          "duration": 264
         }
       ]
     },
@@ -1120,8 +1182,8 @@
             "width": 283,
             "height": 126
           },
-          "source": "tests/demo.spec.ts:574",
-          "duration": 167
+          "source": "tests/demo.spec.ts:581",
+          "duration": 157
         },
         {
           "type": "action",
@@ -1132,8 +1194,8 @@
             "width": 272,
             "height": 38
           },
-          "source": "tests/demo.spec.ts:579",
-          "duration": 193
+          "source": "tests/demo.spec.ts:586",
+          "duration": 172
         }
       ]
     },
@@ -1153,13 +1215,13 @@
             "width": 268,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:580",
-          "duration": 216
+          "source": "tests/demo.spec.ts:587",
+          "duration": 198
         },
         {
           "type": "describe",
           "message": "Arrowing down the list scrolls the highlighted row into view",
-          "source": "tests/demo.spec.ts:582"
+          "source": "tests/demo.spec.ts:589"
         },
         {
           "type": "action",
@@ -1170,8 +1232,8 @@
             "width": 268,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:583",
-          "duration": 179
+          "source": "tests/demo.spec.ts:590",
+          "duration": 182
         }
       ]
     },
@@ -1191,7 +1253,7 @@
             "width": 72,
             "height": 35
           },
-          "source": "tests/demo.spec.ts:591",
+          "source": "tests/demo.spec.ts:598",
           "duration": 187
         }
       ]
@@ -1206,13 +1268,13 @@
         {
           "type": "describe",
           "message": "The inline menu's branches stay folded until something under them is current",
-          "source": "tests/demo.spec.ts:594"
+          "source": "tests/demo.spec.ts:601"
         },
         {
           "type": "assert",
           "message": "expect hidden (locator('.s-menu-inline').getByRole('link', { name: 'Apple' }))",
-          "source": "tests/demo.spec.ts:598",
-          "duration": 2237
+          "source": "tests/demo.spec.ts:605",
+          "duration": 2193
         }
       ]
     },
@@ -1226,7 +1288,7 @@
         {
           "type": "describe",
           "message": "Lemon's key picks it from two folds down, unfolding the branches above it",
-          "source": "tests/demo.spec.ts:600"
+          "source": "tests/demo.spec.ts:607"
         },
         {
           "type": "assert",
@@ -1237,13 +1299,13 @@
             "width": 221,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:603",
-          "duration": 224
+          "source": "tests/demo.spec.ts:610",
+          "duration": 168
         },
         {
           "type": "describe",
           "message": "Click the Fruit branch: it selects its first leaf, which unfolds it",
-          "source": "tests/demo.spec.ts:605"
+          "source": "tests/demo.spec.ts:612"
         },
         {
           "type": "action",
@@ -1254,8 +1316,8 @@
             "width": 256,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:606",
-          "duration": 222
+          "source": "tests/demo.spec.ts:613",
+          "duration": 190
         }
       ]
     },
@@ -1275,8 +1337,8 @@
             "width": 1008,
             "height": 22
           },
-          "source": "tests/demo.spec.ts:608",
-          "duration": 204
+          "source": "tests/demo.spec.ts:615",
+          "duration": 165
         },
         {
           "type": "assert",
@@ -1287,13 +1349,13 @@
             "width": 238,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:609",
-          "duration": 159
+          "source": "tests/demo.spec.ts:616",
+          "duration": 142
         },
         {
           "type": "describe",
           "message": "Pick under Vegetables: the Fruit branch folds back up",
-          "source": "tests/demo.spec.ts:611"
+          "source": "tests/demo.spec.ts:618"
         },
         {
           "type": "action",
@@ -1304,8 +1366,8 @@
             "width": 256,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:612",
-          "duration": 172
+          "source": "tests/demo.spec.ts:619",
+          "duration": 184
         }
       ]
     },
@@ -1325,14 +1387,14 @@
             "width": 1008,
             "height": 22
           },
-          "source": "tests/demo.spec.ts:613",
-          "duration": 160
+          "source": "tests/demo.spec.ts:620",
+          "duration": 156
         },
         {
           "type": "assert",
           "message": "expect hidden (locator('.s-menu-inline').getByRole('link', { name: 'Apple' }))",
-          "source": "tests/demo.spec.ts:614",
-          "duration": 2169
+          "source": "tests/demo.spec.ts:621",
+          "duration": 2119
         },
         {
           "type": "assert",
@@ -1343,13 +1405,13 @@
             "width": 238,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:615",
-          "duration": 212
+          "source": "tests/demo.spec.ts:622",
+          "duration": 166
         },
         {
           "type": "describe",
           "message": "Unfold Fruit again, then nested Citrus: both levels stay unfolded",
-          "source": "tests/demo.spec.ts:617"
+          "source": "tests/demo.spec.ts:624"
         },
         {
           "type": "action",
@@ -1360,8 +1422,8 @@
             "width": 256,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:618",
-          "duration": 232
+          "source": "tests/demo.spec.ts:625",
+          "duration": 218
         }
       ]
     },
@@ -1381,8 +1443,8 @@
             "width": 238,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:619",
-          "duration": 262
+          "source": "tests/demo.spec.ts:626",
+          "duration": 221
         }
       ]
     },
@@ -1402,8 +1464,8 @@
             "width": 1008,
             "height": 22
           },
-          "source": "tests/demo.spec.ts:620",
-          "duration": 268
+          "source": "tests/demo.spec.ts:627",
+          "duration": 221
         },
         {
           "type": "assert",
@@ -1414,8 +1476,8 @@
             "width": 221,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:621",
-          "duration": 179
+          "source": "tests/demo.spec.ts:628",
+          "duration": 152
         },
         {
           "type": "assert",
@@ -1426,13 +1488,13 @@
             "width": 238,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:622",
-          "duration": 181
+          "source": "tests/demo.spec.ts:629",
+          "duration": 157
         },
         {
           "type": "describe",
           "message": "An inline row's key is told in a tooltip, not beside its label",
-          "source": "tests/demo.spec.ts:624"
+          "source": "tests/demo.spec.ts:631"
         },
         {
           "type": "action",
@@ -1443,8 +1505,8 @@
             "width": 221,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:625",
-          "duration": 201
+          "source": "tests/demo.spec.ts:632",
+          "duration": 179
         }
       ]
     },
@@ -1464,8 +1526,8 @@
             "width": 25,
             "height": 29
           },
-          "source": "tests/demo.spec.ts:626",
-          "duration": 160
+          "source": "tests/demo.spec.ts:633",
+          "duration": 154
         }
       ]
     },
@@ -1479,12 +1541,12 @@
         {
           "type": "describe",
           "message": "Pin the Overlays page, so navigating elsewhere parks it — alive",
-          "source": "tests/demo.spec.ts:630"
+          "source": "tests/demo.spec.ts:637"
         },
         {
           "type": "page",
           "message": "setViewportSize 480×800",
-          "source": "tests/demo.spec.ts:632"
+          "source": "tests/demo.spec.ts:639"
         },
         {
           "type": "action",
@@ -1495,8 +1557,8 @@
             "width": 50,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:633",
-          "duration": 189
+          "source": "tests/demo.spec.ts:640",
+          "duration": 181
         }
       ]
     },
@@ -1516,8 +1578,8 @@
             "width": 149,
             "height": 36
           },
-          "source": "tests/demo.spec.ts:634",
-          "duration": 171
+          "source": "tests/demo.spec.ts:641",
+          "duration": 169
         }
       ]
     },
@@ -1531,7 +1593,7 @@
         {
           "type": "describe",
           "message": "Navigate to Surfaces through the phone nav",
-          "source": "tests/demo.spec.ts:636"
+          "source": "tests/demo.spec.ts:643"
         },
         {
           "type": "action",
@@ -1542,8 +1604,8 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:637",
-          "duration": 219
+          "source": "tests/demo.spec.ts:644",
+          "duration": 218
         }
       ]
     },
@@ -1563,8 +1625,8 @@
             "width": 462,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:641",
-          "duration": 155
+          "source": "tests/demo.spec.ts:648",
+          "duration": 159
         }
       ]
     },
@@ -1584,8 +1646,8 @@
             "width": 445,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:642",
-          "duration": 164
+          "source": "tests/demo.spec.ts:649",
+          "duration": 158
         }
       ]
     },
@@ -1599,7 +1661,7 @@
         {
           "type": "describe",
           "message": "No page in the tree is current now — the folds must stay as they were",
-          "source": "tests/demo.spec.ts:645"
+          "source": "tests/demo.spec.ts:652"
         },
         {
           "type": "assert",
@@ -1610,8 +1672,8 @@
             "width": 256,
             "height": 214
           },
-          "source": "tests/demo.spec.ts:646",
-          "duration": 192
+          "source": "tests/demo.spec.ts:653",
+          "duration": 179
         },
         {
           "type": "assert",
@@ -1622,8 +1684,8 @@
             "width": 238,
             "height": 105
           },
-          "source": "tests/demo.spec.ts:647",
-          "duration": 121
+          "source": "tests/demo.spec.ts:654",
+          "duration": 113
         },
         {
           "type": "assert",
@@ -1634,8 +1696,8 @@
             "width": 256,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:648",
-          "duration": 137
+          "source": "tests/demo.spec.ts:655",
+          "duration": 142
         }
       ]
     }

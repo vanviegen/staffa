@@ -13,18 +13,12 @@
         {
           "type": "page",
           "message": "setViewportSize 1280×900",
-          "source": "tests/demo.spec.ts:773"
-        },
-        {
-          "type": "console",
-          "consoleType": "debug",
-          "message": "Aberdeen queue took 15ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "source": "tests/demo.spec.ts:780"
         },
         {
           "type": "page",
           "message": "goto ./panels",
-          "source": "tests/demo.spec.ts:774"
+          "source": "tests/demo.spec.ts:781"
         },
         {
           "type": "check",
@@ -35,19 +29,19 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:775",
-          "duration": 257
+          "source": "tests/demo.spec.ts:782",
+          "duration": 196
         },
         {
           "type": "describe",
           "message": "A lone actions-less page: the bar is all the app's, and no strip is drawn",
-          "source": "tests/demo.spec.ts:799"
+          "source": "tests/demo.spec.ts:806"
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-panel-actions'))",
-          "source": "tests/demo.spec.ts:800",
-          "duration": 2182
+          "source": "tests/demo.spec.ts:807",
+          "duration": 2147
         },
         {
           "type": "assert",
@@ -58,8 +52,8 @@
             "width": 24,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:801",
-          "duration": 164
+          "source": "tests/demo.spec.ts:808",
+          "duration": 189
         },
         {
           "type": "assert",
@@ -70,8 +64,8 @@
             "width": 45,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:802",
-          "duration": 166
+          "source": "tests/demo.spec.ts:809",
+          "duration": 177
         },
         {
           "type": "assert",
@@ -82,8 +76,8 @@
             "width": 164,
             "height": 45
           },
-          "source": "tests/demo.spec.ts:806",
-          "duration": 170
+          "source": "tests/demo.spec.ts:813",
+          "duration": 180
         },
         {
           "type": "assert",
@@ -94,14 +88,14 @@
             "width": 153,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:807",
-          "duration": 166
+          "source": "tests/demo.spec.ts:814",
+          "duration": 168
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:808",
-          "duration": 2177
+          "source": "tests/demo.spec.ts:815",
+          "duration": 2148
         }
       ]
     },
@@ -118,7 +112,7 @@
         {
           "type": "describe",
           "message": "Push a page with actions: its column gets a quiet strip, and the stack takes the bar's line",
-          "source": "tests/demo.spec.ts:812"
+          "source": "tests/demo.spec.ts:819"
         },
         {
           "type": "action",
@@ -130,7 +124,7 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 230
+          "duration": 212
         }
       ]
     },
@@ -150,8 +144,8 @@
             "width": 540,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:814",
-          "duration": 252
+          "source": "tests/demo.spec.ts:821",
+          "duration": 235
         },
         {
           "type": "assert",
@@ -162,8 +156,8 @@
             "width": 540,
             "height": 50
           },
-          "source": "tests/demo.spec.ts:816",
-          "duration": 183
+          "source": "tests/demo.spec.ts:823",
+          "duration": 157
         },
         {
           "type": "assert",
@@ -174,8 +168,8 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:817",
-          "duration": 180
+          "source": "tests/demo.spec.ts:824",
+          "duration": 149
         },
         {
           "type": "assert",
@@ -186,8 +180,8 @@
             "width": 540,
             "height": 50
           },
-          "source": "tests/demo.spec.ts:819",
-          "duration": 184
+          "source": "tests/demo.spec.ts:826",
+          "duration": 150
         },
         {
           "type": "assert",
@@ -198,20 +192,20 @@
             "width": 45,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:821",
-          "duration": 188
+          "source": "tests/demo.spec.ts:828",
+          "duration": 149
         },
         {
           "type": "assert",
           "message": "expect text \"Panels\", \"Small A\" (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:822",
-          "duration": 160
+          "source": "tests/demo.spec.ts:829",
+          "duration": 136
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('header .s-subtitle'))",
-          "source": "tests/demo.spec.ts:823",
-          "duration": 2158
+          "source": "tests/demo.spec.ts:830",
+          "duration": 2116
         }
       ]
     },
@@ -228,7 +222,7 @@
         {
           "type": "describe",
           "message": "Push B: the two smalls pair up and tile the area exactly",
-          "source": "tests/demo.spec.ts:828"
+          "source": "tests/demo.spec.ts:835"
         },
         {
           "type": "action",
@@ -240,7 +234,7 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 212
+          "duration": 192
         }
       ]
     },
@@ -260,20 +254,20 @@
             "width": 540,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:830",
-          "duration": 250
+          "source": "tests/demo.spec.ts:837",
+          "duration": 225
         },
         {
           "type": "assert",
           "message": "expect count 3 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:831",
-          "duration": 167
+          "source": "tests/demo.spec.ts:838",
+          "duration": 123
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing):not([inert])'))",
-          "source": "tests/demo.spec.ts:832",
-          "duration": 158
+          "source": "tests/demo.spec.ts:839",
+          "duration": 137
         },
         {
           "type": "assert",
@@ -284,26 +278,26 @@
             "width": 503,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:836",
-          "duration": 193
+          "source": "tests/demo.spec.ts:843",
+          "duration": 154
         },
         {
           "type": "assert",
           "message": "expect text \"Panels\", \"Small A\", \"Small B\" (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:837",
-          "duration": 178
+          "source": "tests/demo.spec.ts:844",
+          "duration": 132
         },
         {
           "type": "assert",
           "message": "expect text \"Small A\", \"Small B\" (locator('.s-crumb.s-crumb-on'))",
-          "source": "tests/demo.spec.ts:838",
-          "duration": 149
+          "source": "tests/demo.spec.ts:845",
+          "duration": 131
         },
         {
           "type": "assert",
           "message": "expect text \"/demo/panels\", \"/demo/panels/a\", \"/demo/panels/b ← current\" (getByTestId('stack-list').first().locator('li'))",
-          "source": "tests/demo.spec.ts:842",
-          "duration": 186
+          "source": "tests/demo.spec.ts:849",
+          "duration": 131
         }
       ]
     },
@@ -317,17 +311,17 @@
         {
           "type": "describe",
           "message": "Widen the window: the sidebar, its hairline and the content area tile it exactly",
-          "source": "tests/demo.spec.ts:846"
+          "source": "tests/demo.spec.ts:853"
         },
         {
           "type": "page",
           "message": "setViewportSize 1600×900",
-          "source": "tests/demo.spec.ts:847"
+          "source": "tests/demo.spec.ts:854"
         },
         {
           "type": "describe",
           "message": "Two quick Escapes peel two columns — and not one of those figures moves",
-          "source": "tests/demo.spec.ts:850"
+          "source": "tests/demo.spec.ts:857"
         },
         {
           "type": "assert",
@@ -338,8 +332,8 @@
             "width": 933,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:861",
-          "duration": 187
+          "source": "tests/demo.spec.ts:868",
+          "duration": 189
         },
         {
           "type": "assert",
@@ -350,14 +344,14 @@
             "width": 840,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:862",
-          "duration": 189
+          "source": "tests/demo.spec.ts:869",
+          "duration": 160
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:864",
-          "duration": 2172
+          "source": "tests/demo.spec.ts:871",
+          "duration": 2138
         },
         {
           "type": "assert",
@@ -368,8 +362,8 @@
             "width": 153,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:865",
-          "duration": 216
+          "source": "tests/demo.spec.ts:872",
+          "duration": 183
         }
       ]
     },
@@ -383,18 +377,18 @@
         {
           "type": "describe",
           "message": "A large page takes three columns; the bars are the shell's, as ever",
-          "source": "tests/demo.spec.ts:868"
+          "source": "tests/demo.spec.ts:875"
         },
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 14ms",
+          "message": "Aberdeen queue took 10ms",
           "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
         },
         {
           "type": "page",
           "message": "goto ./panels/large",
-          "source": "tests/demo.spec.ts:869"
+          "source": "tests/demo.spec.ts:876"
         },
         {
           "type": "check",
@@ -405,14 +399,14 @@
             "width": 1365,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:870",
-          "duration": 221
+          "source": "tests/demo.spec.ts:877",
+          "duration": 185
         },
         {
           "type": "screenshot",
           "message": "large-panel-fills-area",
-          "source": "tests/demo.spec.ts:876",
-          "duration": 138
+          "source": "tests/demo.spec.ts:883",
+          "duration": 102
         }
       ]
     },
@@ -426,23 +420,23 @@
         {
           "type": "describe",
           "message": "Crumbs, with room to spare: every title shows in full, however long",
-          "source": "tests/demo.spec.ts:878"
+          "source": "tests/demo.spec.ts:885"
         },
         {
           "type": "page",
           "message": "setViewportSize 1280×900",
-          "source": "tests/demo.spec.ts:881"
+          "source": "tests/demo.spec.ts:888"
         },
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 14ms",
+          "message": "Aberdeen queue took 11ms",
           "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
         },
         {
           "type": "page",
           "message": "goto ./panels/long/detail/deeper",
-          "source": "tests/demo.spec.ts:882"
+          "source": "tests/demo.spec.ts:889"
         },
         {
           "type": "check",
@@ -453,14 +447,14 @@
             "width": 160,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:883",
-          "duration": 206
+          "source": "tests/demo.spec.ts:890",
+          "duration": 166
         },
         {
           "type": "assert",
           "message": "expect count 4 (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:888",
-          "duration": 137
+          "source": "tests/demo.spec.ts:895",
+          "duration": 115
         },
         {
           "type": "assert",
@@ -471,14 +465,14 @@
             "width": 351,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:889",
-          "duration": 167
+          "source": "tests/demo.spec.ts:896",
+          "duration": 125
         },
         {
           "type": "screenshot",
           "message": "crumbs-roomy",
-          "source": "tests/demo.spec.ts:891",
-          "duration": 123
+          "source": "tests/demo.spec.ts:898",
+          "duration": 94
         }
       ]
     },
@@ -492,18 +486,18 @@
         {
           "type": "describe",
           "message": "A narrower window: the long crumbs equalise; 'Panels' keeps every character",
-          "source": "tests/demo.spec.ts:893"
+          "source": "tests/demo.spec.ts:900"
         },
         {
           "type": "page",
           "message": "setViewportSize 800×900",
-          "source": "tests/demo.spec.ts:894"
+          "source": "tests/demo.spec.ts:901"
         },
         {
           "type": "screenshot",
           "message": "crumbs-equalised",
-          "source": "tests/demo.spec.ts:899",
-          "duration": 137
+          "source": "tests/demo.spec.ts:906",
+          "duration": 103
         }
       ]
     },
@@ -517,12 +511,12 @@
         {
           "type": "describe",
           "message": "Narrower still: long crumbs bottom out at 4rem, and the strip scrolls",
-          "source": "tests/demo.spec.ts:901"
+          "source": "tests/demo.spec.ts:908"
         },
         {
           "type": "page",
           "message": "setViewportSize 360×800",
-          "source": "tests/demo.spec.ts:902"
+          "source": "tests/demo.spec.ts:909"
         },
         {
           "type": "assert",
@@ -533,14 +527,14 @@
             "width": 276,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:903",
-          "duration": 119
+          "source": "tests/demo.spec.ts:910",
+          "duration": 128
         },
         {
           "type": "screenshot",
           "message": "crumbs-floored-scrolling",
-          "source": "tests/demo.spec.ts:908",
-          "duration": 64
+          "source": "tests/demo.spec.ts:915",
+          "duration": 58
         }
       ]
     }

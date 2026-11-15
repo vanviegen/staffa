@@ -30,7 +30,6 @@ A.insertGlobalCss({
 
 // At most one tooltip at a time; the anchor is the element whose rect positions it.
 const $ttActive = A.proxy<{ opts: TooltipOptions; anchor: HTMLElement } | undefined>(undefined);
-let hideTimer: ReturnType<typeof setTimeout> | null = null;
 
 function computePos(rect: DOMRect, tipW: number, tipH: number, placement: string): { x: number; y: number } {
 	const gap = 7;
@@ -63,14 +62,6 @@ function computePos(rect: DOMRect, tipW: number, tipH: number, placement: string
 	};
 }
 
-function scheduleHide(): void {
-	if (hideTimer) clearTimeout(hideTimer);
-	hideTimer = setTimeout(() => {
-		$ttActive.value = undefined;
-		hideTimer = null;
-	}, 100);
-}
-
 // ─── Portal ──────────────────────────────────────────────────────────────────
 
 mountPortal(() => {
@@ -79,13 +70,7 @@ mountPortal(() => {
 	const { opts, anchor } = active;
 	const placement = opts.placement ?? "top";
 
-	const tipEl = A("div.s-tt-tip.s-s.neutral.shadow role=tooltip", opts.attrs, () => {
-		A("mouseenter=", () => {
-			if (hideTimer) { clearTimeout(hideTimer); hideTimer = null; }
-		});
-		A("mouseleave=", scheduleHide);
-		drawSlot(opts.tip);
-	}) as HTMLElement;
+	const tipEl = A("div.s-tt-tip.s-s.neutral.shadow role=tooltip", opts.attrs, () => drawSlot(opts.tip)) as HTMLElement;
 
 	followAnchor(anchor, (rect) => {
 		// Out of the viewport, or on a panel that slid off and went inert: nothing
@@ -124,19 +109,32 @@ mountPortal(() => {
  * ```
  */
 export function addTooltip(opts: TooltipOptions): void {
+	// Pressing the anchor dismisses its tip until the pointer leaves, as a native
+	// `title` does: whatever the press opens shouldn't sit under the tip.
+	let pressed = false;
 	const show = (e: Event) => {
-		if (hideTimer) { clearTimeout(hideTimer); hideTimer = null; }
-		$ttActive.value = { opts, anchor: e.currentTarget as HTMLElement };
+		if (!pressed) $ttActive.value = { opts, anchor: e.currentTarget as HTMLElement };
+	};
+	// Only this anchor's own tip: another one may have taken over since.
+	const hide = (e: Event) => {
+		if (A.unproxy($ttActive).value?.anchor === e.currentTarget) $ttActive.value = undefined;
 	};
 
 	A("mouseenter=", show);
-	A("mouseleave=", scheduleHide);
+	A("mouseleave=", (e: Event) => {
+		pressed = false;
+		hide(e);
+	});
+	A("pointerdown=", (e: Event) => {
+		pressed = true;
+		hide(e);
+	});
 	// Keyboard focus only: programmatic focus (a nav opening on its current row,
 	// say) would pop a tip over the very thing it describes.
 	A("focusin=", (e: Event) => {
 		if ((e.target as Element).matches?.(":focus-visible")) show(e);
 	});
-	A("focusout=", scheduleHide);
+	A("focusout=", hide);
 
 	A.clean(() => {
 		// Compare raw: the proxy's getter wraps stored objects, so `$ttActive.value.opts`

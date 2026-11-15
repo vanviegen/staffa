@@ -430,9 +430,16 @@ test("overlays: toasts, tooltips, menus, dialogs and an inline menu tree", async
 	page.describe("Show a tooltip on hover");
 	await page.getByRole("button", { name: "Rich tip" }).hover();
 	await page.getByText("in tips").waitFor();
-	// Move off and let the tooltip fully disappear before moving on: its hide is a
-	// 100 ms wall-clock timer, so otherwise it can still be lingering in the menu
-	// screenshots below (notably under load).
+
+	page.describe("Pressing the anchor dismisses its tip until the pointer leaves");
+	await page.getByRole("button", { name: "Rich tip" }).click();
+	await expect(page.locator(".s-tt-tip")).toHaveCount(0);
+	await page.waitForTimeout(300);
+	await expect(page.locator(".s-tt-tip")).toHaveCount(0);
+	await page.getByRole("button", { name: "Rich tip" }).hover({ position: { x: 4, y: 4 } });
+	await expect(page.locator(".s-tt-tip")).toHaveCount(0);
+	// Move off and let the tooltip disappear before moving on, so that it can't
+	// linger in the menu screenshots below.
 	await page.mouse.move(0, 0);
 	await page.waitForSelector(".s-tt-tip", { state: "detached" });
 

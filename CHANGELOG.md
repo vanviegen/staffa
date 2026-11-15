@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.23.3
+
+- Pressing a tooltip's anchor (a button, a nav row) hides its tip at once, and it stays hidden until the pointer leaves and comes back, as native tooltips do.
+
 ## 0.23.2
 
 - Fixed: typing in an auto-growing `S.textarea` capped by a `max-height` could scroll its text, moving the caret's line up on every keystroke, and could make the page around it jump.
