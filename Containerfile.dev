@@ -26,9 +26,8 @@ EXPOSE 8080 3847
 CMD ["sh", "-c", "npm install && npm run build && npx http-server -p 8080 -a 0.0.0.0 -c-1 -P 'http://localhost:8080/demo/index.html?'"]
 
 # Passes once the tests do (they load the demo from dist/) and the user has
-# accepted every visual change, telling the user where to find the review app
-# for as long as it runs.
-LABEL tps.test="npm install && npm run build && npx shotest test && /tps/guest-tool show-user-text 'Visual changes await your review in the **3847** tab: accept them or comment on them, then press **Apply**.' && trap '/tps/guest-tool show-user-text' EXIT && npx shotest review"
+# accepted every visual change, in the review app that ask-human points them to.
+LABEL tps.test="npm install && npm run build && npx shotest test && /tps/guest-tool ask-human 'Visual changes await your review in the [review app](http://localhost:3847): accept them or comment on them, then press **Apply**.' --service-command 'npx shotest review'"
 # Pushing is the release: GitHub Actions publishes to npm what is pushed.
 LABEL tps.deploy="git push origin HEAD:main"
 # ShoTest's result cache, shared by all tasks and the test that merging runs:
