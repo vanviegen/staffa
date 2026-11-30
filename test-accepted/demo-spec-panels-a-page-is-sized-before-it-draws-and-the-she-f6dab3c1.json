@@ -4,7 +4,7 @@
   "title": "panels: a page is sized before it draws, and the shell resizes around it",
   "steps": [
     {
-      "image": "2d512adffb75fb4f",
+      "image": "1613b5d454449cc9",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -13,18 +13,18 @@
         {
           "type": "page",
           "message": "setViewportSize 1600×900",
-          "source": "tests/demo.spec.ts:1195"
+          "source": "tests/demo.spec.ts:1211"
         },
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 13ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "message": "Aberdeen queue took 10ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./panels",
-          "source": "tests/demo.spec.ts:1196"
+          "source": "tests/demo.spec.ts:1212"
         },
         {
           "type": "check",
@@ -35,8 +35,8 @@
             "width": 896,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:1197",
-          "duration": 198
+          "source": "tests/demo.spec.ts:1213",
+          "duration": 253
         }
       ]
     },
@@ -44,7 +44,7 @@
       "gap": "Aim the navigator at Sizing & lifecycle — push, from this panel"
     },
     {
-      "image": "23eeec2ec7a14040",
+      "image": "9a90aca802062fdd",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -60,12 +60,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 151
+          "duration": 212
         }
       ]
     },
     {
-      "image": "9719adf9ead8e1b0",
+      "image": "193b580264b6d277",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -80,8 +80,8 @@
             "width": 933,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1199",
-          "duration": 171
+          "source": "tests/demo.spec.ts:1215",
+          "duration": 272
         },
         {
           "type": "assert",
@@ -92,13 +92,13 @@
             "width": 17,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:1200",
-          "duration": 142
+          "source": "tests/demo.spec.ts:1216",
+          "duration": 184
         },
         {
           "type": "describe",
           "message": "The page knew its real width while it drew, and has not been drawn a second time",
-          "source": "tests/demo.spec.ts:1212"
+          "source": "tests/demo.spec.ts:1228"
         },
         {
           "type": "check",
@@ -109,13 +109,13 @@
             "width": 31,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:1215",
-          "duration": 126
+          "source": "tests/demo.spec.ts:1231",
+          "duration": 179
         },
         {
           "type": "describe",
           "message": "Asking for a small column reflows it in place — never redrawn",
-          "source": "tests/demo.spec.ts:1217"
+          "source": "tests/demo.spec.ts:1233"
         },
         {
           "type": "action",
@@ -126,13 +126,13 @@
             "width": 52,
             "height": 26
           },
-          "source": "tests/demo.spec.ts:1219",
-          "duration": 133
+          "source": "tests/demo.spec.ts:1235",
+          "duration": 198
         }
       ]
     },
     {
-      "image": "3541be63eaa5ecbe",
+      "image": "44baa772a3b8924b",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -141,8 +141,8 @@
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing):not([inert])'))",
-          "source": "tests/demo.spec.ts:1220",
-          "duration": 178
+          "source": "tests/demo.spec.ts:1236",
+          "duration": 278
         },
         {
           "type": "assert",
@@ -153,8 +153,8 @@
             "width": 17,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:1223",
-          "duration": 176
+          "source": "tests/demo.spec.ts:1239",
+          "duration": 220
         },
         {
           "type": "check",
@@ -165,13 +165,13 @@
             "width": 31,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:1224",
-          "duration": 175
+          "source": "tests/demo.spec.ts:1240",
+          "duration": 206
         },
         {
           "type": "describe",
           "message": "Open the display settings: a slider each for the sidebar and the cap",
-          "source": "tests/demo.spec.ts:1226"
+          "source": "tests/demo.spec.ts:1242"
         },
         {
           "type": "action",
@@ -182,13 +182,13 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:1227",
-          "duration": 165
+          "source": "tests/demo.spec.ts:1243",
+          "duration": 229
         }
       ]
     },
     {
-      "image": "20935757f45dead2",
+      "image": "e5e2175772b06587",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -197,13 +197,13 @@
         {
           "type": "assert",
           "message": "expect count 2 (locator('input[type=range]'))",
-          "source": "tests/demo.spec.ts:1229",
-          "duration": 156
+          "source": "tests/demo.spec.ts:1245",
+          "duration": 204
         },
         {
           "type": "describe",
           "message": "A wider sidebar takes its room from the content area beside it",
-          "source": "tests/demo.spec.ts:1231"
+          "source": "tests/demo.spec.ts:1247"
         },
         {
           "type": "action",
@@ -214,13 +214,13 @@
             "width": 112,
             "height": 4
           },
-          "source": "tests/demo.spec.ts:1232",
-          "duration": 177
+          "source": "tests/demo.spec.ts:1248",
+          "duration": 221
         }
       ]
     },
     {
-      "image": "063d2fc4f65007c0",
+      "image": "fd1ea4353094e335",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -229,7 +229,7 @@
         {
           "type": "describe",
           "message": "Capping the shell narrows sidebar, columns and bars alike — and centres the lot",
-          "source": "tests/demo.spec.ts:1236"
+          "source": "tests/demo.spec.ts:1252"
         },
         {
           "type": "action",
@@ -240,13 +240,13 @@
             "width": 112,
             "height": 4
           },
-          "source": "tests/demo.spec.ts:1237",
-          "duration": 188
+          "source": "tests/demo.spec.ts:1253",
+          "duration": 232
         }
       ]
     },
     {
-      "image": "9e14dd4b30874436",
+      "image": "ad13efaea3ac3112",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -261,8 +261,8 @@
             "width": 31,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:1242",
-          "duration": 179
+          "source": "tests/demo.spec.ts:1258",
+          "duration": 254
         },
         {
           "type": "assert",
@@ -273,13 +273,13 @@
             "width": 17,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:1243",
-          "duration": 166
+          "source": "tests/demo.spec.ts:1259",
+          "duration": 198
         }
       ]
     },
     {
-      "image": "69958d018f95e9c6",
+      "image": "d6f4c70e072899ae",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -288,7 +288,7 @@
         {
           "type": "describe",
           "message": "Dragging the hairline beside the sidebar resizes it, the columns reflowing in place",
-          "source": "tests/demo.spec.ts:1246"
+          "source": "tests/demo.spec.ts:1262"
         },
         {
           "type": "assert",
@@ -299,13 +299,13 @@
             "width": 17,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:1254",
-          "duration": 151
+          "source": "tests/demo.spec.ts:1270",
+          "duration": 205
         }
       ]
     },
     {
-      "image": "6f35dbf63e3a41d0",
+      "image": "380f85831b024f3f",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -314,12 +314,12 @@
         {
           "type": "describe",
           "message": "Focused, the hairline takes the arrow keys too",
-          "source": "tests/demo.spec.ts:1256"
+          "source": "tests/demo.spec.ts:1272"
         },
         {
           "type": "describe",
           "message": "A nav item arriving redraws the sidebar, not the columns",
-          "source": "tests/demo.spec.ts:1261"
+          "source": "tests/demo.spec.ts:1277"
         },
         {
           "type": "action",
@@ -330,13 +330,13 @@
             "width": 18,
             "height": 18
           },
-          "source": "tests/demo.spec.ts:1264",
-          "duration": 152
+          "source": "tests/demo.spec.ts:1280",
+          "duration": 200
         }
       ]
     },
     {
-      "image": "10b4958c110073a4",
+      "image": "9a593dfa42538657",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -347,18 +347,18 @@
           "message": "expect visible",
           "box": {
             "x": 218,
-            "y": 426,
+            "y": 476,
             "width": 137,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:1265",
-          "duration": 148
+          "source": "tests/demo.spec.ts:1281",
+          "duration": 210
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1266",
-          "duration": 112
+          "source": "tests/demo.spec.ts:1282",
+          "duration": 169
         },
         {
           "type": "assert",
@@ -369,8 +369,8 @@
             "width": 17,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:1267",
-          "duration": 153
+          "source": "tests/demo.spec.ts:1283",
+          "duration": 203
         },
         {
           "type": "action",
@@ -381,13 +381,13 @@
             "width": 18,
             "height": 18
           },
-          "source": "tests/demo.spec.ts:1268",
-          "duration": 150
+          "source": "tests/demo.spec.ts:1284",
+          "duration": 203
         }
       ]
     },
     {
-      "image": "c02b0faff863221d",
+      "image": "7826a253beec9eb5",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -396,8 +396,8 @@
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-nav-panel').getByRole('link', { name: 'Scratch' }))",
-          "source": "tests/demo.spec.ts:1269",
-          "duration": 2147
+          "source": "tests/demo.spec.ts:1285",
+          "duration": 2166
         },
         {
           "type": "assert",
@@ -408,13 +408,13 @@
             "width": 17,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:1270",
-          "duration": 176
+          "source": "tests/demo.spec.ts:1286",
+          "duration": 186
         },
         {
           "type": "describe",
           "message": "Put the Scratch row back: a custom slot the shell can't see into",
-          "source": "tests/demo.spec.ts:1272"
+          "source": "tests/demo.spec.ts:1288"
         },
         {
           "type": "action",
@@ -425,8 +425,8 @@
             "width": 18,
             "height": 18
           },
-          "source": "tests/demo.spec.ts:1273",
-          "duration": 180
+          "source": "tests/demo.spec.ts:1289",
+          "duration": 182
         }
       ]
     },
@@ -440,7 +440,7 @@
         {
           "type": "page",
           "message": "setViewportSize 480×800",
-          "source": "tests/demo.spec.ts:1278"
+          "source": "tests/demo.spec.ts:1294"
         },
         {
           "type": "action",
@@ -451,13 +451,13 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:1280",
-          "duration": 142
+          "source": "tests/demo.spec.ts:1296",
+          "duration": 221
         }
       ]
     },
     {
-      "image": "8ea78496138d315e",
+      "image": "3f9aed0ccf45e18e",
       "viewport": {
         "width": 480,
         "height": 800
@@ -472,25 +472,25 @@
             "width": 480,
             "height": 706
           },
-          "source": "tests/demo.spec.ts:1281",
-          "duration": 110
+          "source": "tests/demo.spec.ts:1297",
+          "duration": 149
         },
         {
           "type": "describe",
           "message": "Its button navigates nowhere, so it dismisses the nav itself (S.closeNav)",
-          "source": "tests/demo.spec.ts:1283"
+          "source": "tests/demo.spec.ts:1299"
         },
         {
           "type": "action",
           "message": "click",
           "box": {
             "x": 424,
-            "y": 438,
+            "y": 490,
             "width": 48,
             "height": 26
           },
-          "source": "tests/demo.spec.ts:1284",
-          "duration": 105
+          "source": "tests/demo.spec.ts:1300",
+          "duration": 128
         }
       ]
     },
@@ -504,13 +504,13 @@
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-nav-page'))",
-          "source": "tests/demo.spec.ts:1285",
-          "duration": 2117
+          "source": "tests/demo.spec.ts:1301",
+          "duration": 2181
         },
         {
           "type": "describe",
           "message": "Its link is an ordinary link — a navigation sweeps the nav away by itself",
-          "source": "tests/demo.spec.ts:1288"
+          "source": "tests/demo.spec.ts:1304"
         },
         {
           "type": "action",
@@ -521,13 +521,13 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:1289",
-          "duration": 121
+          "source": "tests/demo.spec.ts:1305",
+          "duration": 135
         }
       ]
     },
     {
-      "image": "8ea78496138d315e",
+      "image": "3f9aed0ccf45e18e",
       "viewport": {
         "width": 480,
         "height": 800
@@ -542,20 +542,20 @@
             "width": 480,
             "height": 706
           },
-          "source": "tests/demo.spec.ts:1290",
-          "duration": 104
+          "source": "tests/demo.spec.ts:1306",
+          "duration": 147
         },
         {
           "type": "action",
           "message": "click",
           "box": {
             "x": 9,
-            "y": 427,
+            "y": 479,
             "width": 406,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:1291",
-          "duration": 111
+          "source": "tests/demo.spec.ts:1307",
+          "duration": 138
         }
       ]
     },
@@ -569,8 +569,8 @@
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-nav-page'))",
-          "source": "tests/demo.spec.ts:1293",
-          "duration": 2118
+          "source": "tests/demo.spec.ts:1309",
+          "duration": 2191
         }
       ]
     }

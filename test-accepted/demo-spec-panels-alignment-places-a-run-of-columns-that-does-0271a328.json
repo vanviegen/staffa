@@ -4,7 +4,7 @@
   "title": "panels: alignment places a run of columns that doesn't fill the area",
   "steps": [
     {
-      "image": "1319cec0bad1601b",
+      "image": "cc6eaa57548ae34f",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -13,18 +13,18 @@
         {
           "type": "page",
           "message": "setViewportSize 1920×900",
-          "source": "tests/demo.spec.ts:906"
+          "source": "tests/demo.spec.ts:922"
         },
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 10ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "message": "Aberdeen queue took 11ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./panels",
-          "source": "tests/demo.spec.ts:907"
+          "source": "tests/demo.spec.ts:923"
         },
         {
           "type": "check",
@@ -35,8 +35,8 @@
             "width": 823,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:908",
-          "duration": 203
+          "source": "tests/demo.spec.ts:924",
+          "duration": 261
         }
       ]
     },
@@ -44,7 +44,7 @@
       "gap": "Aim the navigator at Small A — push, from this panel"
     },
     {
-      "image": "1319cec0bad1601b",
+      "image": "cc6eaa57548ae34f",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -60,12 +60,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 160
+          "duration": 196
         }
       ]
     },
     {
-      "image": "24854f1ef975016b",
+      "image": "b48a8eaa03134903",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -80,8 +80,8 @@
             "width": 430,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:910",
-          "duration": 185
+          "source": "tests/demo.spec.ts:926",
+          "duration": 297
         }
       ]
     },
@@ -89,7 +89,7 @@
       "gap": "Set Alignment to left in the display settings"
     },
     {
-      "image": "fdda2d544577d1f9",
+      "image": "02811c39377f4c83",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -98,18 +98,18 @@
         {
           "type": "describe",
           "message": "By default the slack is split between the two edges",
-          "source": "tests/demo.spec.ts:920"
+          "source": "tests/demo.spec.ts:936"
         },
         {
           "type": "describe",
           "message": "alignment=left hands it all to the right edge, =right the other way round",
-          "source": "tests/demo.spec.ts:923"
+          "source": "tests/demo.spec.ts:939"
         },
         {
           "type": "screenshot",
           "message": "alignment-left",
-          "source": "tests/demo.spec.ts:925",
-          "duration": 175
+          "source": "tests/demo.spec.ts:941",
+          "duration": 231
         }
       ]
     },
@@ -117,7 +117,7 @@
       "gap": "Set Alignment to right in the display settings"
     },
     {
-      "image": "f50a881f34aa1f1a",
+      "image": "ba06a225e5681f76",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -126,8 +126,8 @@
         {
           "type": "screenshot",
           "message": "alignment-right",
-          "source": "tests/demo.spec.ts:928",
-          "duration": 174
+          "source": "tests/demo.spec.ts:944",
+          "duration": 257
         }
       ]
     },
@@ -135,7 +135,7 @@
       "gap": "Set Alignment to spaced in the display settings"
     },
     {
-      "image": "1a99e7ba9ec131fd",
+      "image": "b357e577bf382f09",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -144,13 +144,13 @@
         {
           "type": "describe",
           "message": "alignment=spaced shares it out evenly beside and between the columns",
-          "source": "tests/demo.spec.ts:931"
+          "source": "tests/demo.spec.ts:947"
         },
         {
           "type": "screenshot",
           "message": "alignment-spaced",
-          "source": "tests/demo.spec.ts:933",
-          "duration": 173
+          "source": "tests/demo.spec.ts:949",
+          "duration": 244
         }
       ]
     }

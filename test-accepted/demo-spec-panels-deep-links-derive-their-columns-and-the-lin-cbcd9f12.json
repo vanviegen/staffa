@@ -4,7 +4,7 @@
   "title": "panels: deep links derive their columns, and the link default governs bare links",
   "steps": [
     {
-      "image": "99d590afae3aae50",
+      "image": "9ab95c5ac5fc3678",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -13,18 +13,18 @@
         {
           "type": "page",
           "message": "setViewportSize 1820×900",
-          "source": "tests/demo.spec.ts:1310"
+          "source": "tests/demo.spec.ts:1317"
         },
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 15ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "message": "Aberdeen queue took 11ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./icons/heart",
-          "source": "tests/demo.spec.ts:1311"
+          "source": "tests/demo.spec.ts:1318"
         },
         {
           "type": "check",
@@ -35,7 +35,141 @@
             "width": 503,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:1312",
+          "source": "tests/demo.spec.ts:1319",
+          "duration": 231
+        },
+        {
+          "type": "check",
+          "message": "waitFor",
+          "box": {
+            "x": 1028,
+            "y": 289,
+            "width": 505,
+            "height": 59
+          },
+          "source": "tests/demo.spec.ts:1320",
+          "duration": 200
+        },
+        {
+          "type": "assert",
+          "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
+          "source": "tests/demo.spec.ts:1321",
+          "duration": 150
+        },
+        {
+          "type": "describe",
+          "message": "A click in the gallery replaces the detail rather than stacking a third",
+          "source": "tests/demo.spec.ts:1325"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 559,
+            "y": 265,
+            "width": 48,
+            "height": 48
+          },
+          "source": "tests/demo.spec.ts:1326",
+          "duration": 184
+        }
+      ]
+    },
+    {
+      "image": "5348fdf8a7a5ee22",
+      "viewport": {
+        "width": 1820,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "check",
+          "message": "waitFor",
+          "box": {
+            "x": 1028,
+            "y": 289,
+            "width": 505,
+            "height": 59
+          },
+          "source": "tests/demo.spec.ts:1328",
+          "duration": 232
+        },
+        {
+          "type": "assert",
+          "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
+          "source": "tests/demo.spec.ts:1329",
+          "duration": 161
+        },
+        {
+          "type": "describe",
+          "message": "The Next pager (data-panel=replace) swaps the detail in place",
+          "source": "tests/demo.spec.ts:1331"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1500,
+            "y": 78,
+            "width": 32,
+            "height": 32
+          },
+          "source": "tests/demo.spec.ts:1335",
+          "duration": 185
+        }
+      ]
+    },
+    {
+      "image": "d0c3b8ac16eba91a",
+      "viewport": {
+        "width": 1820,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "check",
+          "message": "waitFor",
+          "box": {
+            "x": 1028,
+            "y": 289,
+            "width": 505,
+            "height": 59
+          },
+          "source": "tests/demo.spec.ts:1336",
+          "duration": 278
+        },
+        {
+          "type": "assert",
+          "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
+          "source": "tests/demo.spec.ts:1337",
+          "duration": 162
+        },
+        {
+          "type": "describe",
+          "message": "A reload reproduces both columns from the history entry",
+          "source": "tests/demo.spec.ts:1339"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 10ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
+        },
+        {
+          "type": "page",
+          "message": "reload",
+          "source": "tests/demo.spec.ts:1340"
+        },
+        {
+          "type": "check",
+          "message": "waitFor",
+          "box": {
+            "x": 489,
+            "y": 79,
+            "width": 503,
+            "height": 43
+          },
+          "source": "tests/demo.spec.ts:1341",
           "duration": 230
         },
         {
@@ -47,142 +181,14 @@
             "width": 505,
             "height": 59
           },
-          "source": "tests/demo.spec.ts:1313",
-          "duration": 161
+          "source": "tests/demo.spec.ts:1342",
+          "duration": 198
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1314",
-          "duration": 132
-        },
-        {
-          "type": "describe",
-          "message": "A click in the gallery replaces the detail rather than stacking a third",
-          "source": "tests/demo.spec.ts:1318"
-        },
-        {
-          "type": "action",
-          "message": "click",
-          "box": {
-            "x": 559,
-            "y": 265,
-            "width": 48,
-            "height": 48
-          },
-          "source": "tests/demo.spec.ts:1319",
-          "duration": 189
-        }
-      ]
-    },
-    {
-      "image": "37262d2941e1bbb5",
-      "viewport": {
-        "width": 1820,
-        "height": 900
-      },
-      "events": [
-        {
-          "type": "check",
-          "message": "waitFor",
-          "box": {
-            "x": 1028,
-            "y": 289,
-            "width": 505,
-            "height": 59
-          },
-          "source": "tests/demo.spec.ts:1321",
-          "duration": 179
-        },
-        {
-          "type": "assert",
-          "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1322",
-          "duration": 131
-        },
-        {
-          "type": "describe",
-          "message": "The Next pager (data-panel=replace) swaps the detail in place",
-          "source": "tests/demo.spec.ts:1324"
-        },
-        {
-          "type": "action",
-          "message": "click",
-          "box": {
-            "x": 1500,
-            "y": 78,
-            "width": 32,
-            "height": 32
-          },
-          "source": "tests/demo.spec.ts:1328",
-          "duration": 183
-        }
-      ]
-    },
-    {
-      "image": "57c9eb6cb46522d8",
-      "viewport": {
-        "width": 1820,
-        "height": 900
-      },
-      "events": [
-        {
-          "type": "check",
-          "message": "waitFor",
-          "box": {
-            "x": 1028,
-            "y": 289,
-            "width": 505,
-            "height": 59
-          },
-          "source": "tests/demo.spec.ts:1329",
-          "duration": 248
-        },
-        {
-          "type": "assert",
-          "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1330",
-          "duration": 137
-        },
-        {
-          "type": "describe",
-          "message": "A reload reproduces both columns from the history entry",
-          "source": "tests/demo.spec.ts:1332"
-        },
-        {
-          "type": "page",
-          "message": "reload",
-          "source": "tests/demo.spec.ts:1333"
-        },
-        {
-          "type": "check",
-          "message": "waitFor",
-          "box": {
-            "x": 489,
-            "y": 79,
-            "width": 503,
-            "height": 43
-          },
-          "source": "tests/demo.spec.ts:1334",
-          "duration": 189
-        },
-        {
-          "type": "check",
-          "message": "waitFor",
-          "box": {
-            "x": 1028,
-            "y": 289,
-            "width": 505,
-            "height": 59
-          },
-          "source": "tests/demo.spec.ts:1335",
-          "duration": 162
-        },
-        {
-          "type": "assert",
-          "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1336",
-          "duration": 132
+          "source": "tests/demo.spec.ts:1343",
+          "duration": 163
         }
       ]
     },
@@ -190,7 +196,7 @@
       "gap": "Set Links to replace in the display settings"
     },
     {
-      "image": "4f53a06662f56d98",
+      "image": "b4c7f912c48b4134",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -199,7 +205,7 @@
         {
           "type": "describe",
           "message": "linkNavigation=replace: a bare link swaps the panel it sits in for its target",
-          "source": "tests/demo.spec.ts:1338"
+          "source": "tests/demo.spec.ts:1345"
         },
         {
           "type": "action",
@@ -210,13 +216,13 @@
             "width": 48,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:1344",
-          "duration": 257
+          "source": "tests/demo.spec.ts:1351",
+          "duration": 265
         }
       ]
     },
     {
-      "image": "4edc98a2945520e4",
+      "image": "08fdc3c8c8042baa",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -231,8 +237,8 @@
             "width": 505,
             "height": 59
           },
-          "source": "tests/demo.spec.ts:1346",
-          "duration": 204
+          "source": "tests/demo.spec.ts:1353",
+          "duration": 236
         },
         {
           "type": "assert",
@@ -243,13 +249,13 @@
             "width": 540,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1347",
-          "duration": 128
+          "source": "tests/demo.spec.ts:1354",
+          "duration": 159
         }
       ]
     },
     {
-      "image": "2912cac39ba1d0de",
+      "image": "598c81e29453e708",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -258,12 +264,18 @@
         {
           "type": "describe",
           "message": "linkNavigation=open: a bare link behaves like a nav item, deriving a fresh stack",
-          "source": "tests/demo.spec.ts:1349"
+          "source": "tests/demo.spec.ts:1356"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 10ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./icons",
-          "source": "tests/demo.spec.ts:1350"
+          "source": "tests/demo.spec.ts:1357"
         },
         {
           "type": "check",
@@ -274,8 +286,8 @@
             "width": 503,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:1351",
-          "duration": 227
+          "source": "tests/demo.spec.ts:1358",
+          "duration": 212
         }
       ]
     },
@@ -283,7 +295,7 @@
       "gap": "Set Links to open in the display settings"
     },
     {
-      "image": "779c35fd150083e9",
+      "image": "ee1bef8e78af15c3",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -298,13 +310,13 @@
             "width": 48,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:1353",
-          "duration": 260
+          "source": "tests/demo.spec.ts:1360",
+          "duration": 261
         }
       ]
     },
     {
-      "image": "95734c805a24bf66",
+      "image": "c091578e70928041",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -319,8 +331,8 @@
             "width": 505,
             "height": 59
           },
-          "source": "tests/demo.spec.ts:1354",
-          "duration": 230
+          "source": "tests/demo.spec.ts:1361",
+          "duration": 239
         },
         {
           "type": "action",
@@ -331,13 +343,13 @@
             "width": 48,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:1357",
-          "duration": 200
+          "source": "tests/demo.spec.ts:1364",
+          "duration": 175
         }
       ]
     },
     {
-      "image": "37262d2941e1bbb5",
+      "image": "5348fdf8a7a5ee22",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -352,25 +364,25 @@
             "width": 505,
             "height": 59
           },
-          "source": "tests/demo.spec.ts:1358",
-          "duration": 168
+          "source": "tests/demo.spec.ts:1365",
+          "duration": 233
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1359",
-          "duration": 128
+          "source": "tests/demo.spec.ts:1366",
+          "duration": 152
         },
         {
           "type": "assert",
           "message": "expect text \"Icons\", \"star\" (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:1360",
-          "duration": 150
+          "source": "tests/demo.spec.ts:1367",
+          "duration": 181
         }
       ]
     },
     {
-      "image": "d05fb5a406e960dc",
+      "image": "9a1fc61ab94453a4",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -379,12 +391,18 @@
         {
           "type": "describe",
           "message": "columns=single shows only the current page, however much room there is",
-          "source": "tests/demo.spec.ts:1362"
+          "source": "tests/demo.spec.ts:1369"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 10ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./panels",
-          "source": "tests/demo.spec.ts:1363"
+          "source": "tests/demo.spec.ts:1370"
         },
         {
           "type": "check",
@@ -395,8 +413,8 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:1364",
-          "duration": 249
+          "source": "tests/demo.spec.ts:1371",
+          "duration": 305
         }
       ]
     },
@@ -407,7 +425,7 @@
       "gap": "Aim the navigator at Small A — push, from this panel"
     },
     {
-      "image": "29a9b0a079cbbcfe",
+      "image": "a3510e05a995cc79",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -423,12 +441,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 245
+          "duration": 204
         }
       ]
     },
     {
-      "image": "ad28e70be8033dec",
+      "image": "1ad36abc4411b44d",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -443,8 +461,8 @@
             "width": 540,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1367",
-          "duration": 215
+          "source": "tests/demo.spec.ts:1374",
+          "duration": 270
         },
         {
           "type": "assert",
@@ -455,8 +473,8 @@
             "width": 540,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1368",
-          "duration": 169
+          "source": "tests/demo.spec.ts:1375",
+          "duration": 191
         }
       ]
     },
@@ -470,12 +488,12 @@
         {
           "type": "describe",
           "message": "Escape still pops the stack, at any width",
-          "source": "tests/demo.spec.ts:1372"
+          "source": "tests/demo.spec.ts:1379"
         },
         {
           "type": "page",
           "message": "setViewportSize 480×800",
-          "source": "tests/demo.spec.ts:1373"
+          "source": "tests/demo.spec.ts:1380"
         },
         {
           "type": "check",
@@ -486,13 +504,13 @@
             "width": 480,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:1376",
-          "duration": 126
+          "source": "tests/demo.spec.ts:1383",
+          "duration": 192
         }
       ]
     },
     {
-      "image": "2c6dd761751c39d9",
+      "image": "6ea878bd2afad321",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -501,17 +519,17 @@
         {
           "type": "describe",
           "message": "An [id=integer] route hands the handler a real number, not a look-alike string",
-          "source": "tests/demo.spec.ts:1378"
+          "source": "tests/demo.spec.ts:1385"
         },
         {
           "type": "page",
           "message": "setViewportSize 1280×900",
-          "source": "tests/demo.spec.ts:1379"
+          "source": "tests/demo.spec.ts:1386"
         },
         {
           "type": "page",
           "message": "goto ./panels/item/42",
-          "source": "tests/demo.spec.ts:1380"
+          "source": "tests/demo.spec.ts:1387"
         },
         {
           "type": "check",
@@ -522,19 +540,19 @@
             "width": 468,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:1381",
-          "duration": 181
+          "source": "tests/demo.spec.ts:1388",
+          "duration": 176
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1382",
-          "duration": 130
+          "source": "tests/demo.spec.ts:1389",
+          "duration": 141
         },
         {
           "type": "describe",
           "message": "A data-panel=open link gives its target its own stack",
-          "source": "tests/demo.spec.ts:1384"
+          "source": "tests/demo.spec.ts:1391"
         },
         {
           "type": "action",
@@ -545,13 +563,13 @@
             "width": 223,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:1390",
+          "source": "tests/demo.spec.ts:1397",
           "duration": 168
         }
       ]
     },
     {
-      "image": "9fc660a3b6c829de",
+      "image": "b37786b985aed7e9",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -566,25 +584,25 @@
             "width": 505,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:1392",
-          "duration": 186
+          "source": "tests/demo.spec.ts:1399",
+          "duration": 236
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1393",
-          "duration": 91
+          "source": "tests/demo.spec.ts:1400",
+          "duration": 126
         },
         {
           "type": "assert",
           "message": "expect text \"Panels\", \"Thread 8\" (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:1394",
-          "duration": 102
+          "source": "tests/demo.spec.ts:1401",
+          "duration": 122
         }
       ]
     },
     {
-      "image": "93e2240d2d543ae4",
+      "image": "75f2cfbfc7d10440",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -593,12 +611,18 @@
         {
           "type": "describe",
           "message": "\"007\" would be a second URL for the same record, so no route claims it at all",
-          "source": "tests/demo.spec.ts:1396"
+          "source": "tests/demo.spec.ts:1403"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 10ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./panels/item/007",
-          "source": "tests/demo.spec.ts:1397"
+          "source": "tests/demo.spec.ts:1404"
         },
         {
           "type": "check",
@@ -609,13 +633,13 @@
             "width": 1008,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:1398",
-          "duration": 161
+          "source": "tests/demo.spec.ts:1405",
+          "duration": 198
         }
       ]
     },
     {
-      "image": "6127e76d009c6a53",
+      "image": "2f89c31d6f0bcbd9",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -624,12 +648,18 @@
         {
           "type": "describe",
           "message": "A cold flat URL gets the ancestors the app names for it",
-          "source": "tests/demo.spec.ts:1400"
+          "source": "tests/demo.spec.ts:1407"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 10ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./thread/7",
-          "source": "tests/demo.spec.ts:1403"
+          "source": "tests/demo.spec.ts:1410"
         },
         {
           "type": "check",
@@ -640,14 +670,14 @@
             "width": 505,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:1404",
-          "duration": 172
+          "source": "tests/demo.spec.ts:1411",
+          "duration": 199
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1405",
-          "duration": 107
+          "source": "tests/demo.spec.ts:1412",
+          "duration": 130
         },
         {
           "type": "assert",
@@ -658,13 +688,13 @@
             "width": 843,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1406",
-          "duration": 130
+          "source": "tests/demo.spec.ts:1413",
+          "duration": 162
         }
       ]
     },
     {
-      "image": "58a120652b634865",
+      "image": "d9a85dc64ffea9b7",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -673,7 +703,7 @@
         {
           "type": "describe",
           "message": "So Escape has somewhere to go, as if you had walked here",
-          "source": "tests/demo.spec.ts:1408"
+          "source": "tests/demo.spec.ts:1415"
         },
         {
           "type": "assert",
@@ -684,8 +714,8 @@
             "width": 1080,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1411",
-          "duration": 173
+          "source": "tests/demo.spec.ts:1418",
+          "duration": 219
         }
       ]
     },
@@ -693,7 +723,7 @@
       "gap": "Aim the navigator at Thread 8 — open, via the stack"
     },
     {
-      "image": "0f5b8d6d4cbda301",
+      "image": "53cbc20fa0258a9c",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -702,7 +732,7 @@
         {
           "type": "describe",
           "message": "openPanelStack() builds the same arrangement from code",
-          "source": "tests/demo.spec.ts:1413"
+          "source": "tests/demo.spec.ts:1420"
         },
         {
           "type": "action",
@@ -714,12 +744,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 199
+          "duration": 197
         }
       ]
     },
     {
-      "image": "9fc660a3b6c829de",
+      "image": "b37786b985aed7e9",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -734,14 +764,14 @@
             "width": 505,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:1415",
-          "duration": 203
+          "source": "tests/demo.spec.ts:1422",
+          "duration": 239
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1417",
-          "duration": 91
+          "source": "tests/demo.spec.ts:1424",
+          "duration": 120
         }
       ]
     }

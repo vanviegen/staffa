@@ -4,7 +4,7 @@
   "title": "form: fields, submission, and the chrome moving around it",
   "steps": [
     {
-      "image": "669a8956a45cddc0",
+      "image": "28894d173af4ed35",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -13,8 +13,8 @@
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 12ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "message": "Aberdeen queue took 20ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
@@ -31,7 +31,7 @@
             "height": 43
           },
           "source": "tests/demo.spec.ts:109",
-          "duration": 295
+          "duration": 273
         },
         {
           "type": "assert",
@@ -43,7 +43,7 @@
             "height": 21
           },
           "source": "tests/demo.spec.ts:113",
-          "duration": 198
+          "duration": 186
         },
         {
           "type": "assert",
@@ -55,7 +55,7 @@
             "height": 20
           },
           "source": "tests/demo.spec.ts:114",
-          "duration": 220
+          "duration": 198
         },
         {
           "type": "describe",
@@ -72,12 +72,12 @@
             "height": 44
           },
           "source": "tests/demo.spec.ts:118",
-          "duration": 211
+          "duration": 192
         }
       ]
     },
     {
-      "image": "705de37197384292",
+      "image": "5c2e9831867bb602",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -93,12 +93,12 @@
             "height": 44
           },
           "source": "tests/demo.spec.ts:119",
-          "duration": 222
+          "duration": 225
         }
       ]
     },
     {
-      "image": "4f916c67dedc3753",
+      "image": "50559f930ac88fbd",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -114,12 +114,12 @@
             "height": 44
           },
           "source": "tests/demo.spec.ts:120",
-          "duration": 215
+          "duration": 205
         }
       ]
     },
     {
-      "image": "8a7ead14526031d5",
+      "image": "637cb697928984cf",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -140,12 +140,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:124",
-          "duration": 224
+          "duration": 189
         }
       ]
     },
     {
-      "image": "dc73d58180df8cfb",
+      "image": "1e03a5b8912c2c2f",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -161,12 +161,12 @@
             "height": 38
           },
           "source": "tests/demo.spec.ts:125",
-          "duration": 223
+          "duration": 211
         }
       ]
     },
     {
-      "image": "1c42fb700025d97f",
+      "image": "fa3f4ce3ab76f80f",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -182,7 +182,7 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:131",
-          "duration": 222
+          "duration": 209
         },
         {
           "type": "assert",
@@ -194,12 +194,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:133",
-          "duration": 208
+          "duration": 184
         }
       ]
     },
     {
-      "image": "373c4d7c9decd050",
+      "image": "e2f0efaed5dc5b58",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -215,7 +215,7 @@
             "height": 45
           },
           "source": "tests/demo.spec.ts:137",
-          "duration": 212
+          "duration": 206
         },
         {
           "type": "describe",
@@ -232,12 +232,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:140",
-          "duration": 195
+          "duration": 183
         }
       ]
     },
     {
-      "image": "2c186b43a23850c5",
+      "image": "0c473b2207caaed3",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -253,7 +253,7 @@
             "height": 38
           },
           "source": "tests/demo.spec.ts:141",
-          "duration": 216
+          "duration": 227
         },
         {
           "type": "action",
@@ -265,12 +265,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:142",
-          "duration": 204
+          "duration": 192
         }
       ]
     },
     {
-      "image": "d34075e71016b3bb",
+      "image": "b958dcedd2255f9a",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -286,7 +286,7 @@
             "height": 38
           },
           "source": "tests/demo.spec.ts:146",
-          "duration": 230
+          "duration": 279
         },
         {
           "type": "assert",
@@ -298,7 +298,7 @@
             "height": 38
           },
           "source": "tests/demo.spec.ts:147",
-          "duration": 213
+          "duration": 176
         },
         {
           "type": "describe",
@@ -315,12 +315,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:150",
-          "duration": 206
+          "duration": 182
         }
       ]
     },
     {
-      "image": "dc73d58180df8cfb",
+      "image": "1e03a5b8912c2c2f",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -336,12 +336,12 @@
             "height": 38
           },
           "source": "tests/demo.spec.ts:151",
-          "duration": 188
+          "duration": 192
         }
       ]
     },
     {
-      "image": "ad660387618f3f3a",
+      "image": "3ab49446e7ca8b91",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -362,12 +362,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:154",
-          "duration": 246
+          "duration": 233
         }
       ]
     },
     {
-      "image": "9d93e665345d786e",
+      "image": "097e428e7e420030",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -383,12 +383,12 @@
             "height": 66
           },
           "source": "tests/demo.spec.ts:155",
-          "duration": 208
+          "duration": 195
         }
       ]
     },
     {
-      "image": "160b7ffc606f337f",
+      "image": "77c118c93a65574c",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -404,13 +404,13 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:156",
-          "duration": 316
+          "duration": 295
         },
         {
           "type": "assert",
           "message": "expect value \"\" (locator('input[name=language]'))",
           "source": "tests/demo.spec.ts:157",
-          "duration": 1161
+          "duration": 1165
         },
         {
           "type": "describe",
@@ -427,12 +427,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:160",
-          "duration": 209
+          "duration": 200
         }
       ]
     },
     {
-      "image": "dc73d58180df8cfb",
+      "image": "1e03a5b8912c2c2f",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -448,12 +448,12 @@
             "height": 38
           },
           "source": "tests/demo.spec.ts:161",
-          "duration": 217
+          "duration": 192
         }
       ]
     },
     {
-      "image": "ad660387618f3f3a",
+      "image": "3ab49446e7ca8b91",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -474,12 +474,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:164",
-          "duration": 264
+          "duration": 233
         }
       ]
     },
     {
-      "image": "cccdbd772a47885b",
+      "image": "dcc1fd84e39e2879",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -495,12 +495,12 @@
             "height": 38
           },
           "source": "tests/demo.spec.ts:165",
-          "duration": 220
+          "duration": 218
         }
       ]
     },
     {
-      "image": "ad37f89f3bc1673d",
+      "image": "c14f189a98cafe33",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -516,12 +516,12 @@
             "height": 66
           },
           "source": "tests/demo.spec.ts:171",
-          "duration": 225
+          "duration": 206
         }
       ]
     },
     {
-      "image": "bb21cba991601319",
+      "image": "2892b265a529cf04",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -537,12 +537,12 @@
             "height": 112
           },
           "source": "tests/demo.spec.ts:175",
-          "duration": 216
+          "duration": 207
         }
       ]
     },
     {
-      "image": "b8abf3f1ffcd4c62",
+      "image": "811c788b60fc3dd3",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -558,12 +558,12 @@
             "height": 18
           },
           "source": "tests/demo.spec.ts:177",
-          "duration": 260
+          "duration": 243
         }
       ]
     },
     {
-      "image": "3adf0151c53a8883",
+      "image": "464c8755e94958e6",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -584,12 +584,12 @@
             "height": 35
           },
           "source": "tests/demo.spec.ts:180",
-          "duration": 214
+          "duration": 202
         }
       ]
     },
     {
-      "image": "bb1486048c587968",
+      "image": "67925b5cdf39e77c",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -605,12 +605,12 @@
             "height": 527
           },
           "source": "tests/demo.spec.ts:181",
-          "duration": 219
+          "duration": 201
         }
       ]
     },
     {
-      "image": "77e7708cbcb9ce30",
+      "image": "f90445bac3dd96a8",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -631,7 +631,7 @@
             "height": 43
           },
           "source": "tests/demo.spec.ts:187",
-          "duration": 1553
+          "duration": 2039
         },
         {
           "type": "assert",
@@ -643,7 +643,7 @@
             "height": 504
           },
           "source": "tests/demo.spec.ts:188",
-          "duration": 208
+          "duration": 190
         },
         {
           "type": "assert",
@@ -655,7 +655,7 @@
             "height": 527
           },
           "source": "tests/demo.spec.ts:189",
-          "duration": 184
+          "duration": 174
         },
         {
           "type": "assert",
@@ -667,7 +667,7 @@
             "height": 371
           },
           "source": "tests/demo.spec.ts:190",
-          "duration": 187
+          "duration": 180
         },
         {
           "type": "action",
@@ -679,12 +679,12 @@
             "height": 35
           },
           "source": "tests/demo.spec.ts:191",
-          "duration": 205
+          "duration": 185
         }
       ]
     },
     {
-      "image": "bc736dac24a1f9c5",
+      "image": "e04379d6be0bb12a",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -705,12 +705,12 @@
             "height": 44
           },
           "source": "tests/demo.spec.ts:195",
-          "duration": 289
+          "duration": 298
         }
       ]
     },
     {
-      "image": "0e5bb68cef6adda3",
+      "image": "7f69b6661f6f50c0",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -726,12 +726,12 @@
             "height": 26
           },
           "source": "tests/demo.spec.ts:198",
-          "duration": 229
+          "duration": 206
         }
       ]
     },
     {
-      "image": "e36736d957a87558",
+      "image": "6277193aeacc526f",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -747,18 +747,18 @@
             "height": 44
           },
           "source": "tests/demo.spec.ts:199",
-          "duration": 272
+          "duration": 253
         },
         {
           "type": "assert",
           "message": "expect count 0 (getByRole('button', { name: 'Clear' }))",
           "source": "tests/demo.spec.ts:200",
-          "duration": 2175
+          "duration": 2161
         }
       ]
     },
     {
-      "image": "4ec4ec114bfdc768",
+      "image": "cbaac53de45c3252",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -779,12 +779,12 @@
             "height": 66
           },
           "source": "tests/demo.spec.ts:203",
-          "duration": 208
+          "duration": 203
         }
       ]
     },
     {
-      "image": "bd620651cc709607",
+      "image": "e2de59b3d4ca32d9",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -800,12 +800,12 @@
             "height": 26
           },
           "source": "tests/demo.spec.ts:204",
-          "duration": 221
+          "duration": 209
         }
       ]
     },
     {
-      "image": "1cfbccfb41647a58",
+      "image": "491c8378d8e74425",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -821,7 +821,7 @@
             "height": 59
           },
           "source": "tests/demo.spec.ts:205",
-          "duration": 257
+          "duration": 223
         },
         {
           "type": "action",
@@ -833,12 +833,12 @@
             "height": 18
           },
           "source": "tests/demo.spec.ts:206",
-          "duration": 207
+          "duration": 192
         }
       ]
     },
     {
-      "image": "4ec4ec114bfdc768",
+      "image": "cbaac53de45c3252",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -848,12 +848,12 @@
           "type": "assert",
           "message": "expect count 0 (locator('.s-toast'))",
           "source": "tests/demo.spec.ts:207",
-          "duration": 2996
+          "duration": 2974
         }
       ]
     },
     {
-      "image": "125ed5b9f173d39a",
+      "image": "1800a94222fa3ddf",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -874,7 +874,7 @@
             "height": 44
           },
           "source": "tests/demo.spec.ts:210",
-          "duration": 228
+          "duration": 212
         }
       ]
     },
@@ -905,7 +905,7 @@
             "height": 21
           },
           "source": "tests/demo.spec.ts:219",
-          "duration": 151
+          "duration": 155
         },
         {
           "type": "assert",
@@ -917,13 +917,13 @@
             "height": 20
           },
           "source": "tests/demo.spec.ts:220",
-          "duration": 144
+          "duration": 142
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('header .s-subtitle'))",
           "source": "tests/demo.spec.ts:221",
-          "duration": 2099
+          "duration": 2095
         },
         {
           "type": "assert",
@@ -935,12 +935,12 @@
             "height": 66
           },
           "source": "tests/demo.spec.ts:224",
-          "duration": 148
+          "duration": 147
         }
       ]
     },
     {
-      "image": "19b9b039cc3406fd",
+      "image": "d13d4b79ddb38b36",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -966,7 +966,7 @@
             "height": 20
           },
           "source": "tests/demo.spec.ts:228",
-          "duration": 188
+          "duration": 186
         },
         {
           "type": "assert",
@@ -978,7 +978,7 @@
             "height": 66
           },
           "source": "tests/demo.spec.ts:230",
-          "duration": 193
+          "duration": 175
         }
       ]
     }

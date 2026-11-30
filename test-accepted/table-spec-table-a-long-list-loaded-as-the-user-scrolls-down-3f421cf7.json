@@ -1,0 +1,1062 @@
+{
+  "version": 4,
+  "file": "tests/table.spec.ts",
+  "title": "table: a long list loaded as the user scrolls down, rows far from the view left undrawn, in the orders it can be loaded in",
+  "steps": [
+    {
+      "image": "faa91da024115556",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 17ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "page",
+          "message": "goto ./tables/ledger",
+          "source": "tests/table.spec.ts:76"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 22ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 990
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"November 2026\"",
+          "box": {
+            "x": 219,
+            "y": 179,
+            "width": 1043,
+            "height": 29
+          },
+          "source": "tests/table.spec.ts:78",
+          "duration": 271
+        },
+        {
+          "type": "describe",
+          "message": "A transaction added among the rows the app holds shows where it sorts: first, here",
+          "source": "tests/table.spec.ts:80"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1231,
+            "y": 142,
+            "width": 26,
+            "height": 26
+          },
+          "source": "tests/table.spec.ts:81",
+          "duration": 231
+        }
+      ]
+    },
+    {
+      "image": "7befffff5b43d8fc",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect text \"Gift\"",
+          "box": {
+            "x": 219,
+            "y": 209,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:84",
+          "duration": 272
+        }
+      ]
+    },
+    {
+      "image": "dc252763ed214f5c",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "describe",
+          "message": "Scrolling far down: more rows load below a view that stays put, and those far above it are no longer drawn",
+          "source": "tests/table.spec.ts:86"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/table.spec.ts:89",
+          "duration": 231
+        }
+      ]
+    },
+    {
+      "image": "1c7c52c74c815fc9",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 13ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 963
+        }
+      ]
+    },
+    {
+      "image": "a3ad417f10f119bc",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/table.spec.ts:89",
+          "duration": 178
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 956
+        }
+      ]
+    },
+    {
+      "image": "1cc2a379ee551d3a",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/table.spec.ts:89",
+          "duration": 233
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 956
+        }
+      ]
+    },
+    {
+      "image": "b4c4bb75c5077bf6",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/table.spec.ts:89",
+          "duration": 229
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 959
+        }
+      ]
+    },
+    {
+      "image": "d70f3e25999cb948",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/table.spec.ts:89",
+          "duration": 212
+        }
+      ]
+    },
+    {
+      "image": "a98b08e2c699db12",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 16ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 972
+        }
+      ]
+    },
+    {
+      "image": "1f0377ebd30e185d",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/table.spec.ts:89",
+          "duration": 218
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 954
+        }
+      ]
+    },
+    {
+      "image": "9e481ec544c10d9b",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/table.spec.ts:89",
+          "duration": 214
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 948
+        }
+      ]
+    },
+    {
+      "image": "c419b03904f49821",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/table.spec.ts:89",
+          "duration": 211
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 958
+        }
+      ]
+    },
+    {
+      "image": "1882b6301b8c2314",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/table.spec.ts:89",
+          "duration": 213
+        }
+      ]
+    },
+    {
+      "image": "4fbaafdf2cdf531f",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 17ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 969
+        }
+      ]
+    },
+    {
+      "image": "6884b27121938a66",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/table.spec.ts:89",
+          "duration": 216
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 957
+        }
+      ]
+    },
+    {
+      "image": "72c880e1bbbc71af",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/table.spec.ts:89",
+          "duration": 213
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 939
+        }
+      ]
+    },
+    {
+      "image": "d68ca744b213ea77",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/table.spec.ts:89",
+          "duration": 209
+        }
+      ]
+    },
+    {
+      "image": "158a414ff4a6a12b",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 17ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 957
+        },
+        {
+          "type": "describe",
+          "message": "A row is a link, opening its transaction beside the ledger",
+          "source": "tests/table.spec.ts:109"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 219,
+            "y": 126,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:112",
+          "duration": 201
+        }
+      ]
+    },
+    {
+      "image": "c9a765402911c416",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "describe",
+          "message": "Leave, and come back: the ledger is back at its start, with the rows the app kept",
+          "source": "tests/table.spec.ts:115"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 18,
+            "y": 426,
+            "width": 164,
+            "height": 45
+          },
+          "source": "tests/table.spec.ts:116",
+          "duration": 283
+        }
+      ]
+    },
+    {
+      "image": "a1d08e68955cf679",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "check",
+          "message": "waitFor",
+          "box": {
+            "x": 219,
+            "y": 251,
+            "width": 400,
+            "height": 42
+          },
+          "source": "tests/table.spec.ts:117",
+          "duration": 237
+        }
+      ]
+    },
+    {
+      "image": "2f26fe7bfd32ebbf",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 248,
+            "y": 728,
+            "width": 43,
+            "height": 20
+          },
+          "source": "tests/table.spec.ts:118",
+          "duration": 241
+        }
+      ]
+    },
+    {
+      "image": "c7779268b5c36972",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 81ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"Gift\"",
+          "box": {
+            "x": 219,
+            "y": 209,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:119",
+          "duration": 281
+        }
+      ]
+    },
+    {
+      "image": "3734e62863ec52eb",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 12ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 981
+        },
+        {
+          "type": "describe",
+          "message": "Sorting by amount: the rows at hand are sorted at once, faded while the first of the list in that order load",
+          "source": "tests/table.spec.ts:124"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1164,
+            "y": 149,
+            "width": 45,
+            "height": 20
+          },
+          "source": "tests/table.spec.ts:125",
+          "duration": 229
+        }
+      ]
+    },
+    {
+      "image": "5a5f8d7b920e65e3",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 136ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 10ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 100ms",
+          "source": "tests/table.spec.ts:127",
+          "duration": 227
+        }
+      ]
+    },
+    {
+      "image": "ba8a757d092d4bd2",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 14ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 970
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"-201.99\"",
+          "box": {
+            "x": 219,
+            "y": 179,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:131",
+          "duration": 225
+        },
+        {
+          "type": "assert",
+          "message": "expect count 0 (locator('.s-panel:not(.s-panel-closing)').last().locator(':scope > .s-content')…)",
+          "source": "tests/table.spec.ts:132",
+          "duration": 2208
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1145,
+            "y": 149,
+            "width": 64,
+            "height": 20
+          },
+          "source": "tests/table.spec.ts:134",
+          "duration": 228
+        }
+      ]
+    },
+    {
+      "image": "938ae5b6fc4676e6",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 19ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 12ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 976
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"3,150.00\"",
+          "box": {
+            "x": 219,
+            "y": 179,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:136",
+          "duration": 237
+        },
+        {
+          "type": "describe",
+          "message": "By date, the ledger loads from new to old only, so that is the one way its heading sorts",
+          "source": "tests/table.spec.ts:138"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 236,
+            "y": 149,
+            "width": 28,
+            "height": 20
+          },
+          "source": "tests/table.spec.ts:140",
+          "duration": 234
+        }
+      ]
+    },
+    {
+      "image": "270d9166691ab1f9",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 26ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 18ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 993
+        },
+        {
+          "type": "assert",
+          "message": "expect attribute value \"aria-sort\" \"descending\"",
+          "box": {
+            "x": 219,
+            "y": 140,
+            "width": 96,
+            "height": 38
+          },
+          "source": "tests/table.spec.ts:142",
+          "duration": 231
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"Gift\"",
+          "box": {
+            "x": 219,
+            "y": 209,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:143",
+          "duration": 233
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 236,
+            "y": 149,
+            "width": 47,
+            "height": 20
+          },
+          "source": "tests/table.spec.ts:144",
+          "duration": 234
+        },
+        {
+          "type": "assert",
+          "message": "expect attribute value \"aria-sort\" \"descending\"",
+          "box": {
+            "x": 219,
+            "y": 140,
+            "width": 96,
+            "height": 38
+          },
+          "source": "tests/table.spec.ts:145",
+          "duration": 229
+        },
+        {
+          "type": "describe",
+          "message": "Searching payees starts the list over, with what the server finds; typing on before it answers has it find that instead",
+          "source": "tests/table.spec.ts:147"
+        },
+        {
+          "type": "action",
+          "message": "fill \"r\"",
+          "box": {
+            "x": 218,
+            "y": 78,
+            "width": 905,
+            "height": 44
+          },
+          "source": "tests/table.spec.ts:150",
+          "duration": 236
+        }
+      ]
+    },
+    {
+      "image": "902c13a649d31cef",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 41ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "action",
+          "message": "fill \"ra\"",
+          "box": {
+            "x": 218,
+            "y": 78,
+            "width": 905,
+            "height": 44
+          },
+          "source": "tests/table.spec.ts:151",
+          "duration": 255
+        }
+      ]
+    },
+    {
+      "image": "15070603eac31eb5",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 17ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 20ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 1019
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 973
+        },
+        {
+          "type": "action",
+          "message": "fill \"\"",
+          "box": {
+            "x": 218,
+            "y": 78,
+            "width": 905,
+            "height": 44
+          },
+          "source": "tests/table.spec.ts:156",
+          "duration": 234
+        }
+      ]
+    },
+    {
+      "image": "9e5c08328f124a64",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 30ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 17ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 988
+        },
+        {
+          "type": "describe",
+          "message": "Offline, a load fails: the end of the list says so, with a button that tries again",
+          "source": "tests/table.spec.ts:160"
+        },
+        {
+          "type": "action",
+          "message": "check",
+          "box": {
+            "x": 1141,
+            "y": 90,
+            "width": 18,
+            "height": 18
+          },
+          "source": "tests/table.spec.ts:161",
+          "duration": 245
+        }
+      ]
+    },
+    {
+      "image": "1f655919da9d3dac",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "error",
+          "message": "Error: The ledger's server is out of reach.\n    at Object.loadLedger (http://localhost:25841/demo/demo.js:1752:15)",
+          "source": "http://localhost:25841/dist/components/list.js:133:25"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 1044
+        },
+        {
+          "type": "assert",
+          "message": "expect visible",
+          "box": {
+            "x": 219,
+            "y": 780,
+            "width": 1043,
+            "height": 62
+          },
+          "source": "tests/table.spec.ts:164",
+          "duration": 247
+        }
+      ]
+    },
+    {
+      "image": "14a6f080657868f2",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "action",
+          "message": "uncheck",
+          "box": {
+            "x": 1141,
+            "y": 90,
+            "width": 18,
+            "height": 18
+          },
+          "source": "tests/table.spec.ts:165",
+          "duration": 278
+        }
+      ]
+    },
+    {
+      "image": "634cb96947737257",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 781,
+            "y": 795,
+            "width": 73,
+            "height": 26
+          },
+          "source": "tests/table.spec.ts:166",
+          "duration": 328
+        }
+      ]
+    },
+    {
+      "image": "e8e00bd1e3de3972",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect visible",
+          "box": {
+            "x": 219,
+            "y": 780,
+            "width": 1043,
+            "height": 59
+          },
+          "source": "tests/table.spec.ts:167",
+          "duration": 302
+        }
+      ]
+    },
+    {
+      "image": "ab38a77286a4125d",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 17ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 982
+        }
+      ]
+    },
+    {
+      "image": "28991e1337296913",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "describe",
+          "message": "Refresh empties the rows the app holds, which starts the list over",
+          "source": "tests/table.spec.ts:171"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1230,
+            "y": 83,
+            "width": 32,
+            "height": 32
+          },
+          "source": "tests/table.spec.ts:172",
+          "duration": 261
+        }
+      ]
+    },
+    {
+      "image": "3a6bd2e57469262a",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 16ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/table.spec.ts:19",
+          "duration": 991
+        }
+      ]
+    }
+  ]
+}

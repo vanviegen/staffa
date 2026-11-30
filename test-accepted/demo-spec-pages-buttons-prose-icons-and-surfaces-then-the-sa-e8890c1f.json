@@ -4,7 +4,7 @@
   "title": "pages: buttons, prose, icons and surfaces — then the same in the dark",
   "steps": [
     {
-      "image": "956a7e1f1efb5bec",
+      "image": "433bf669267aed8a",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -13,13 +13,13 @@
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 11ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "message": "Aberdeen queue took 10ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./buttons",
-          "source": "tests/demo.spec.ts:225"
+          "source": "tests/demo.spec.ts:234"
         },
         {
           "type": "check",
@@ -30,8 +30,8 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:226",
-          "duration": 240
+          "source": "tests/demo.spec.ts:235",
+          "duration": 264
         },
         {
           "type": "action",
@@ -42,13 +42,13 @@
             "width": 86,
             "height": 35
           },
-          "source": "tests/demo.spec.ts:228",
-          "duration": 172
+          "source": "tests/demo.spec.ts:237",
+          "duration": 194
         }
       ]
     },
     {
-      "image": "2a11533b8079c3f1",
+      "image": "4554ec47fee966a1",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -63,13 +63,13 @@
             "width": 79,
             "height": 37
           },
-          "source": "tests/demo.spec.ts:229",
-          "duration": 184
+          "source": "tests/demo.spec.ts:238",
+          "duration": 209
         }
       ]
     },
     {
-      "image": "aa54a4b7adee7a4f",
+      "image": "7520556dbcdba0fe",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -78,7 +78,7 @@
         {
           "type": "describe",
           "message": "A button's key: shown in its tooltip, pressed from anywhere",
-          "source": "tests/demo.spec.ts:231"
+          "source": "tests/demo.spec.ts:240"
         },
         {
           "type": "action",
@@ -89,13 +89,13 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:233",
-          "duration": 177
+          "source": "tests/demo.spec.ts:242",
+          "duration": 267
         }
       ]
     },
     {
-      "image": "bfed3f5519a54593",
+      "image": "ad55d24f4cef710f",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -110,13 +110,13 @@
             "width": 121,
             "height": 29
           },
-          "source": "tests/demo.spec.ts:235",
-          "duration": 179
+          "source": "tests/demo.spec.ts:244",
+          "duration": 195
         }
       ]
     },
     {
-      "image": "aa54a4b7adee7a4f",
+      "image": "7520556dbcdba0fe",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -125,7 +125,7 @@
         {
           "type": "describe",
           "message": "Arrowing down the nav says which row it lands on",
-          "source": "tests/demo.spec.ts:239"
+          "source": "tests/demo.spec.ts:248"
         },
         {
           "type": "action",
@@ -136,13 +136,13 @@
             "width": 164,
             "height": 45
           },
-          "source": "tests/demo.spec.ts:240",
-          "duration": 172
+          "source": "tests/demo.spec.ts:249",
+          "duration": 189
         }
       ]
     },
     {
-      "image": "d62bb0f779fd0f98",
+      "image": "1270a512a04fc7e8",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -157,13 +157,13 @@
             "width": 164,
             "height": 45
           },
-          "source": "tests/demo.spec.ts:242",
-          "duration": 171
+          "source": "tests/demo.spec.ts:251",
+          "duration": 208
         }
       ]
     },
     {
-      "image": "a72377989db87f3c",
+      "image": "3e173f540e467e8b",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -172,7 +172,7 @@
         {
           "type": "describe",
           "message": "? is honest about it: the Send button's Ctrl+Enter is not listed while a link keeps it",
-          "source": "tests/demo.spec.ts:249"
+          "source": "tests/demo.spec.ts:258"
         },
         {
           "type": "assert",
@@ -183,13 +183,13 @@
             "width": 283,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:252",
-          "duration": 151
+          "source": "tests/demo.spec.ts:261",
+          "duration": 271
         }
       ]
     },
     {
-      "image": "d62bb0f779fd0f98",
+      "image": "1270a512a04fc7e8",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -198,7 +198,7 @@
         {
           "type": "describe",
           "message": "From the text field, though, Ctrl+Enter is the button's",
-          "source": "tests/demo.spec.ts:257"
+          "source": "tests/demo.spec.ts:266"
         },
         {
           "type": "action",
@@ -209,13 +209,13 @@
             "width": 967,
             "height": 44
           },
-          "source": "tests/demo.spec.ts:258",
-          "duration": 151
+          "source": "tests/demo.spec.ts:267",
+          "duration": 196
         }
       ]
     },
     {
-      "image": "e85745032f3b4798",
+      "image": "9798f0a3f6c6cd4f",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -230,13 +230,13 @@
             "width": 324,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:260",
-          "duration": 169
+          "source": "tests/demo.spec.ts:269",
+          "duration": 234
         }
       ]
     },
     {
-      "image": "e5230c80bd88491c",
+      "image": "5cd396a53864257e",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -251,19 +251,19 @@
             "width": 322,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:263",
-          "duration": 193
+          "source": "tests/demo.spec.ts:272",
+          "duration": 224
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-toast'))",
-          "source": "tests/demo.spec.ts:265",
-          "duration": 125
+          "source": "tests/demo.spec.ts:274",
+          "duration": 163
         },
         {
           "type": "describe",
           "message": "? lists what's bound — but from a field it is just typing",
-          "source": "tests/demo.spec.ts:267"
+          "source": "tests/demo.spec.ts:276"
         },
         {
           "type": "action",
@@ -274,13 +274,13 @@
             "width": 967,
             "height": 44
           },
-          "source": "tests/demo.spec.ts:269",
-          "duration": 149
+          "source": "tests/demo.spec.ts:278",
+          "duration": 219
         }
       ]
     },
     {
-      "image": "0340f7197809f7c8",
+      "image": "f7b94ba95eab0939",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -295,13 +295,13 @@
             "width": 967,
             "height": 44
           },
-          "source": "tests/demo.spec.ts:270",
-          "duration": 149
+          "source": "tests/demo.spec.ts:279",
+          "duration": 200
         },
         {
           "type": "describe",
           "message": "mod+? reaches the overview even from inside the field",
-          "source": "tests/demo.spec.ts:273"
+          "source": "tests/demo.spec.ts:282"
         },
         {
           "type": "action",
@@ -312,13 +312,13 @@
             "width": 967,
             "height": 44
           },
-          "source": "tests/demo.spec.ts:274",
-          "duration": 162
+          "source": "tests/demo.spec.ts:283",
+          "duration": 193
         }
       ]
     },
     {
-      "image": "8cd1a95d82c11b20",
+      "image": "d644dcedd5010770",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -333,8 +333,8 @@
             "width": 50,
             "height": 22
           },
-          "source": "tests/demo.spec.ts:276",
-          "duration": 161
+          "source": "tests/demo.spec.ts:285",
+          "duration": 205
         },
         {
           "type": "assert",
@@ -345,8 +345,8 @@
             "width": 45,
             "height": 22
           },
-          "source": "tests/demo.spec.ts:277",
-          "duration": 150
+          "source": "tests/demo.spec.ts:286",
+          "duration": 190
         },
         {
           "type": "assert",
@@ -357,13 +357,13 @@
             "width": 34,
             "height": 22
           },
-          "source": "tests/demo.spec.ts:279",
-          "duration": 145
+          "source": "tests/demo.spec.ts:288",
+          "duration": 182
         },
         {
           "type": "describe",
           "message": "The same combination again toggles it closed",
-          "source": "tests/demo.spec.ts:281"
+          "source": "tests/demo.spec.ts:290"
         },
         {
           "type": "action",
@@ -374,13 +374,13 @@
             "width": 967,
             "height": 44
           },
-          "source": "tests/demo.spec.ts:282",
-          "duration": 152
+          "source": "tests/demo.spec.ts:291",
+          "duration": 185
         }
       ]
     },
     {
-      "image": "0340f7197809f7c8",
+      "image": "f7b94ba95eab0939",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -389,7 +389,7 @@
         {
           "type": "describe",
           "message": "An async click spins its own button until the promise settles",
-          "source": "tests/demo.spec.ts:285"
+          "source": "tests/demo.spec.ts:294"
         },
         {
           "type": "action",
@@ -400,13 +400,13 @@
             "width": 98,
             "height": 38
           },
-          "source": "tests/demo.spec.ts:289",
-          "duration": 169
+          "source": "tests/demo.spec.ts:298",
+          "duration": 196
         }
       ]
     },
     {
-      "image": "31c8c61ecf4d6f00",
+      "image": "0d03e971bd50522b",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -421,13 +421,13 @@
             "width": 123,
             "height": 38
           },
-          "source": "tests/demo.spec.ts:290",
-          "duration": 161
+          "source": "tests/demo.spec.ts:299",
+          "duration": 217
         }
       ]
     },
     {
-      "image": "ad7c091144288649",
+      "image": "693833911be55e23",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -442,8 +442,8 @@
             "width": 324,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:294",
-          "duration": 2471
+          "source": "tests/demo.spec.ts:303",
+          "duration": 2017
         },
         {
           "type": "assert",
@@ -454,8 +454,8 @@
             "width": 384,
             "height": 59
           },
-          "source": "tests/demo.spec.ts:295",
-          "duration": 178
+          "source": "tests/demo.spec.ts:304",
+          "duration": 211
         },
         {
           "type": "assert",
@@ -466,13 +466,13 @@
             "width": 98,
             "height": 38
           },
-          "source": "tests/demo.spec.ts:296",
-          "duration": 187
+          "source": "tests/demo.spec.ts:305",
+          "duration": 201
         }
       ]
     },
     {
-      "image": "17a82a0f9f7181a8",
+      "image": "84004f78655fcb48",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -481,18 +481,18 @@
         {
           "type": "describe",
           "message": "Prose rhythm and heading scale",
-          "source": "tests/demo.spec.ts:298"
+          "source": "tests/demo.spec.ts:307"
         },
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 11ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "message": "Aberdeen queue took 13ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./content",
-          "source": "tests/demo.spec.ts:299"
+          "source": "tests/demo.spec.ts:308"
         },
         {
           "type": "check",
@@ -503,13 +503,13 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:300",
-          "duration": 210
+          "source": "tests/demo.spec.ts:309",
+          "duration": 285
         }
       ]
     },
     {
-      "image": "bfec95d44c53fd79",
+      "image": "e3640aae6dc6acd3",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -518,18 +518,18 @@
         {
           "type": "describe",
           "message": "The icon gallery, and its filter",
-          "source": "tests/demo.spec.ts:303"
+          "source": "tests/demo.spec.ts:312"
         },
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 11ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "message": "Aberdeen queue took 10ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./icons",
-          "source": "tests/demo.spec.ts:304"
+          "source": "tests/demo.spec.ts:313"
         },
         {
           "type": "check",
@@ -540,13 +540,13 @@
             "width": 503,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:305",
-          "duration": 177
+          "source": "tests/demo.spec.ts:314",
+          "duration": 232
         }
       ]
     },
     {
-      "image": "a8e5ffde72740c6d",
+      "image": "85a961aff33c2a33",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -561,13 +561,13 @@
             "width": 468,
             "height": 44
           },
-          "source": "tests/demo.spec.ts:306",
-          "duration": 158
+          "source": "tests/demo.spec.ts:315",
+          "duration": 201
         }
       ]
     },
     {
-      "image": "d3325326c9246d2d",
+      "image": "9b417fd086cfe386",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -582,13 +582,13 @@
             "width": 468,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:307",
-          "duration": 151
+          "source": "tests/demo.spec.ts:316",
+          "duration": 200
         }
       ]
     },
     {
-      "image": "984ab245ea1fd9b7",
+      "image": "4b9a97fb4aa8ce6b",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -597,12 +597,18 @@
         {
           "type": "describe",
           "message": "Surfaces: levels, roles, variants and nesting",
-          "source": "tests/demo.spec.ts:309"
+          "source": "tests/demo.spec.ts:318"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 11ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./surfaces",
-          "source": "tests/demo.spec.ts:310"
+          "source": "tests/demo.spec.ts:319"
         },
         {
           "type": "check",
@@ -613,8 +619,8 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:311",
-          "duration": 189
+          "source": "tests/demo.spec.ts:320",
+          "duration": 263
         },
         {
           "type": "assert",
@@ -625,8 +631,8 @@
             "width": 146,
             "height": 33
           },
-          "source": "tests/demo.spec.ts:315",
-          "duration": 167
+          "source": "tests/demo.spec.ts:324",
+          "duration": 190
         },
         {
           "type": "assert",
@@ -637,19 +643,19 @@
             "width": 153,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:316",
-          "duration": 158
+          "source": "tests/demo.spec.ts:325",
+          "duration": 213
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:317",
-          "duration": 2148
+          "source": "tests/demo.spec.ts:326",
+          "duration": 2173
         }
       ]
     },
     {
-      "image": "6623b283412f7042",
+      "image": "d6d9da27c398692c",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -658,7 +664,7 @@
         {
           "type": "describe",
           "message": "The display settings live behind the header's configure button",
-          "source": "tests/demo.spec.ts:320"
+          "source": "tests/demo.spec.ts:329"
         },
         {
           "type": "action",
@@ -669,13 +675,13 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:321",
-          "duration": 163
+          "source": "tests/demo.spec.ts:330",
+          "duration": 199
         }
       ]
     },
     {
-      "image": "7cdf2ed87f43b21e",
+      "image": "483fc9d047f6d152",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -690,8 +696,8 @@
             "width": 66,
             "height": 22
           },
-          "source": "tests/demo.spec.ts:322",
-          "duration": 166
+          "source": "tests/demo.spec.ts:331",
+          "duration": 221
         },
         {
           "type": "check",
@@ -702,8 +708,8 @@
             "width": 89,
             "height": 22
           },
-          "source": "tests/demo.spec.ts:323",
-          "duration": 175
+          "source": "tests/demo.spec.ts:332",
+          "duration": 208
         },
         {
           "type": "check",
@@ -714,8 +720,8 @@
             "width": 42,
             "height": 22
           },
-          "source": "tests/demo.spec.ts:324",
-          "duration": 160
+          "source": "tests/demo.spec.ts:333",
+          "duration": 184
         },
         {
           "type": "assert",
@@ -726,13 +732,13 @@
             "width": 35,
             "height": 28
           },
-          "source": "tests/demo.spec.ts:328",
-          "duration": 151
+          "source": "tests/demo.spec.ts:337",
+          "duration": 196
         },
         {
           "type": "describe",
           "message": "A pick inside the popover drives the live theme",
-          "source": "tests/demo.spec.ts:330"
+          "source": "tests/demo.spec.ts:339"
         },
         {
           "type": "action",
@@ -743,13 +749,13 @@
             "width": 37,
             "height": 28
           },
-          "source": "tests/demo.spec.ts:331",
-          "duration": 148
+          "source": "tests/demo.spec.ts:340",
+          "duration": 190
         }
       ]
     },
     {
-      "image": "9184fe4d3fd99c3b",
+      "image": "841967ec4fd299b0",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -758,7 +764,7 @@
         {
           "type": "describe",
           "message": "Walk on through the pages in the dark",
-          "source": "tests/demo.spec.ts:335"
+          "source": "tests/demo.spec.ts:344"
         },
         {
           "type": "action",
@@ -769,13 +775,13 @@
             "width": 164,
             "height": 45
           },
-          "source": "tests/demo.spec.ts:336",
-          "duration": 153
+          "source": "tests/demo.spec.ts:345",
+          "duration": 258
         }
       ]
     },
     {
-      "image": "6f29ed175c977a94",
+      "image": "9890ed1fc0ae5ec3",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -790,8 +796,8 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:337",
-          "duration": 197
+          "source": "tests/demo.spec.ts:346",
+          "duration": 257
         },
         {
           "type": "action",
@@ -802,13 +808,13 @@
             "width": 164,
             "height": 45
           },
-          "source": "tests/demo.spec.ts:338",
-          "duration": 177
+          "source": "tests/demo.spec.ts:347",
+          "duration": 240
         }
       ]
     },
     {
-      "image": "2ec61c4b1d15680a",
+      "image": "ec456371bf375a0c",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -823,8 +829,8 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:339",
-          "duration": 167
+          "source": "tests/demo.spec.ts:348",
+          "duration": 234
         }
       ]
     }

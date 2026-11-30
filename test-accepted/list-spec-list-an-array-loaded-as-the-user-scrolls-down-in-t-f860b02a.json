@@ -1,0 +1,262 @@
+{
+  "version": 4,
+  "file": "tests/list.spec.ts",
+  "title": "list: an array loaded as the user scrolls down, in the server's order, under a heading for each day",
+  "steps": [
+    {
+      "image": "ec9743122782c53f",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "page",
+          "message": "goto ./tables/inbox",
+          "source": "tests/list.spec.ts:21"
+        },
+        {
+          "type": "describe",
+          "message": "The newest messages load, as many as fill the view and some, with a heading above each day's first",
+          "source": "tests/list.spec.ts:24"
+        },
+        {
+          "type": "assert",
+          "message": "expect count 90 (locator('.s-panel:not(.s-panel-closing)').last().locator(':scope > .s-content')…)",
+          "source": "tests/list.spec.ts:25",
+          "duration": 2019
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"#1000\"",
+          "box": {
+            "x": 219,
+            "y": 104,
+            "width": 1043,
+            "height": 67
+          },
+          "source": "tests/list.spec.ts:26",
+          "duration": 203
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"#999\"",
+          "box": {
+            "x": 219,
+            "y": 171,
+            "width": 1043,
+            "height": 67
+          },
+          "source": "tests/list.spec.ts:27",
+          "duration": 195
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"Friday, November 27\"",
+          "box": {
+            "x": 219,
+            "y": 79,
+            "width": 1043,
+            "height": 25
+          },
+          "source": "tests/list.spec.ts:29",
+          "duration": 202
+        },
+        {
+          "type": "assert",
+          "message": "expect count 23 (locator('.s-panel:not(.s-panel-closing)').last().locator(':scope > .s-content')…)",
+          "source": "tests/list.spec.ts:30",
+          "duration": 179
+        }
+      ]
+    },
+    {
+      "image": "b762bd6dcadd443f",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "describe",
+          "message": "Scrolling down: more load below a view that stays put, and those far above it are left undrawn",
+          "source": "tests/list.spec.ts:32"
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/list.spec.ts:35",
+          "duration": 180
+        }
+      ]
+    },
+    {
+      "image": "ef5e0551b7f718c4",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/list.spec.ts:18",
+          "duration": 932
+        }
+      ]
+    },
+    {
+      "image": "01ae8a4c6bcb2609",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/list.spec.ts:35",
+          "duration": 170
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/list.spec.ts:18",
+          "duration": 915
+        }
+      ]
+    },
+    {
+      "image": "7adf767ada93f911",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/list.spec.ts:35",
+          "duration": 194
+        }
+      ]
+    },
+    {
+      "image": "edfb7f3667984910",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/list.spec.ts:18",
+          "duration": 926
+        }
+      ]
+    },
+    {
+      "image": "a2613f916f4cfcf1",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/list.spec.ts:35",
+          "duration": 165
+        }
+      ]
+    },
+    {
+      "image": "39076f4630576b3a",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/list.spec.ts:18",
+          "duration": 933
+        }
+      ]
+    },
+    {
+      "image": "a5253b3fee8eaef6",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/list.spec.ts:35",
+          "duration": 171
+        }
+      ]
+    },
+    {
+      "image": "6fcb6d6bf69caa8d",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/list.spec.ts:18",
+          "duration": 941
+        }
+      ]
+    },
+    {
+      "image": "ed169040ab2c922b",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/list.spec.ts:35",
+          "duration": 166
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/list.spec.ts:18",
+          "duration": 948
+        }
+      ]
+    },
+    {
+      "image": "ed51408c4081682b",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect text \"Loading…\"",
+          "box": {
+            "x": 219,
+            "y": 779,
+            "width": 1043,
+            "height": 59
+          },
+          "source": "tests/list.spec.ts:44",
+          "duration": 264
+        }
+      ]
+    }
+  ]
+}

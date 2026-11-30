@@ -94,6 +94,59 @@ const showcaseIcons = [
 /** Stands in for the slow server the demo hasn't got. */
 const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
+// ─── Table data ──────────────────────────────────────────────────────────────
+
+// Declared up here, like the icon data, so a mount straight onto a tables route
+// finds it. The contacts are few enough to hold at once; the ledger isn't:
+// `$ledger` is its first rows, to which more are added as the table asks.
+type Contact = { id: number; name: string; email: string; country: string; balance: number };
+const $contacts = A.proxy<Contact[]>(
+	["Ada Lovelace", "Alan Turing", "Barbara Liskov", "Claude Shannon", "Donald Knuth", "Edsger Dijkstra", "Grace Hopper", "Grete Hermann", "John von Neumann", "Margaret Hamilton"]
+		.map((name, i) => ({ id: i + 1, name, email: `${name.split(" ")[0].toLowerCase()}@example.com`, country: ["UK", "UK", "US", "US", "US", "NL", "US", "DE", "HU", "US"][i], balance: ((i * 7919) % 5000) / 7 - 250 })),
+);
+const $contactSearch = A.proxy({ text: "" });
+
+type Transaction = { id: number; date: string; payee: string; amount: number };
+const LEDGER_SIZE = 10000;
+const payees = ["Grocer's", "Rent", "Salary", "Bakery", "Railways", "Book shop", "Power company", "Café", "Hardware store", "Pharmacy"];
+/** Transactions added in the demo, which come after the `LEDGER_SIZE` made up ones. */
+const addedTransactions: Transaction[] = [];
+/** The ledger's `id`th transaction, three a day up to the 26th: as if fetched from a server. */
+function transaction(id: number): Transaction {
+	if (id > LEDGER_SIZE) return addedTransactions[id - LEDGER_SIZE - 1];
+	const payee = payees[(id * 7) % payees.length];
+	const amount = payee === "Salary" ? 3150 : -(((id * 7919) % 20000) / 100 + 2);
+	return { id, date: new Date(Date.UTC(2026, 10, 26 - Math.floor((LEDGER_SIZE - id) / 3))).toISOString().slice(0, 10), payee, amount };
+}
+/** The rows of the ledger that are loaded, their order and the payee searched for: kept here, so the ledger reopens with them. */
+const $ledger = A.proxy(new Map<number, Transaction>());
+const $ledgerSort = A.proxy<S.TableSort<Transaction>>({ field: "date", reverse: true });
+const $ledgerQuery = A.proxy({ payee: "" });
+/** Whether the ledger's server is out of reach, so that loading fails. */
+const $ledgerOffline = A.proxy({ value: false });
+/** The ids of the transactions sorted on a field, those that tie by id: a server's indexes. */
+const ledgerIndexes = new Map<string, number[]>();
+function ledgerIndex(field: keyof Transaction) {
+	let ids = ledgerIndexes.get(field);
+	if (!ids) {
+		const all = Array.from({ length: LEDGER_SIZE + addedTransactions.length }, (_, i) => transaction(i + 1));
+		all.sort((a, b) => a[field] < b[field] ? -1 : a[field] > b[field] ? 1 : a.id - b.id);
+		ledgerIndexes.set(field, ids = all.map((t) => t.id));
+	}
+	return ids;
+}
+type Message = { id: number; from: string; subject: string; date: string };
+const MESSAGE_COUNT = 1000;
+/** The `n`th newest message, four a day: as if fetched from a server. */
+function message(n: number): Message {
+	const subjects = ["Lunch on Friday?", "Your order has shipped", "Minutes of the meeting", "Re: the draft", "Invoice for November", "Photos from the trip"];
+	const from = ["Ada", "Alan", "Barbara", "Claude", "Donald", "Grace"][(n * 5) % 6];
+	return { id: MESSAGE_COUNT - n, from, subject: subjects[(n * 7) % subjects.length], date: new Date(Date.UTC(2026, 10, 27 - Math.floor(n / 4))).toISOString().slice(0, 10) };
+}
+/** Formats an ISO date ("2026-11-26") the way `format` says. */
+const day = (iso: string, format: Intl.DateTimeFormatOptions) => new Date(iso).toLocaleDateString("en-US", { ...format, timeZone: "UTC" });
+const money = (n: number) => n.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
 // ─── Shell ───────────────────────────────────────────────────────────────────
 
 const $navPosition = A.proxy("left") as {value: "left" | "right"};
@@ -143,6 +196,7 @@ const $navItems = A.proxy<S.MenuEntry[]>([
 	// no row of their own — so the sidebar still says where you are.
 	{ label: "Icons",    icon: icons.shapes,             href: "/demo/icons", match: "/demo/icons" },
 	{ label: "Panels",   icon: icons.layers,             href: "/demo/panels"   },
+	{ label: "Tables",   icon: icons.table,              href: "/demo/tables", match: "/demo/tables" },
 	{ separator: true },
 	{ label: "Staffa docs", icon: icons.arrowUpRight, href: "https://wildloop.dev/projects/staffa/", target: "_blank" },
 	{ label: "Aberdeen docs", icon: icons.arrowUpRight, href: "https://wildloop.dev/projects/aberdeen/", target: "_blank" },
@@ -282,6 +336,10 @@ A(() => {
 			// so there is no prefix to walk and nothing would open beneath it. What
 			// belongs there is `ancestors`' job, below.
 			"/demo/thread/[id=integer]":     drawThreadPanel,
+			"/demo/tables":                  drawTables,
+			"/demo/tables/ledger":           drawLedger,
+			"/demo/tables/inbox":            drawInbox,
+			"/demo/tables/ledger/[id=integer]": drawTransaction,
 		},
 		// Where a path that arrives cold — a shared link, a notification — belongs
 		// when it can't say so itself. `/demo/thread/7` has no routed prefix to
@@ -1738,5 +1796,147 @@ setDefaults({ size: "1.25em", strokeWidth: 1.5 });`));
 				});
 			});
 		},
+	});
+}
+
+// ─── Tables ──────────────────────────────────────────────────────────────────
+
+/** Tables holding all their rows: one with rows that are buttons, filtered, grouped, with an add button in its header, and one left to find its own columns. */
+function drawTables($panel: S.Panel) {
+	$panel.title = "Tables";
+	$panel.maxWidth = "medium";
+
+	A("p mt:0 rich='A table given all its rows, which sorts and filters them itself: tap a heading, and again to reverse, or type part of a name. Sorted by country, the rows are grouped by it, by name within each. The balances line up on their last digit, and the `+` in the header adds a contact. Narrower than 30rem, the rows stack into a list.'");
+	S.textline({ placeholder: "Filter by name…", prefix: icons.search, bind: A.ref($contactSearch, "text"), attrs: "mb:$3" });
+	S.table({
+		rows: $contacts,
+		filter: (c) => S.matchWords(c.name, $contactSearch.text),
+		columns: [
+			{ label: "Name", field: "name" },
+			{ label: "Email", field: "email" },
+			{ label: "Country", field: "country", width: "6rem", group: true },
+			{ label: "Balance", field: "balance", align: "end", width: "7rem", cell: (c) => money(c.balance) },
+		],
+		sort: { field: "name" },
+		secondarySorts: [{ field: "name" }],
+		click: (c) => S.toast({ message: `${c.name} was clicked.` }),
+		add: {
+			label: "New contact",
+			click: async () => {
+				const name = await S.prompt("Name of the new contact:");
+				if (name) $contacts.push({ id: Date.now(), name, email: "", country: "US", balance: 0 });
+			},
+		},
+	});
+	A("p rich='Without columns, a table has one for every field of its first row, named after it.'");
+	S.table({
+		rows: [
+			{ firstName: "Ada", last_name: "Lovelace", born: 1815 },
+			{ firstName: "Grace", last_name: "Hopper", born: 1906 },
+			{ firstName: "Alan", last_name: "Turing", born: 1912 },
+		],
+	});
+	A("p rich='The [ledger](/demo/tables/ledger) has ten thousand transactions, which the table has loaded (slowly) a hundred at a time as you scroll down, in the order you pick: by date, newest first, or by amount, either way. Its server searches them by payee, and can be taken offline, for loading to fail.'");
+	A("p rich='A table is an `S.list` of rows. The [inbox](/demo/tables/inbox) is one of its own: messages drawn as they like, loaded thirty at a time into an array, in the order the server sends them.'");
+}
+
+/**
+ * A list loaded bit by bit, into the array it starts out with, in the
+ * server's order, newest first: no order of its own, just the rows as they
+ * come, under a heading for each day.
+ */
+function drawInbox($panel: S.Panel) {
+	$panel.title = "Inbox";
+	$panel.maxWidth = "medium";
+
+	S.list<Message>({
+		attrs: ".s-s.neutral.shadow r:$s-radius-lg overflow:clip",
+		heading: (m) => A("h3 m:0 padding: $1 $3; font-size:0.85em fg:$s-muted border-bottom: 1px solid $s-faint; background: color-mix(in srgb, $s-text 4%, transparent); #", day(m.date, { weekday: "long", month: "long", day: "numeric" })),
+		row: (m) => A("div padding: $2 $3; border-bottom: 1px solid $s-faint;", () => {
+			A("div display:flex align-items:baseline gap:$3", () => {
+				A("strong flex:1 #", m.from);
+				A("span fg:$s-muted font-size:0.85em #", `#${m.id}`);
+			});
+			A("div fg:$s-muted #", m.subject);
+		}),
+		load: async (rows, offset = 0) => {
+			await sleep(500);
+			const count = Math.min(30, MESSAGE_COUNT - offset);
+			rows.push(...Array.from({ length: count }, (_, i) => message(offset + i)));
+			if (offset + count < MESSAGE_COUNT) return offset + count;
+		},
+	});
+}
+
+// What follows stands in for a server: it adds the next transactions of the
+// ledger to `$ledger`, and those that are new, where they belong in it.
+/** The ids of the transactions in an order, of those whose payee has `payee`. */
+function ledgerList(field: keyof Transaction, reverse: boolean | undefined, payee: string) {
+	const ids = reverse ? [...ledgerIndex(field)].reverse() : ledgerIndex(field);
+	return payee ? ids.filter((id) => S.matchWords(transaction(id).payee, payee)) : ids;
+}
+async function loadLedger({ rows, field, reverse, cursor }: S.TableLoad<Transaction, Map<number, Transaction>>) {
+	const ids = ledgerList(field, reverse, $ledgerQuery.payee);
+	await sleep(500);
+	if ($ledgerOffline.value) throw new Error("The ledger's server is out of reach.");
+	// On from the transaction this left off at, which it told the table: how
+	// many there were before it may have changed since.
+	const from = ids.indexOf(cursor as number) + 1;
+	const page = ids.slice(from, from + 100);
+	for (const id of page) rows.set(id, transaction(id));
+	return from + 100 < ids.length ? page[page.length - 1] : undefined;
+}
+function addTransaction() {
+	const added = { id: LEDGER_SIZE + addedTransactions.length + 1, date: "2026-11-27", payee: "Gift", amount: 25 };
+	addedTransactions.push(added);
+	ledgerIndexes.clear();
+	// Pushed to the app if it is among the rows that hold: no further down the ledger than they go.
+	const at = ledgerList($ledgerSort.field, $ledgerSort.reverse, $ledgerQuery.payee).indexOf(added.id);
+	if (at >= 0 && at <= $ledger.size) $ledger.set(added.id, added);
+}
+
+/**
+ * A table on a list too long to load at once: it has the first rows loaded,
+ * and more as the user scrolls down, in the order the user picks, of the
+ * payee searched for. They are kept up to date: a transaction that is added
+ * shows, if it is among them. And they are kept, in `$ledger`, so the ledger
+ * reopens with them at once.
+ */
+function drawLedger($panel: S.Panel) {
+	$panel.title = "Ledger";
+	$panel.maxWidth = "medium";
+
+	A("div display:flex align-items:center gap:$3 mb:$3", () => {
+		A("div flex:1", () => S.textline({ placeholder: "Search payees…", prefix: icons.search, bind: A.ref($ledgerQuery, "payee") }));
+		S.checkbox({ label: "Offline", bind: A.ref($ledgerOffline, "value") });
+		// Emptied rows load afresh.
+		S.iconButton({ icon: icons.refreshCw, tooltip: "Refresh", click: () => $ledger.clear() });
+	});
+	S.table({
+		rows: $ledger,
+		// What the ledger can be loaded by is what it can be sorted on: by date
+		// from new to old only, by amount either way.
+		loadBy: { amount: loadLedger },
+		reverseLoadBy: { date: loadLedger, amount: loadLedger },
+		query: $ledgerQuery,
+		sort: $ledgerSort,
+		columns: [
+			// Grouped by month, while the rows are in date order.
+			{ label: "Date", field: "date", width: "6rem", cell: (t) => day(t.date, { day: "numeric", month: "short" }), group: (t) => day(t.date, { month: "long", year: "numeric" }) },
+			{ label: "Payee", field: "payee" },
+			{ label: "Amount", field: "amount", align: "end", width: "7rem", cell: (t) => money(t.amount) },
+		],
+		href: (t) => `/demo/tables/ledger/${t.id}`,
+		add: { label: "New transaction", click: addTransaction },
+	});
+}
+
+function drawTransaction($panel: S.Panel<{ id: number }>) {
+	const t = transaction($panel.params.id);
+	$panel.title = `Transaction ${t.id}`;
+	$panel.maxWidth = "small";
+	S.box({
+		header: t.payee,
+		content: () => A("p m:0 #", `${money(t.amount)} on ${day(t.date, { dateStyle: "long" })}.`),
 	});
 }

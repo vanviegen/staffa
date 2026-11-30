@@ -4,16 +4,22 @@
   "title": "tabs: URL-linked and scrollable strip",
   "steps": [
     {
-      "image": "08de9146bb17859a",
+      "image": "fcfd4a67d57a77c9",
       "viewport": {
         "width": 1280,
         "height": 900
       },
       "events": [
         {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 10ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
+        },
+        {
           "type": "page",
           "message": "goto ./tabs",
-          "source": "tests/demo.spec.ts:309"
+          "source": "tests/demo.spec.ts:377"
         },
         {
           "type": "check",
@@ -24,13 +30,13 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:310",
-          "duration": 168
+          "source": "tests/demo.spec.ts:378",
+          "duration": 203
         },
         {
           "type": "describe",
           "message": "Click through the URL-linked tabs",
-          "source": "tests/demo.spec.ts:312"
+          "source": "tests/demo.spec.ts:380"
         },
         {
           "type": "action",
@@ -41,13 +47,13 @@
             "width": 78,
             "height": 46
           },
-          "source": "tests/demo.spec.ts:313",
-          "duration": 139
+          "source": "tests/demo.spec.ts:381",
+          "duration": 185
         }
       ]
     },
     {
-      "image": "6ee6b68c6de1ee1b",
+      "image": "4f70511d9aaeac47",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -62,13 +68,13 @@
             "width": 77,
             "height": 46
           },
-          "source": "tests/demo.spec.ts:315",
-          "duration": 148
+          "source": "tests/demo.spec.ts:383",
+          "duration": 200
         }
       ]
     },
     {
-      "image": "d6ca2537cb3f6b66",
+      "image": "79e3f4f7412e1ff2",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -83,8 +89,8 @@
             "width": 1008,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:316",
-          "duration": 147
+          "source": "tests/demo.spec.ts:384",
+          "duration": 219
         },
         {
           "type": "assert",
@@ -95,8 +101,8 @@
             "width": 90,
             "height": 46
           },
-          "source": "tests/demo.spec.ts:317",
-          "duration": 136
+          "source": "tests/demo.spec.ts:385",
+          "duration": 178
         }
       ]
     },
@@ -110,12 +116,12 @@
         {
           "type": "describe",
           "message": "Narrow the window until the second strip overflows, and scroll it by button",
-          "source": "tests/demo.spec.ts:319"
+          "source": "tests/demo.spec.ts:387"
         },
         {
           "type": "page",
           "message": "setViewportSize 640×900",
-          "source": "tests/demo.spec.ts:321"
+          "source": "tests/demo.spec.ts:389"
         },
         {
           "type": "assert",
@@ -126,8 +132,8 @@
             "width": 568,
             "height": 46
           },
-          "source": "tests/demo.spec.ts:324",
-          "duration": 143
+          "source": "tests/demo.spec.ts:392",
+          "duration": 191
         },
         {
           "type": "assert",
@@ -138,8 +144,8 @@
             "width": 568,
             "height": 46
           },
-          "source": "tests/demo.spec.ts:325",
-          "duration": 113
+          "source": "tests/demo.spec.ts:393",
+          "duration": 167
         },
         {
           "type": "action",
@@ -150,8 +156,8 @@
             "width": 38,
             "height": 45
           },
-          "source": "tests/demo.spec.ts:327",
-          "duration": 113
+          "source": "tests/demo.spec.ts:395",
+          "duration": 161
         }
       ]
     },
@@ -171,8 +177,8 @@
             "width": 568,
             "height": 46
           },
-          "source": "tests/demo.spec.ts:328",
-          "duration": 136
+          "source": "tests/demo.spec.ts:396",
+          "duration": 187
         },
         {
           "type": "action",
@@ -183,8 +189,8 @@
             "width": 68,
             "height": 46
           },
-          "source": "tests/demo.spec.ts:331",
-          "duration": 120
+          "source": "tests/demo.spec.ts:399",
+          "duration": 146
         }
       ]
     },
@@ -204,13 +210,13 @@
             "width": 568,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:332",
-          "duration": 119
+          "source": "tests/demo.spec.ts:400",
+          "duration": 176
         },
         {
           "type": "describe",
           "message": "The same scroll strip on its own, holding plain chips",
-          "source": "tests/demo.spec.ts:334"
+          "source": "tests/demo.spec.ts:402"
         },
         {
           "type": "assert",
@@ -221,8 +227,8 @@
             "width": 568,
             "height": 31
           },
-          "source": "tests/demo.spec.ts:337",
-          "duration": 107
+          "source": "tests/demo.spec.ts:405",
+          "duration": 153
         },
         {
           "type": "assert",
@@ -233,8 +239,8 @@
             "width": 568,
             "height": 31
           },
-          "source": "tests/demo.spec.ts:338",
-          "duration": 117
+          "source": "tests/demo.spec.ts:406",
+          "duration": 156
         },
         {
           "type": "action",
@@ -245,8 +251,8 @@
             "width": 38,
             "height": 31
           },
-          "source": "tests/demo.spec.ts:339",
-          "duration": 116
+          "source": "tests/demo.spec.ts:407",
+          "duration": 143
         }
       ]
     },
@@ -266,8 +272,8 @@
             "width": 568,
             "height": 31
           },
-          "source": "tests/demo.spec.ts:340",
-          "duration": 139
+          "source": "tests/demo.spec.ts:408",
+          "duration": 164
         },
         {
           "type": "assert",
@@ -278,8 +284,8 @@
             "width": 62,
             "height": 26
           },
-          "source": "tests/demo.spec.ts:341",
-          "duration": 109
+          "source": "tests/demo.spec.ts:409",
+          "duration": 164
         }
       ]
     }

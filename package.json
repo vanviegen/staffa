@@ -1,6 +1,6 @@
 {
   "name": "staffa",
-  "version": "0.23.3",
+  "version": "0.24.0",
   "description": "An opinionated component library for the Aberdeen reactive UI library.",
   "license": "ISC",
   "author": "",
@@ -39,7 +39,7 @@
     "aberdeen": "^1.22.1"
   },
   "devDependencies": {
-    "aberdeen": "^1.22.1",
+    "aberdeen": "^1.23.3",
     "esbuild": "^0.28.0",
     "http-server": "^14.1.1",
     "jsdom": "^29.1.1",

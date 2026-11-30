@@ -4,16 +4,22 @@
   "title": "panels: an unsaved page parks rather than closing, by any route",
   "steps": [
     {
-      "image": "9bd407300f134c8c",
+      "image": "1e0291773bd471a2",
       "viewport": {
         "width": 1280,
         "height": 900
       },
       "events": [
         {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 11ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
+        },
+        {
           "type": "page",
           "message": "goto ./form/guard",
-          "source": "tests/demo.spec.ts:1116"
+          "source": "tests/demo.spec.ts:1132"
         },
         {
           "type": "check",
@@ -24,19 +30,19 @@
             "width": 1008,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:1117",
-          "duration": 150
+          "source": "tests/demo.spec.ts:1133",
+          "duration": 216
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1118",
-          "duration": 94
+          "source": "tests/demo.spec.ts:1134",
+          "duration": 129
         },
         {
           "type": "describe",
           "message": "Dirty the draft: a ● appears on the crumb and in the tab title",
-          "source": "tests/demo.spec.ts:1120"
+          "source": "tests/demo.spec.ts:1136"
         },
         {
           "type": "action",
@@ -47,13 +53,13 @@
             "width": 1008,
             "height": 44
           },
-          "source": "tests/demo.spec.ts:1121",
-          "duration": 130
+          "source": "tests/demo.spec.ts:1137",
+          "duration": 165
         }
       ]
     },
     {
-      "image": "fcb626968304cdba",
+      "image": "6e46867099b64a04",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -68,13 +74,13 @@
             "width": 6,
             "height": 6
           },
-          "source": "tests/demo.spec.ts:1122",
-          "duration": 133
+          "source": "tests/demo.spec.ts:1138",
+          "duration": 182
         }
       ]
     },
     {
-      "image": "174473ad4d80fb4f",
+      "image": "7a43bea74d08e65e",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -83,13 +89,13 @@
         {
           "type": "describe",
           "message": "Escape can't close it: it parks the page instead, work and all",
-          "source": "tests/demo.spec.ts:1125"
+          "source": "tests/demo.spec.ts:1141"
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1128",
-          "duration": 138
+          "source": "tests/demo.spec.ts:1144",
+          "duration": 186
         },
         {
           "type": "assert",
@@ -100,13 +106,13 @@
             "width": 1080,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1129",
-          "duration": 147
+          "source": "tests/demo.spec.ts:1145",
+          "duration": 219
         },
         {
           "type": "describe",
           "message": "The crumb menu can't close it either: Close is greyed out",
-          "source": "tests/demo.spec.ts:1132"
+          "source": "tests/demo.spec.ts:1148"
         },
         {
           "type": "action",
@@ -117,13 +123,13 @@
             "width": 98,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:1133",
-          "duration": 133
+          "source": "tests/demo.spec.ts:1149",
+          "duration": 186
         }
       ]
     },
     {
-      "image": "ca6e921e9ca04d06",
+      "image": "b57cba3df3a3aae8",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -138,13 +144,13 @@
             "width": 149,
             "height": 36
           },
-          "source": "tests/demo.spec.ts:1134",
-          "duration": 144
+          "source": "tests/demo.spec.ts:1150",
+          "duration": 198
         }
       ]
     },
     {
-      "image": "75850345edb6ad34",
+      "image": "5f4c5bedaa4daf6d",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -153,12 +159,12 @@
         {
           "type": "describe",
           "message": "Closing the tab runs into the browser's are-you-sure",
-          "source": "tests/demo.spec.ts:1137"
+          "source": "tests/demo.spec.ts:1153"
         },
         {
           "type": "describe",
           "message": "Staying brings the page that held the tab back on screen; Save lets it close",
-          "source": "tests/demo.spec.ts:1143"
+          "source": "tests/demo.spec.ts:1159"
         },
         {
           "type": "assert",
@@ -169,8 +175,8 @@
             "width": 1008,
             "height": 44
           },
-          "source": "tests/demo.spec.ts:1145",
-          "duration": 159
+          "source": "tests/demo.spec.ts:1161",
+          "duration": 242
         },
         {
           "type": "action",
@@ -181,13 +187,13 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:1146",
-          "duration": 128
+          "source": "tests/demo.spec.ts:1162",
+          "duration": 169
         }
       ]
     },
     {
-      "image": "3bbc3976cdef9b25",
+      "image": "94fdade0ac85ec2d",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -202,13 +208,13 @@
             "width": 1080,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1148",
-          "duration": 180
+          "source": "tests/demo.spec.ts:1164",
+          "duration": 269
         }
       ]
     },
     {
-      "image": "58a120652b634865",
+      "image": "d9a85dc64ffea9b7",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -217,12 +223,18 @@
         {
           "type": "describe",
           "message": "Pushed onto the playground, the browser's back button parks it too",
-          "source": "tests/demo.spec.ts:1150"
+          "source": "tests/demo.spec.ts:1166"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 13ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./panels",
-          "source": "tests/demo.spec.ts:1153"
+          "source": "tests/demo.spec.ts:1169"
         },
         {
           "type": "check",
@@ -233,8 +245,8 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:1154",
-          "duration": 181
+          "source": "tests/demo.spec.ts:1170",
+          "duration": 227
         }
       ]
     },
@@ -242,7 +254,7 @@
       "gap": "Aim the navigator at Unsaved changes — push, from this panel"
     },
     {
-      "image": "02c294b0742973e5",
+      "image": "8e7b4cca4ebea2a6",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -258,12 +270,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 151
+          "duration": 206
         }
       ]
     },
     {
-      "image": "114f5b480aff5db6",
+      "image": "b760d5bbda4910bc",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -278,13 +290,13 @@
             "width": 1008,
             "height": 44
           },
-          "source": "tests/demo.spec.ts:1156",
-          "duration": 161
+          "source": "tests/demo.spec.ts:1172",
+          "duration": 260
         }
       ]
     },
     {
-      "image": "79e33b3073b91122",
+      "image": "c14138767e7d1e01",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -293,7 +305,7 @@
         {
           "type": "page",
           "message": "goBack",
-          "source": "tests/demo.spec.ts:1157"
+          "source": "tests/demo.spec.ts:1173"
         },
         {
           "type": "check",
@@ -304,14 +316,14 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:1159",
-          "duration": 185
+          "source": "tests/demo.spec.ts:1175",
+          "duration": 240
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1160",
-          "duration": 121
+          "source": "tests/demo.spec.ts:1176",
+          "duration": 155
         },
         {
           "type": "assert",
@@ -322,8 +334,8 @@
             "width": 1080,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1161",
-          "duration": 150
+          "source": "tests/demo.spec.ts:1177",
+          "duration": 190
         },
         {
           "type": "assert",
@@ -334,13 +346,13 @@
             "width": 6,
             "height": 6
           },
-          "source": "tests/demo.spec.ts:1162",
-          "duration": 154
+          "source": "tests/demo.spec.ts:1178",
+          "duration": 197
         },
         {
           "type": "describe",
           "message": "Its crumb brings it back, draft intact",
-          "source": "tests/demo.spec.ts:1164"
+          "source": "tests/demo.spec.ts:1180"
         },
         {
           "type": "action",
@@ -351,13 +363,13 @@
             "width": 98,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:1165",
-          "duration": 147
+          "source": "tests/demo.spec.ts:1181",
+          "duration": 196
         }
       ]
     },
     {
-      "image": "dc8147c0f5403f03",
+      "image": "6fa76b3682a5f7f7",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -372,13 +384,13 @@
             "width": 1008,
             "height": 44
           },
-          "source": "tests/demo.spec.ts:1167",
-          "duration": 158
+          "source": "tests/demo.spec.ts:1183",
+          "duration": 257
         }
       ]
     },
     {
-      "image": "28e70559e7b1923a",
+      "image": "a5d97622d323a59e",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -387,7 +399,7 @@
         {
           "type": "describe",
           "message": "An origin-less link replaces the whole stack — only the unsaved page rides along",
-          "source": "tests/demo.spec.ts:1169"
+          "source": "tests/demo.spec.ts:1185"
         },
         {
           "type": "action",
@@ -398,13 +410,13 @@
             "width": 116,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:1181",
-          "duration": 137
+          "source": "tests/demo.spec.ts:1197",
+          "duration": 171
         }
       ]
     },
     {
-      "image": "646749c57bae387c",
+      "image": "ca6e22e5e6977229",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -419,14 +431,14 @@
             "width": 1008,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:1183",
-          "duration": 135
+          "source": "tests/demo.spec.ts:1199",
+          "duration": 197
         },
         {
           "type": "assert",
           "message": "expect count 4 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1184",
-          "duration": 92
+          "source": "tests/demo.spec.ts:1200",
+          "duration": 120
         },
         {
           "type": "assert",
@@ -437,8 +449,8 @@
             "width": 1080,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1185",
-          "duration": 118
+          "source": "tests/demo.spec.ts:1201",
+          "duration": 166
         },
         {
           "type": "assert",
@@ -449,8 +461,8 @@
             "width": 6,
             "height": 6
           },
-          "source": "tests/demo.spec.ts:1186",
-          "duration": 114
+          "source": "tests/demo.spec.ts:1202",
+          "duration": 170
         }
       ]
     }

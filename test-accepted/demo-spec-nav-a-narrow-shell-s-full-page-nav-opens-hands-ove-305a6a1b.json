@@ -13,12 +13,18 @@
         {
           "type": "page",
           "message": "setViewportSize 480×800",
-          "source": "tests/demo.spec.ts:654"
+          "source": "tests/demo.spec.ts:661"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 11ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./content",
-          "source": "tests/demo.spec.ts:655"
+          "source": "tests/demo.spec.ts:662"
         },
         {
           "type": "check",
@@ -29,13 +35,13 @@
             "width": 480,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:656",
-          "duration": 160
+          "source": "tests/demo.spec.ts:663",
+          "duration": 169
         }
       ]
     },
     {
-      "image": "4e42f9f3af310151",
+      "image": "8a65174b6a06ca64",
       "viewport": {
         "width": 480,
         "height": 800
@@ -44,7 +50,7 @@
         {
           "type": "describe",
           "message": "Escape opens the nav as a full page, the current item focused in its unfolded branch",
-          "source": "tests/demo.spec.ts:662"
+          "source": "tests/demo.spec.ts:669"
         },
         {
           "type": "assert",
@@ -55,8 +61,8 @@
             "width": 480,
             "height": 706
           },
-          "source": "tests/demo.spec.ts:664",
-          "duration": 108
+          "source": "tests/demo.spec.ts:671",
+          "duration": 150
         },
         {
           "type": "assert",
@@ -67,8 +73,8 @@
             "width": 445,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:665",
-          "duration": 113
+          "source": "tests/demo.spec.ts:672",
+          "duration": 140
         },
         {
           "type": "assert",
@@ -79,8 +85,8 @@
             "width": 445,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:666",
-          "duration": 113
+          "source": "tests/demo.spec.ts:673",
+          "duration": 133
         }
       ]
     },
@@ -94,7 +100,7 @@
         {
           "type": "describe",
           "message": "Escape again closes it, handing focus back to the ☰",
-          "source": "tests/demo.spec.ts:668"
+          "source": "tests/demo.spec.ts:675"
         },
         {
           "type": "assert",
@@ -105,13 +111,13 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:670",
-          "duration": 124
+          "source": "tests/demo.spec.ts:677",
+          "duration": 151
         }
       ]
     },
     {
-      "image": "4e42f9f3af310151",
+      "image": "8a65174b6a06ca64",
       "viewport": {
         "width": 480,
         "height": 800
@@ -120,7 +126,7 @@
         {
           "type": "describe",
           "message": "And a third reopens it, ignoring the page still sliding out",
-          "source": "tests/demo.spec.ts:672"
+          "source": "tests/demo.spec.ts:679"
         },
         {
           "type": "assert",
@@ -131,13 +137,13 @@
             "width": 480,
             "height": 706
           },
-          "source": "tests/demo.spec.ts:674",
-          "duration": 97
+          "source": "tests/demo.spec.ts:681",
+          "duration": 145
         },
         {
           "type": "describe",
           "message": "Pick an item: the nav hands over to that screen",
-          "source": "tests/demo.spec.ts:676"
+          "source": "tests/demo.spec.ts:683"
         },
         {
           "type": "action",
@@ -148,8 +154,8 @@
             "width": 462,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:677",
-          "duration": 134
+          "source": "tests/demo.spec.ts:684",
+          "duration": 132
         }
       ]
     },
@@ -169,19 +175,19 @@
             "width": 480,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:678",
-          "duration": 183
+          "source": "tests/demo.spec.ts:685",
+          "duration": 240
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-nav-page:not(.s-nav-page-off)'))",
-          "source": "tests/demo.spec.ts:679",
-          "duration": 2093
+          "source": "tests/demo.spec.ts:686",
+          "duration": 2105
         },
         {
           "type": "describe",
           "message": "Reopen, and dismiss with the ✕: the content stays as it was",
-          "source": "tests/demo.spec.ts:681"
+          "source": "tests/demo.spec.ts:688"
         },
         {
           "type": "action",
@@ -192,13 +198,13 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:682",
-          "duration": 165
+          "source": "tests/demo.spec.ts:689",
+          "duration": 132
         }
       ]
     },
     {
-      "image": "a9e9a8ba328ed560",
+      "image": "ef05d46f8c6ab602",
       "viewport": {
         "width": 480,
         "height": 800
@@ -213,8 +219,8 @@
             "width": 480,
             "height": 706
           },
-          "source": "tests/demo.spec.ts:683",
-          "duration": 130
+          "source": "tests/demo.spec.ts:690",
+          "duration": 156
         },
         {
           "type": "action",
@@ -225,7 +231,7 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:684",
+          "source": "tests/demo.spec.ts:691",
           "duration": 141
         }
       ]
@@ -240,8 +246,8 @@
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-nav-page:not(.s-nav-page-off)'))",
-          "source": "tests/demo.spec.ts:685",
-          "duration": 2110
+          "source": "tests/demo.spec.ts:692",
+          "duration": 2138
         },
         {
           "type": "check",
@@ -252,8 +258,8 @@
             "width": 480,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:686",
-          "duration": 124
+          "source": "tests/demo.spec.ts:693",
+          "duration": 151
         }
       ]
     },
@@ -267,18 +273,18 @@
         {
           "type": "describe",
           "message": "Wander off the menu's map: this page has no row (and no match) anywhere",
-          "source": "tests/demo.spec.ts:688"
+          "source": "tests/demo.spec.ts:695"
         },
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 15ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "message": "Aberdeen queue took 12ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./content",
-          "source": "tests/demo.spec.ts:689"
+          "source": "tests/demo.spec.ts:696"
         },
         {
           "type": "check",
@@ -289,8 +295,8 @@
             "width": 480,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:690",
-          "duration": 156
+          "source": "tests/demo.spec.ts:697",
+          "duration": 206
         },
         {
           "type": "action",
@@ -301,8 +307,8 @@
             "width": 117,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:691",
-          "duration": 149
+          "source": "tests/demo.spec.ts:698",
+          "duration": 135
         }
       ]
     },
@@ -316,7 +322,7 @@
         {
           "type": "describe",
           "message": "Reopen the nav: the menu mounts afresh, but the folds are remembered",
-          "source": "tests/demo.spec.ts:694"
+          "source": "tests/demo.spec.ts:701"
         },
         {
           "type": "action",
@@ -327,13 +333,13 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:695",
-          "duration": 222
+          "source": "tests/demo.spec.ts:702",
+          "duration": 217
         }
       ]
     },
     {
-      "image": "9361e6fb85079e0e",
+      "image": "08d2b147a9fb478b",
       "viewport": {
         "width": 480,
         "height": 800
@@ -348,8 +354,8 @@
             "width": 445,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:696",
-          "duration": 136
+          "source": "tests/demo.spec.ts:703",
+          "duration": 158
         },
         {
           "type": "assert",
@@ -360,8 +366,8 @@
             "width": 445,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:697",
-          "duration": 114
+          "source": "tests/demo.spec.ts:704",
+          "duration": 148
         }
       ]
     },
@@ -375,7 +381,7 @@
         {
           "type": "describe",
           "message": "Enter on an item navigates *and* closes the page, returning focus to the trigger",
-          "source": "tests/demo.spec.ts:699"
+          "source": "tests/demo.spec.ts:706"
         },
         {
           "type": "check",
@@ -386,8 +392,8 @@
             "width": 480,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:702",
-          "duration": 144
+          "source": "tests/demo.spec.ts:709",
+          "duration": 167
         },
         {
           "type": "assert",
@@ -398,8 +404,8 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:703",
-          "duration": 126
+          "source": "tests/demo.spec.ts:710",
+          "duration": 169
         }
       ]
     }

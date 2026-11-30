@@ -1,0 +1,541 @@
+{
+  "version": 4,
+  "file": "tests/table.spec.ts",
+  "title": "table: rows that are buttons, sorting, grouping, adding one, columns of its own, and stacking on a phone",
+  "steps": [
+    {
+      "image": "a1d08e68955cf679",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 17ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+        },
+        {
+          "type": "page",
+          "message": "goto ./tables",
+          "source": "tests/table.spec.ts:22"
+        },
+        {
+          "type": "check",
+          "message": "waitFor",
+          "box": {
+            "x": 219,
+            "y": 251,
+            "width": 400,
+            "height": 42
+          },
+          "source": "tests/table.spec.ts:23",
+          "duration": 276
+        },
+        {
+          "type": "describe",
+          "message": "A row that is a button runs its handler",
+          "source": "tests/table.spec.ts:25"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 219,
+            "y": 506,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:26",
+          "duration": 220
+        }
+      ]
+    },
+    {
+      "image": "6e1cc86f4fdc1647",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect visible",
+          "box": {
+            "x": 878,
+            "y": 821,
+            "width": 384,
+            "height": 61
+          },
+          "source": "tests/table.spec.ts:27",
+          "duration": 259
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1228,
+            "y": 840,
+            "width": 16,
+            "height": 18
+          },
+          "source": "tests/table.spec.ts:29",
+          "duration": 226
+        }
+      ]
+    },
+    {
+      "image": "a1d08e68955cf679",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect count 0 (locator('.s-toast'))",
+          "source": "tests/table.spec.ts:30",
+          "duration": 3039
+        },
+        {
+          "type": "describe",
+          "message": "Typing part of a name shows only the contacts whose name has it",
+          "source": "tests/table.spec.ts:32"
+        },
+        {
+          "type": "action",
+          "message": "fill \"gr\"",
+          "box": {
+            "x": 218,
+            "y": 150,
+            "width": 1045,
+            "height": 44
+          },
+          "source": "tests/table.spec.ts:34",
+          "duration": 228
+        }
+      ]
+    },
+    {
+      "image": "e2a213fa4e3c77ae",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect text /Grace Hopper/, /Grete Hermann/ (locator('.s-table').first().locator('[data-key]'))",
+          "source": "tests/table.spec.ts:35",
+          "duration": 206
+        },
+        {
+          "type": "action",
+          "message": "fill \"\"",
+          "box": {
+            "x": 218,
+            "y": 150,
+            "width": 1045,
+            "height": 44
+          },
+          "source": "tests/table.spec.ts:36",
+          "duration": 222
+        }
+      ]
+    },
+    {
+      "image": "937ad4d503050746",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect count 10 (locator('.s-table').first().locator('[data-key]'))",
+          "source": "tests/table.spec.ts:37",
+          "duration": 221
+        },
+        {
+          "type": "describe",
+          "message": "Tapping a heading sorts on it; tapping it again reverses",
+          "source": "tests/table.spec.ts:39"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1162,
+            "y": 221,
+            "width": 48,
+            "height": 20
+          },
+          "source": "tests/table.spec.ts:41",
+          "duration": 226
+        }
+      ]
+    },
+    {
+      "image": "aae123f65383d1b1",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect attribute value \"aria-sort\" \"ascending\"",
+          "box": {
+            "x": 1115,
+            "y": 212,
+            "width": 112,
+            "height": 38
+          },
+          "source": "tests/table.spec.ts:42",
+          "duration": 242
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"Ada Lovelace\"",
+          "box": {
+            "x": 219,
+            "y": 251,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:43",
+          "duration": 230
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1143,
+            "y": 221,
+            "width": 67,
+            "height": 20
+          },
+          "source": "tests/table.spec.ts:44",
+          "duration": 229
+        }
+      ]
+    },
+    {
+      "image": "759c29c08875c8a3",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect attribute value \"aria-sort\" \"descending\"",
+          "box": {
+            "x": 1115,
+            "y": 212,
+            "width": 112,
+            "height": 38
+          },
+          "source": "tests/table.spec.ts:45",
+          "duration": 248
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"Edsger Dijkstra\"",
+          "box": {
+            "x": 219,
+            "y": 251,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:46",
+          "duration": 240
+        },
+        {
+          "type": "describe",
+          "message": "Sorted by country, the rows are grouped by it, in the order of their names within one",
+          "source": "tests/table.spec.ts:48"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1037,
+            "y": 221,
+            "width": 45,
+            "height": 20
+          },
+          "source": "tests/table.spec.ts:49",
+          "duration": 229
+        }
+      ]
+    },
+    {
+      "image": "dc51277a89730400",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect text \"DE\", \"HU\", \"NL\", \"UK\", \"US\" (getByRole('rowheader'))",
+          "source": "tests/table.spec.ts:50",
+          "duration": 207
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"Ada Lovelace\"",
+          "box": {
+            "x": 219,
+            "y": 499,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:51",
+          "duration": 219
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"Alan Turing\"",
+          "box": {
+            "x": 219,
+            "y": 542,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:52",
+          "duration": 215
+        },
+        {
+          "type": "describe",
+          "message": "The + in the header adds a contact, which lands where the order puts it",
+          "source": "tests/table.spec.ts:54"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 236,
+            "y": 221,
+            "width": 35,
+            "height": 20
+          },
+          "source": "tests/table.spec.ts:55",
+          "duration": 221
+        }
+      ]
+    },
+    {
+      "image": "7fc93cf280eb5ce8",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect count 0 (getByRole('rowheader'))",
+          "source": "tests/table.spec.ts:56",
+          "duration": 2199
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1231,
+            "y": 214,
+            "width": 26,
+            "height": 26
+          },
+          "source": "tests/table.spec.ts:57",
+          "duration": 219
+        }
+      ]
+    },
+    {
+      "image": "856021efb4cac6b1",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "action",
+          "message": "fill \"Frances Allen\"",
+          "box": {
+            "x": 499,
+            "y": 443,
+            "width": 283,
+            "height": 44
+          },
+          "source": "tests/table.spec.ts:58",
+          "duration": 299
+        }
+      ]
+    },
+    {
+      "image": "8bc6bf2d1a38d3bb",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 726,
+            "y": 504,
+            "width": 56,
+            "height": 37
+          },
+          "source": "tests/table.spec.ts:59",
+          "duration": 228
+        }
+      ]
+    },
+    {
+      "image": "49beb6e2dc5d03f3",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect text \"Frances Allen\"",
+          "box": {
+            "x": 219,
+            "y": 506,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:60",
+          "duration": 296
+        },
+        {
+          "type": "describe",
+          "message": "A table without columns has one for every field of its first row",
+          "source": "tests/table.spec.ts:62"
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"First name\", \"Last name\", \"Born\" (locator('.s-table').nth(1).getByRole('columnheader'))",
+          "source": "tests/table.spec.ts:63",
+          "duration": 201
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1216,
+            "y": 771,
+            "width": 27,
+            "height": 20
+          },
+          "source": "tests/table.spec.ts:64",
+          "duration": 216
+        }
+      ]
+    },
+    {
+      "image": "cf798eebe6d21513",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1197,
+            "y": 771,
+            "width": 47,
+            "height": 20
+          },
+          "source": "tests/table.spec.ts:65",
+          "duration": 228
+        }
+      ]
+    },
+    {
+      "image": "3dbf7aa40b9084c5",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "assert",
+          "message": "expect text \"Turing\"",
+          "box": {
+            "x": 219,
+            "y": 801,
+            "width": 1043,
+            "height": 43
+          },
+          "source": "tests/table.spec.ts:66",
+          "duration": 232
+        }
+      ]
+    },
+    {
+      "image": "338cf004fec4ce61",
+      "viewport": {
+        "width": 390,
+        "height": 800
+      },
+      "events": [
+        {
+          "type": "describe",
+          "message": "On a phone, the rows stack into a list; the header keeps what can be tapped",
+          "source": "tests/table.spec.ts:68"
+        },
+        {
+          "type": "page",
+          "message": "setViewportSize 390×800",
+          "source": "tests/table.spec.ts:69"
+        },
+        {
+          "type": "assert",
+          "message": "expect visible",
+          "box": {
+            "x": 36,
+            "y": 371,
+            "width": 242,
+            "height": 22
+          },
+          "source": "tests/table.spec.ts:70",
+          "duration": 237
+        },
+        {
+          "type": "assert",
+          "message": "expect visible",
+          "box": {
+            "x": 273,
+            "y": 308,
+            "width": 48,
+            "height": 20
+          },
+          "source": "tests/table.spec.ts:71",
+          "duration": 155
+        },
+        {
+          "type": "assert",
+          "message": "expect visible",
+          "box": {
+            "x": 341,
+            "y": 301,
+            "width": 26,
+            "height": 26
+          },
+          "source": "tests/table.spec.ts:72",
+          "duration": 149
+        }
+      ]
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "title": "panels: the three navigations, pinning, and the crumb menu",
   "steps": [
     {
-      "image": "d05fb5a406e960dc",
+      "image": "9a1fc61ab94453a4",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -13,12 +13,18 @@
         {
           "type": "page",
           "message": "setViewportSize 1820×900",
-          "source": "tests/demo.spec.ts:949"
+          "source": "tests/demo.spec.ts:956"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 13ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./panels",
-          "source": "tests/demo.spec.ts:950"
+          "source": "tests/demo.spec.ts:957"
         },
         {
           "type": "check",
@@ -29,8 +35,8 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:951",
-          "duration": 236
+          "source": "tests/demo.spec.ts:958",
+          "duration": 266
         }
       ]
     },
@@ -38,7 +44,7 @@
       "gap": "Aim the navigator at Small A — push, from this panel"
     },
     {
-      "image": "d05fb5a406e960dc",
+      "image": "9a1fc61ab94453a4",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -47,7 +53,7 @@
         {
           "type": "describe",
           "message": "A push from the playground opens Small A on top of it",
-          "source": "tests/demo.spec.ts:953"
+          "source": "tests/demo.spec.ts:960"
         },
         {
           "type": "action",
@@ -59,68 +65,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 192
+          "duration": 206
         }
       ]
     },
     {
-      "image": "348c9df00e51c760",
-      "viewport": {
-        "width": 1820,
-        "height": 900
-      },
-      "events": [
-        {
-          "type": "check",
-          "message": "waitFor",
-          "box": {
-            "x": 1280,
-            "y": 60,
-            "width": 540,
-            "height": 797
-          },
-          "source": "tests/demo.spec.ts:955",
-          "duration": 261
-        },
-        {
-          "type": "assert",
-          "message": "expect text \"Panels\", \"Small A\" (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:956",
-          "duration": 157
-        }
-      ]
-    },
-    {
-      "gap": "Aim the navigator at Small B — push, from this panel"
-    },
-    {
-      "image": "964c3a7b86f9113b",
-      "viewport": {
-        "width": 1820,
-        "height": 900
-      },
-      "events": [
-        {
-          "type": "describe",
-          "message": "A from-here push in the playground replaces Small A instead of stacking on it",
-          "source": "tests/demo.spec.ts:958"
-        },
-        {
-          "type": "action",
-          "message": "click",
-          "box": {
-            "x": 1212,
-            "y": 450,
-            "width": 32,
-            "height": 32
-          },
-          "source": "tests/demo.spec.ts:58",
-          "duration": 214
-        }
-      ]
-    },
-    {
-      "image": "bc7ed3f2bdf9c222",
+      "image": "ff46479098eea598",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -136,21 +86,21 @@
             "height": 797
           },
           "source": "tests/demo.spec.ts:962",
-          "duration": 203
+          "duration": 302
         },
         {
           "type": "assert",
-          "message": "expect text \"Panels\", \"Small B\" (locator('.s-crumb'))",
+          "message": "expect text \"Panels\", \"Small A\" (locator('.s-crumb'))",
           "source": "tests/demo.spec.ts:963",
-          "duration": 164
+          "duration": 205
         }
       ]
     },
     {
-      "gap": "Aim the navigator at Small A — push, from this panel"
+      "gap": "Aim the navigator at Small B — push, from this panel"
     },
     {
-      "image": "54a4fec273ce1067",
+      "image": "3b81a6e7c34d16cb",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -158,7 +108,7 @@
       "events": [
         {
           "type": "describe",
-          "message": "The stack-method cell builds on the current panel instead",
+          "message": "A from-here push in the playground replaces Small A instead of stacking on it",
           "source": "tests/demo.spec.ts:965"
         },
         {
@@ -171,12 +121,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 227
+          "duration": 221
         }
       ]
     },
     {
-      "image": "bc12c333639db3bd",
+      "image": "cb83f71efd8eefd6",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -191,8 +141,64 @@
             "width": 540,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:968",
-          "duration": 196
+          "source": "tests/demo.spec.ts:969",
+          "duration": 270
+        },
+        {
+          "type": "assert",
+          "message": "expect text \"Panels\", \"Small B\" (locator('.s-crumb'))",
+          "source": "tests/demo.spec.ts:970",
+          "duration": 211
+        }
+      ]
+    },
+    {
+      "gap": "Aim the navigator at Small A — push, from this panel"
+    },
+    {
+      "image": "eeb1e172b2d7e3d7",
+      "viewport": {
+        "width": 1820,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "describe",
+          "message": "The stack-method cell builds on the current panel instead",
+          "source": "tests/demo.spec.ts:972"
+        },
+        {
+          "type": "action",
+          "message": "click",
+          "box": {
+            "x": 1212,
+            "y": 450,
+            "width": 32,
+            "height": 32
+          },
+          "source": "tests/demo.spec.ts:58",
+          "duration": 232
+        }
+      ]
+    },
+    {
+      "image": "597dc75b22592dac",
+      "viewport": {
+        "width": 1820,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "check",
+          "message": "waitFor",
+          "box": {
+            "x": 1280,
+            "y": 60,
+            "width": 540,
+            "height": 797
+          },
+          "source": "tests/demo.spec.ts:975",
+          "duration": 266
         }
       ]
     },
@@ -200,7 +206,7 @@
       "gap": "Aim the navigator at Small B — push, via the stack"
     },
     {
-      "image": "8fc619823ca3e053",
+      "image": "288a71ec599003bb",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -216,12 +222,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 218
+          "duration": 231
         }
       ]
     },
     {
-      "image": "4a817242087d733e",
+      "image": "a354dc948a242f08",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -236,19 +242,19 @@
             "width": 540,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:973",
-          "duration": 220
+          "source": "tests/demo.spec.ts:980",
+          "duration": 281
         },
         {
           "type": "assert",
           "message": "expect text \"Panels\", \"Small A\", \"Small B\" (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:974",
-          "duration": 119
+          "source": "tests/demo.spec.ts:981",
+          "duration": 155
         },
         {
           "type": "describe",
           "message": "Right-click Small A's crumb: a real link, so the browser's own entries lead the menu",
-          "source": "tests/demo.spec.ts:976"
+          "source": "tests/demo.spec.ts:983"
         },
         {
           "type": "action",
@@ -259,13 +265,13 @@
             "width": 45,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:977",
-          "duration": 181
+          "source": "tests/demo.spec.ts:984",
+          "duration": 174
         }
       ]
     },
     {
-      "image": "3856fc4ba2bd7e25",
+      "image": "a5847f3c8140f37b",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -280,8 +286,8 @@
             "width": 149,
             "height": 36
           },
-          "source": "tests/demo.spec.ts:978",
-          "duration": 172
+          "source": "tests/demo.spec.ts:985",
+          "duration": 220
         },
         {
           "type": "action",
@@ -292,13 +298,13 @@
             "width": 149,
             "height": 36
           },
-          "source": "tests/demo.spec.ts:979",
-          "duration": 189
+          "source": "tests/demo.spec.ts:986",
+          "duration": 185
         }
       ]
     },
     {
-      "image": "157629e052113a49",
+      "image": "733056a526b5ae6f",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -313,13 +319,13 @@
             "width": 12,
             "height": 12
           },
-          "source": "tests/demo.spec.ts:980",
-          "duration": 231
+          "source": "tests/demo.spec.ts:987",
+          "duration": 256
         },
         {
           "type": "describe",
           "message": "Click the first crumb: B closes, and the pinned A parks past the page you land on",
-          "source": "tests/demo.spec.ts:982"
+          "source": "tests/demo.spec.ts:989"
         },
         {
           "type": "action",
@@ -330,13 +336,13 @@
             "width": 40,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:983",
-          "duration": 177
+          "source": "tests/demo.spec.ts:990",
+          "duration": 202
         }
       ]
     },
     {
-      "image": "81be945f00fb6c2d",
+      "image": "969a761ed4452a4e",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -345,8 +351,8 @@
         {
           "type": "assert",
           "message": "expect text \"Panels\", \"Small A\" (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:985",
-          "duration": 215
+          "source": "tests/demo.spec.ts:992",
+          "duration": 250
         },
         {
           "type": "assert",
@@ -357,13 +363,13 @@
             "width": 540,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:986",
-          "duration": 170
+          "source": "tests/demo.spec.ts:993",
+          "duration": 191
         },
         {
           "type": "describe",
           "message": "Its crumb brings it back",
-          "source": "tests/demo.spec.ts:988"
+          "source": "tests/demo.spec.ts:995"
         },
         {
           "type": "action",
@@ -374,13 +380,13 @@
             "width": 61,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:989",
-          "duration": 206
+          "source": "tests/demo.spec.ts:996",
+          "duration": 209
         }
       ]
     },
     {
-      "image": "b0c770d7758bef8a",
+      "image": "5f79f7129cdd927f",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -389,8 +395,8 @@
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-panel-parked'))",
-          "source": "tests/demo.spec.ts:991",
-          "duration": 2278
+          "source": "tests/demo.spec.ts:998",
+          "duration": 2276
         }
       ]
     },
@@ -398,7 +404,7 @@
       "gap": "Aim the navigator at Medium — push, from this panel"
     },
     {
-      "image": "ee19d87e2d585acc",
+      "image": "390d0c75af36a507",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -407,7 +413,7 @@
         {
           "type": "describe",
           "message": "Open a page elsewhere: the pinned panel rides along beneath it",
-          "source": "tests/demo.spec.ts:993"
+          "source": "tests/demo.spec.ts:1000"
         },
         {
           "type": "action",
@@ -419,12 +425,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 286
+          "duration": 240
         }
       ]
     },
     {
-      "image": "49c4b221592579b0",
+      "image": "e8de8278346f7eeb",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -439,20 +445,20 @@
             "width": 1045,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:996",
-          "duration": 226
+          "source": "tests/demo.spec.ts:1003",
+          "duration": 283
         },
         {
           "type": "assert",
           "message": "expect count 3 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:997",
-          "duration": 132
+          "source": "tests/demo.spec.ts:1004",
+          "duration": 171
         },
         {
           "type": "assert",
           "message": "expect text \"Panels\", \"Small A\", \"Medium\" (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:998",
-          "duration": 134
+          "source": "tests/demo.spec.ts:1005",
+          "duration": 163
         },
         {
           "type": "assert",
@@ -463,18 +469,18 @@
             "width": 12,
             "height": 12
           },
-          "source": "tests/demo.spec.ts:999",
-          "duration": 168
+          "source": "tests/demo.spec.ts:1006",
+          "duration": 200
         },
         {
           "type": "describe",
           "message": "A reload restores the whole arrangement, pin and all",
-          "source": "tests/demo.spec.ts:1001"
+          "source": "tests/demo.spec.ts:1008"
         },
         {
           "type": "page",
           "message": "reload",
-          "source": "tests/demo.spec.ts:1002"
+          "source": "tests/demo.spec.ts:1009"
         },
         {
           "type": "check",
@@ -485,14 +491,14 @@
             "width": 1045,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:1003",
-          "duration": 208
+          "source": "tests/demo.spec.ts:1010",
+          "duration": 242
         },
         {
           "type": "assert",
           "message": "expect count 3 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1004",
-          "duration": 140
+          "source": "tests/demo.spec.ts:1011",
+          "duration": 171
         },
         {
           "type": "assert",
@@ -503,13 +509,13 @@
             "width": 12,
             "height": 12
           },
-          "source": "tests/demo.spec.ts:1005",
-          "duration": 176
+          "source": "tests/demo.spec.ts:1012",
+          "duration": 220
         },
         {
           "type": "describe",
           "message": "An explicit Close from the crumb menu still takes the pinned page out — a splice",
-          "source": "tests/demo.spec.ts:1007"
+          "source": "tests/demo.spec.ts:1014"
         },
         {
           "type": "action",
@@ -520,13 +526,13 @@
             "width": 61,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:1008",
-          "duration": 188
+          "source": "tests/demo.spec.ts:1015",
+          "duration": 199
         }
       ]
     },
     {
-      "image": "f5899dfe250cdb53",
+      "image": "90cd458b0867f347",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -541,13 +547,13 @@
             "width": 149,
             "height": 36
           },
-          "source": "tests/demo.spec.ts:1009",
-          "duration": 212
+          "source": "tests/demo.spec.ts:1016",
+          "duration": 230
         }
       ]
     },
     {
-      "image": "0efd5303aa08efee",
+      "image": "b787969f8a225853",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -556,20 +562,20 @@
         {
           "type": "assert",
           "message": "expect text \"Panels\", \"Medium\" (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:1010",
-          "duration": 188
+          "source": "tests/demo.spec.ts:1017",
+          "duration": 240
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-crumb-pin'))",
-          "source": "tests/demo.spec.ts:1011",
-          "duration": 2143
+          "source": "tests/demo.spec.ts:1018",
+          "duration": 2145
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1014",
-          "duration": 144
+          "source": "tests/demo.spec.ts:1021",
+          "duration": 138
         }
       ]
     },
@@ -577,7 +583,7 @@
       "gap": "Aim the navigator at Playground — push, from this panel"
     },
     {
-      "image": "96da50575d62be79",
+      "image": "4626b91a89692b64",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -586,7 +592,7 @@
         {
           "type": "describe",
           "message": "A push to the already-open playground goes back to it; the medium page closes",
-          "source": "tests/demo.spec.ts:1016"
+          "source": "tests/demo.spec.ts:1023"
         },
         {
           "type": "action",
@@ -598,12 +604,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 216
+          "duration": 183
         }
       ]
     },
     {
-      "image": "d05fb5a406e960dc",
+      "image": "9a1fc61ab94453a4",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -618,7 +624,7 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:1019",
+          "source": "tests/demo.spec.ts:1026",
           "duration": 283
         },
         {
@@ -630,13 +636,13 @@
             "width": 1080,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1020",
-          "duration": 224
+          "source": "tests/demo.spec.ts:1027",
+          "duration": 196
         }
       ]
     },
     {
-      "image": "0efd5303aa08efee",
+      "image": "b787969f8a225853",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -645,23 +651,23 @@
         {
           "type": "describe",
           "message": "Browser back and forward replay the arrangements",
-          "source": "tests/demo.spec.ts:1024"
+          "source": "tests/demo.spec.ts:1031"
         },
         {
           "type": "page",
           "message": "goBack",
-          "source": "tests/demo.spec.ts:1025"
+          "source": "tests/demo.spec.ts:1032"
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1027",
-          "duration": 133
+          "source": "tests/demo.spec.ts:1034",
+          "duration": 209
         }
       ]
     },
     {
-      "image": "d05fb5a406e960dc",
+      "image": "9a1fc61ab94453a4",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -670,7 +676,7 @@
         {
           "type": "page",
           "message": "goForward",
-          "source": "tests/demo.spec.ts:1029"
+          "source": "tests/demo.spec.ts:1036"
         },
         {
           "type": "assert",
@@ -681,8 +687,8 @@
             "width": 1080,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1031",
-          "duration": 194
+          "source": "tests/demo.spec.ts:1038",
+          "duration": 217
         }
       ]
     }

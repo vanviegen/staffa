@@ -4,7 +4,7 @@
   "title": "panels: closing splices a column out, reveals what it hid, and recycles what reopens",
   "steps": [
     {
-      "image": "d05fb5a406e960dc",
+      "image": "9a1fc61ab94453a4",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -13,12 +13,18 @@
         {
           "type": "page",
           "message": "setViewportSize 1820×900",
-          "source": "tests/demo.spec.ts:1037"
+          "source": "tests/demo.spec.ts:1044"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 11ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./panels",
-          "source": "tests/demo.spec.ts:1038"
+          "source": "tests/demo.spec.ts:1045"
         },
         {
           "type": "check",
@@ -29,8 +35,8 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:1039",
-          "duration": 270
+          "source": "tests/demo.spec.ts:1046",
+          "duration": 249
         }
       ]
     },
@@ -38,7 +44,7 @@
       "gap": "Aim the navigator at Small A — push, from this panel"
     },
     {
-      "image": "d05fb5a406e960dc",
+      "image": "9a1fc61ab94453a4",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -47,7 +53,7 @@
         {
           "type": "describe",
           "message": "Stack playground → A → B; the playground is crowded out",
-          "source": "tests/demo.spec.ts:1041"
+          "source": "tests/demo.spec.ts:1048"
         },
         {
           "type": "action",
@@ -59,12 +65,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 202
+          "duration": 209
         }
       ]
     },
     {
-      "image": "348c9df00e51c760",
+      "image": "ff46479098eea598",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -79,8 +85,8 @@
             "width": 540,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1043",
-          "duration": 253
+          "source": "tests/demo.spec.ts:1050",
+          "duration": 297
         }
       ]
     },
@@ -88,7 +94,7 @@
       "gap": "Aim the navigator at Small B — push, from this panel"
     },
     {
-      "image": "4114519ade08e0c1",
+      "image": "6c69d060bb14db21",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -104,12 +110,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 249
+          "duration": 233
         }
       ]
     },
     {
-      "image": "b9eaf4eb6c854989",
+      "image": "5fd22ee9990a714d",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -124,25 +130,25 @@
             "width": 540,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1045",
-          "duration": 218
+          "source": "tests/demo.spec.ts:1052",
+          "duration": 265
         },
         {
           "type": "assert",
           "message": "expect count 3 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1046",
-          "duration": 128
+          "source": "tests/demo.spec.ts:1053",
+          "duration": 140
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing):not([inert])'))",
-          "source": "tests/demo.spec.ts:1047",
-          "duration": 127
+          "source": "tests/demo.spec.ts:1054",
+          "duration": 160
         },
         {
           "type": "describe",
           "message": "Delete A — not the top page — and it is spliced out from under B",
-          "source": "tests/demo.spec.ts:1049"
+          "source": "tests/demo.spec.ts:1056"
         },
         {
           "type": "action",
@@ -153,13 +159,13 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:1052",
-          "duration": 190
+          "source": "tests/demo.spec.ts:1059",
+          "duration": 199
         }
       ]
     },
     {
-      "image": "0ecf05a13cdd51f2",
+      "image": "0f0f12ceb3f04d74",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -174,14 +180,14 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:1054",
-          "duration": 251
+          "source": "tests/demo.spec.ts:1061",
+          "duration": 313
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing):not([inert])'))",
-          "source": "tests/demo.spec.ts:1055",
-          "duration": 178
+          "source": "tests/demo.spec.ts:1062",
+          "duration": 182
         },
         {
           "type": "action",
@@ -192,13 +198,13 @@
             "width": 16,
             "height": 18
           },
-          "source": "tests/demo.spec.ts:1060",
-          "duration": 221
+          "source": "tests/demo.spec.ts:1067",
+          "duration": 214
         }
       ]
     },
     {
-      "image": "f45d982c3c12918b",
+      "image": "82a195823b3ec690",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -207,13 +213,13 @@
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-toast'))",
-          "source": "tests/demo.spec.ts:1061",
-          "duration": 2988
+          "source": "tests/demo.spec.ts:1068",
+          "duration": 3024
         }
       ]
     },
     {
-      "image": "4a817242087d733e",
+      "image": "a354dc948a242f08",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -222,12 +228,12 @@
         {
           "type": "describe",
           "message": "The splice is a history entry, so browser back undoes it",
-          "source": "tests/demo.spec.ts:1063"
+          "source": "tests/demo.spec.ts:1070"
         },
         {
           "type": "page",
           "message": "goBack",
-          "source": "tests/demo.spec.ts:1064"
+          "source": "tests/demo.spec.ts:1071"
         },
         {
           "type": "check",
@@ -238,19 +244,19 @@
             "width": 540,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1065",
-          "duration": 173
+          "source": "tests/demo.spec.ts:1072",
+          "duration": 217
         },
         {
           "type": "assert",
           "message": "expect count 3 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1066",
-          "duration": 129
+          "source": "tests/demo.spec.ts:1073",
+          "duration": 152
         },
         {
           "type": "describe",
           "message": "Closing the *top* column frees the room the crowded-out one needs",
-          "source": "tests/demo.spec.ts:1068"
+          "source": "tests/demo.spec.ts:1075"
         },
         {
           "type": "action",
@@ -261,13 +267,13 @@
             "width": 32,
             "height": 32
           },
-          "source": "tests/demo.spec.ts:1071",
-          "duration": 186
+          "source": "tests/demo.spec.ts:1078",
+          "duration": 188
         }
       ]
     },
     {
-      "image": "d39f3674df359664",
+      "image": "6ec06cc18d23bc55",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -282,20 +288,20 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:1073",
-          "duration": 244
+          "source": "tests/demo.spec.ts:1080",
+          "duration": 290
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing)'))",
-          "source": "tests/demo.spec.ts:1074",
-          "duration": 164
+          "source": "tests/demo.spec.ts:1081",
+          "duration": 187
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing):not([inert])'))",
-          "source": "tests/demo.spec.ts:1075",
-          "duration": 161
+          "source": "tests/demo.spec.ts:1082",
+          "duration": 201
         },
         {
           "type": "action",
@@ -306,13 +312,13 @@
             "width": 16,
             "height": 18
           },
-          "source": "tests/demo.spec.ts:1076",
-          "duration": 211
+          "source": "tests/demo.spec.ts:1083",
+          "duration": 244
         }
       ]
     },
     {
-      "image": "348c9df00e51c760",
+      "image": "ff46479098eea598",
       "viewport": {
         "width": 1820,
         "height": 900
@@ -321,8 +327,8 @@
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-toast'))",
-          "source": "tests/demo.spec.ts:1077",
-          "duration": 3051
+          "source": "tests/demo.spec.ts:1084",
+          "duration": 3025
         }
       ]
     },
@@ -330,7 +336,7 @@
       "gap": "Aim the navigator at Small B — push, from this panel"
     },
     {
-      "image": "ed3a39c47ba9d194",
+      "image": "2b255c7f90eec679",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -339,12 +345,12 @@
         {
           "type": "describe",
           "message": "Widen past all three columns, so the playground's navigator stays usable",
-          "source": "tests/demo.spec.ts:1079"
+          "source": "tests/demo.spec.ts:1086"
         },
         {
           "type": "page",
           "message": "setViewportSize 1920×900",
-          "source": "tests/demo.spec.ts:1080"
+          "source": "tests/demo.spec.ts:1087"
         },
         {
           "type": "action",
@@ -356,12 +362,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 270
+          "duration": 219
         }
       ]
     },
     {
-      "image": "49776df30cabc668",
+      "image": "c0421d1e090bae79",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -376,14 +382,14 @@
             "width": 430,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1082",
-          "duration": 247
+          "source": "tests/demo.spec.ts:1089",
+          "duration": 319
         },
         {
           "type": "assert",
           "message": "expect text \"Panels\", \"Small A\", \"Small B\" (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:1083",
-          "duration": 167
+          "source": "tests/demo.spec.ts:1090",
+          "duration": 190
         }
       ]
     },
@@ -391,7 +397,7 @@
       "gap": "Aim the navigator at Small B — replace, from this panel"
     },
     {
-      "image": "6ed652afe35b5a0b",
+      "image": "31a09be6820ea115",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -400,7 +406,7 @@
         {
           "type": "describe",
           "message": "Replace from the playground, aiming at the already-open Small B",
-          "source": "tests/demo.spec.ts:1087"
+          "source": "tests/demo.spec.ts:1094"
         },
         {
           "type": "action",
@@ -412,12 +418,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 226
+          "duration": 235
         }
       ]
     },
     {
-      "image": "6228a6e47842b164",
+      "image": "af06c873e535a781",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -432,8 +438,8 @@
             "width": 46,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:1091",
-          "duration": 217
+          "source": "tests/demo.spec.ts:1098",
+          "duration": 269
         },
         {
           "type": "assert",
@@ -444,13 +450,13 @@
             "width": 430,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1092",
-          "duration": 168
+          "source": "tests/demo.spec.ts:1099",
+          "duration": 196
         }
       ]
     },
     {
-      "image": "24854f1ef975016b",
+      "image": "b48a8eaa03134903",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -459,23 +465,23 @@
         {
           "type": "describe",
           "message": "A replace is a redirect: browser back skips the replaced arrangement",
-          "source": "tests/demo.spec.ts:1095"
+          "source": "tests/demo.spec.ts:1102"
         },
         {
           "type": "page",
           "message": "goBack",
-          "source": "tests/demo.spec.ts:1098"
+          "source": "tests/demo.spec.ts:1105"
         },
         {
           "type": "assert",
           "message": "expect text \"Panels\", \"Small A\" (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:1099",
-          "duration": 205
+          "source": "tests/demo.spec.ts:1106",
+          "duration": 220
         }
       ]
     },
     {
-      "image": "58a120652b634865",
+      "image": "d9a85dc64ffea9b7",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -484,17 +490,23 @@
         {
           "type": "describe",
           "message": "A closing page is torn down at once; only its element lingers, fading",
-          "source": "tests/demo.spec.ts:1101"
+          "source": "tests/demo.spec.ts:1108"
         },
         {
           "type": "page",
           "message": "setViewportSize 1280×900",
-          "source": "tests/demo.spec.ts:1102"
+          "source": "tests/demo.spec.ts:1109"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 11ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./panels",
-          "source": "tests/demo.spec.ts:1103"
+          "source": "tests/demo.spec.ts:1110"
         },
         {
           "type": "check",
@@ -505,8 +517,8 @@
             "width": 1043,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:1104",
-          "duration": 201
+          "source": "tests/demo.spec.ts:1111",
+          "duration": 240
         }
       ]
     },
@@ -514,7 +526,7 @@
       "gap": "Aim the navigator at Sizing & lifecycle — push, from this panel"
     },
     {
-      "image": "ff1c83dcbd856373",
+      "image": "1e2110ea416df815",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -535,7 +547,7 @@
       ]
     },
     {
-      "image": "a3ab2859089038b4",
+      "image": "150d95b0605d51d6",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -550,13 +562,13 @@
             "width": 1080,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:1106",
-          "duration": 206
+          "source": "tests/demo.spec.ts:1113",
+          "duration": 278
         }
       ]
     },
     {
-      "image": "b0a3c19548352edb",
+      "image": "e573b7501caab258",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -571,13 +583,13 @@
             "width": 987,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:1110",
-          "duration": 212
+          "source": "tests/demo.spec.ts:1117",
+          "duration": 246
         }
       ]
     },
     {
-      "image": "e3d235deaf62285c",
+      "image": "5185cfe52d11c9e6",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -586,12 +598,18 @@
         {
           "type": "describe",
           "message": "A page that sets no title lends its first line to the crumb, and closes itself",
-          "source": "tests/demo.spec.ts:1112"
+          "source": "tests/demo.spec.ts:1119"
+        },
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 10ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./panels/untitled",
-          "source": "tests/demo.spec.ts:1113"
+          "source": "tests/demo.spec.ts:1120"
         },
         {
           "type": "check",
@@ -602,8 +620,8 @@
             "width": 505,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:1114",
-          "duration": 164
+          "source": "tests/demo.spec.ts:1121",
+          "duration": 196
         },
         {
           "type": "assert",
@@ -614,8 +632,8 @@
             "width": 100,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:1117",
-          "duration": 137
+          "source": "tests/demo.spec.ts:1124",
+          "duration": 169
         },
         {
           "type": "action",
@@ -626,8 +644,8 @@
             "width": 51,
             "height": 26
           },
-          "source": "tests/demo.spec.ts:1120",
-          "duration": 146
+          "source": "tests/demo.spec.ts:1127",
+          "duration": 153
         }
       ]
     }

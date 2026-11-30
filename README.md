@@ -237,6 +237,7 @@ Every option of every component is documented in TSDoc on its `…Options` inter
 
 - **Layout & containers**: `main` (the app shell: sticky header, optional nav sidebar that collapses to a hamburger on narrow screens, scrollable content area or [panel routes](#panel-stack-navigation), footer; `closeNav` dismisses the collapsed nav), `box`, `form`, `tabs`, `scrollStrip` (+ `revealInStrip`).
 - **Form fields**: `textline`, `textarea`, `checkbox`, `select`, `autocomplete`.
+- **Data**: `list` (a reactive collection of rows, drawn as you like, keeping the user's place; a long list is loaded bit by bit as the user scrolls down), `table` (a `list` under column headings, sorted and filtered).
 - **Actions**: `button`, `iconButton`, `buttonGroup`, `buttonChooser`.
 - **Overlays & feedback**: `dialog` (+ `alert`, `confirm`, `prompt`), `menu`, `menuButton`, `showFloatingMenu`, `addContextMenu`, `toast`, `addTooltip`.
 

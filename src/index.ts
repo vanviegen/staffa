@@ -46,6 +46,8 @@ export { type PanelStack, type Panel, type PanelSize, type PanelAlignment, type 
 export { menu, menuButton, showFloatingMenu, addContextMenu, isFloatingMenuOpen, closeFloatingMenu, type MenuListOptions, type MenuOptions, type MenuEntry, type MenuItem, type MenuSeparator, type FloatingMenuOptions, type ContextMenuOptions } from "./components/menu.js";
 export { dialog, alert, confirm, prompt, isDialogOpen, type DialogOptions } from "./components/dialog.js";
 export { select, type SelectOptions, type SelectOptionInput } from "./components/select.js";
+export { list, type ListOptions, type ListRows, type ListKey } from "./components/list.js";
+export { table, type TableOptions, type TableColumn, type TableLoad, type TableLoaders, type TableSort } from "./components/table.js";
 export { tabs, scrollStrip, revealInStrip, type Tab, type TabsOptions, type ScrollStripOptions } from "./components/tabs.js";
 export { textarea, type TextareaOptions } from "./components/textarea.js";
 export { textline, type TextlineOptions, type TextlineType } from "./components/textline.js";

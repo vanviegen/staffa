@@ -13,18 +13,18 @@
         {
           "type": "page",
           "message": "setViewportSize 900×320",
-          "source": "tests/demo.spec.ts:700"
+          "source": "tests/demo.spec.ts:716"
         },
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 11ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "message": "Aberdeen queue took 10ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./buttons",
-          "source": "tests/demo.spec.ts:701"
+          "source": "tests/demo.spec.ts:717"
         },
         {
           "type": "check",
@@ -35,8 +35,8 @@
             "width": 663,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:702",
-          "duration": 155
+          "source": "tests/demo.spec.ts:718",
+          "duration": 187
         }
       ]
     },
@@ -50,12 +50,12 @@
         {
           "type": "describe",
           "message": "The Panels row starts out below the sidebar's fold",
-          "source": "tests/demo.spec.ts:707"
+          "source": "tests/demo.spec.ts:723"
         },
         {
           "type": "describe",
           "message": "Navigate there from the page's own content; the sidebar scrolls the row into view",
-          "source": "tests/demo.spec.ts:716"
+          "source": "tests/demo.spec.ts:732"
         },
         {
           "type": "action",
@@ -66,8 +66,8 @@
             "width": 196,
             "height": 37
           },
-          "source": "tests/demo.spec.ts:717",
-          "duration": 123
+          "source": "tests/demo.spec.ts:733",
+          "duration": 151
         }
       ]
     },
@@ -87,8 +87,8 @@
             "width": 663,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:718",
-          "duration": 126
+          "source": "tests/demo.spec.ts:734",
+          "duration": 214
         },
         {
           "type": "assert",
@@ -99,13 +99,13 @@
             "width": 164,
             "height": 45
           },
-          "source": "tests/demo.spec.ts:719",
-          "duration": 122
+          "source": "tests/demo.spec.ts:735",
+          "duration": 138
         },
         {
           "type": "describe",
           "message": "The app's name leads home: the highlight and the scroll follow back up",
-          "source": "tests/demo.spec.ts:723"
+          "source": "tests/demo.spec.ts:739"
         },
         {
           "type": "action",
@@ -116,8 +116,8 @@
             "width": 45,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:724",
-          "duration": 107
+          "source": "tests/demo.spec.ts:740",
+          "duration": 138
         }
       ]
     },
@@ -131,18 +131,18 @@
         {
           "type": "describe",
           "message": "A cold deep link arrives with the sidebar already scrolled to its row",
-          "source": "tests/demo.spec.ts:728"
+          "source": "tests/demo.spec.ts:744"
         },
         {
           "type": "console",
           "consoleType": "debug",
           "message": "Aberdeen queue took 11ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./panels",
-          "source": "tests/demo.spec.ts:729"
+          "source": "tests/demo.spec.ts:745"
         },
         {
           "type": "check",
@@ -153,13 +153,13 @@
             "width": 663,
             "height": 43
           },
-          "source": "tests/demo.spec.ts:730",
-          "duration": 133
+          "source": "tests/demo.spec.ts:746",
+          "duration": 227
         }
       ]
     },
     {
-      "image": "b4cb9683e572a536",
+      "image": "4b8b5136d52279dd",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -168,23 +168,23 @@
         {
           "type": "describe",
           "message": "An icon detail has no row of its own; the gallery's `match` claims it",
-          "source": "tests/demo.spec.ts:734"
+          "source": "tests/demo.spec.ts:750"
         },
         {
           "type": "page",
           "message": "setViewportSize 1280×900",
-          "source": "tests/demo.spec.ts:736"
+          "source": "tests/demo.spec.ts:752"
         },
         {
           "type": "console",
           "consoleType": "debug",
           "message": "Aberdeen queue took 10ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./icons/heart",
-          "source": "tests/demo.spec.ts:737"
+          "source": "tests/demo.spec.ts:753"
         },
         {
           "type": "check",
@@ -195,14 +195,14 @@
             "width": 505,
             "height": 59
           },
-          "source": "tests/demo.spec.ts:738",
-          "duration": 201
+          "source": "tests/demo.spec.ts:754",
+          "duration": 245
         },
         {
           "type": "assert",
           "message": "expect text \"Icons\", \"heart\" (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:739",
-          "duration": 160
+          "source": "tests/demo.spec.ts:755",
+          "duration": 179
         },
         {
           "type": "assert",
@@ -213,13 +213,13 @@
             "width": 164,
             "height": 45
           },
-          "source": "tests/demo.spec.ts:740",
-          "duration": 146
+          "source": "tests/demo.spec.ts:756",
+          "duration": 185
         },
         {
           "type": "describe",
           "message": "From a stack without home, the app's name opens it like a nav item would",
-          "source": "tests/demo.spec.ts:742"
+          "source": "tests/demo.spec.ts:758"
         },
         {
           "type": "action",
@@ -230,13 +230,13 @@
             "width": 45,
             "height": 21
           },
-          "source": "tests/demo.spec.ts:743",
-          "duration": 146
+          "source": "tests/demo.spec.ts:759",
+          "duration": 191
         }
       ]
     },
     {
-      "image": "669a8956a45cddc0",
+      "image": "28894d173af4ed35",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -251,14 +251,14 @@
             "width": 1080,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:745",
-          "duration": 146
+          "source": "tests/demo.spec.ts:761",
+          "duration": 198
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-crumb'))",
-          "source": "tests/demo.spec.ts:747",
-          "duration": 2134
+          "source": "tests/demo.spec.ts:763",
+          "duration": 2149
         },
         {
           "type": "assert",
@@ -269,13 +269,13 @@
             "width": 153,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:748",
-          "duration": 164
+          "source": "tests/demo.spec.ts:764",
+          "duration": 184
         }
       ]
     },
     {
-      "image": "9bd407300f134c8c",
+      "image": "1e0291773bd471a2",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -284,18 +284,18 @@
         {
           "type": "describe",
           "message": "With home already in the stack, the logo goes back to it, closing what sat on top",
-          "source": "tests/demo.spec.ts:750"
+          "source": "tests/demo.spec.ts:766"
         },
         {
           "type": "console",
           "consoleType": "debug",
           "message": "Aberdeen queue took 13ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
           "message": "goto ./form/guard",
-          "source": "tests/demo.spec.ts:751"
+          "source": "tests/demo.spec.ts:767"
         },
         {
           "type": "check",
@@ -306,8 +306,8 @@
             "width": 1008,
             "height": 48
           },
-          "source": "tests/demo.spec.ts:752",
-          "duration": 167
+          "source": "tests/demo.spec.ts:768",
+          "duration": 272
         },
         {
           "type": "action",
@@ -318,13 +318,13 @@
             "width": 24,
             "height": 24
           },
-          "source": "tests/demo.spec.ts:753",
-          "duration": 142
+          "source": "tests/demo.spec.ts:769",
+          "duration": 178
         }
       ]
     },
     {
-      "image": "669a8956a45cddc0",
+      "image": "28894d173af4ed35",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -339,8 +339,8 @@
             "width": 1080,
             "height": 797
           },
-          "source": "tests/demo.spec.ts:755",
-          "duration": 194
+          "source": "tests/demo.spec.ts:771",
+          "duration": 212
         },
         {
           "type": "assert",
@@ -351,8 +351,8 @@
             "width": 153,
             "height": 20
           },
-          "source": "tests/demo.spec.ts:756",
-          "duration": 164
+          "source": "tests/demo.spec.ts:772",
+          "duration": 186
         }
       ]
     }

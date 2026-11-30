@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.24.0
+
+- `S.list`: a list of reactive rows, drawn as you like, that keeps the user's place as rows come and go, groups them under headings, and loads a long list bit by bit as the user scrolls, starting over for a new search.
+- `S.table`: a list of rows under column headings, sorted by tapping a heading, optionally filtered and grouped, with rows that are links or buttons and a `+` to add one.
+
 ## 0.23.3
 
 - Pressing a tooltip's anchor (a button, a nav row) hides its tip at once, and it stays hidden until the pointer leaves and comes back, as native tooltips do.
