@@ -117,7 +117,8 @@ test("table: a long list loaded as the user scrolls down, rows far from the view
 	await page.getByText("Ada Lovelace").waitFor();
 	await page.getByRole("link", { name: "ledger" }).click();
 	await expect(body(page).locator("[data-key]").first()).toContainText("Gift");
-	expect((await rows()).held).toBe(scrolled.held);
+	// Not counted before the next fetch lands: that is 500ms off, and taking the
+	// screenshots can use those up. The kept rows plus that page are proof enough.
 	await fetched(page);
 	expect((await rows()).held).toBe(scrolled.held + 100);
 

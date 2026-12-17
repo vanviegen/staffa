@@ -29,16 +29,15 @@ export interface BoxOptions extends ContentOptions {
 }
 
 // Colours, border and shadow come from the `.s-s.neutral.shadow` surface itself
-// (see theme.ts); `.s-box` only does layout. Header/footer are `.neutral` surfaces
-// one level deeper (for the raised shade), with their surface border cancelled
-// down to a single divider.
+// (see theme.ts); `.s-box` only does layout. Header and footer lie on the box's
+// own colour, set off by a single divider.
 A.insertGlobalCss({
 	".s-box": {
 		// position:relative so a headerless box can hang its ✕ in the corner.
 		"&": "display:flex flex-direction:column overflow:hidden r: $s-radius-lg; position:relative",
 		"&:not(:first-child)": "margin-top: $3",
-		"> header": "display:flex align-items:center gap:$2 padding: $2 $3; border:0 border-bottom: 1px solid $s-faint; r:0 font-weight:600",
-		"> footer": "display:flex align-items:center justify-content:flex-end gap:$2 padding: $2 $3; border:0 border-top: 1px solid $s-faint; r:0",
+		"> header": "display:flex align-items:center gap:$2 padding: $2 $3; border-bottom: 1px solid $s-faint; font-weight:600",
+		"> footer": "display:flex align-items:center justify-content:flex-end gap:$2 padding: $2 $3; border-top: 1px solid $s-faint;",
 		"> div": "p:$3 gap:$3",
 		// The ✕ parks at the end of a header row, or floats over the body when there is none.
 		"> header > .s-box-close": "margin-left:auto",
@@ -76,7 +75,7 @@ export function box(opts: BoxOptions | Slot = {}): void {
 			// typeof-guarded: v0.9's removed `close: true`, reaching us from unchecked
 			// JS, would otherwise render a ✕ that does nothing.
 			if (o.header != null) {
-				A("header.s-s.neutral", o.headerAttrs, () => {
+				A("header", o.headerAttrs, () => {
 					drawSlot(o.header);
 					if (typeof o.close === "function") drawCloseButton(o.close);
 				});
@@ -90,7 +89,7 @@ export function box(opts: BoxOptions | Slot = {}): void {
 		});
 
 		A(() => {
-			if (o.footer != null) A("footer.s-s.neutral", o.footerAttrs, () => drawSlot(o.footer));
+			if (o.footer != null) A("footer", o.footerAttrs, () => drawSlot(o.footer));
 		});
 	});
 }

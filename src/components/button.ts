@@ -123,6 +123,13 @@ A.insertGlobalCss({
 		// Focus ring via `outline`, not box-shadow: `.no-shadow` hard-clears box-shadow.
 		"&:focus-visible": "outline: 3px solid $s-focus; outline-offset: 1px;",
 		"&:hover:not([aria-disabled=true])": "filter: brightness(1.06)",
+		// A filled button also rises a pixel under the pointer, its glow spreading
+		// as it does; pressing it (below) sets it down again. Not in an attached
+		// group (buttonGroup.ts), whose buttons have to stay in line.
+		"&:not(.neutral):not(.tonal):not(.outlined):not(.s-attached > *):hover:not(:active):not([aria-disabled=true])":
+			"transform: translateY(-1px)",
+		"&.shadow:not(.neutral):not(.tonal):not(.outlined):hover:not([aria-disabled=true])":
+			"box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.2), 0 2px 4px rgb(0 0 0 / 0.1), 0 8px 22px -6px color-mix(in srgb, $s-bg 70%, transparent);",
 		"&.tonal:hover:not([aria-disabled=true]), &.outlined:hover:not([aria-disabled=true])":
 			"background: color-mix(in srgb, $s-bg 24%, transparent);",
 		// A `.neutral` button is already near-white, so it darkens toward its ink

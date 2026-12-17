@@ -310,8 +310,9 @@ A.insertGlobalCss({
 		"body > &": "margin: calc(-1 * $3)",
 		// Header/footer stretch their background the full width; their inner `.s-bar`
 		// caps to maxWidth and centres. The bar is a `.neutral` surface, so cancel
-		// its border and radius down to just the bottom divider.
-		"> header": "border:0 border-bottom: 1px solid $s-faint; r:0 position:sticky top:0 z-index:10",
+		// its border and radius down to just the bottom divider. A strip of the brand
+		// colour runs along its top edge: an inset shadow, so it takes no layout room.
+		"> header": "border:0 border-bottom: 1px solid $s-faint; r:0 position:sticky top:0 z-index:10 box-shadow: inset 0 2px 0 $s-primary;",
 		"> footer": "border-top: 1px solid $s-faint; fg:$s-muted",
 		// The bar reads `[leading] [title] …spacer… [trailing]`, the spacer being the
 		// trailing slot's own growth (which is what lets a search box live there).
@@ -377,12 +378,14 @@ A.insertGlobalCss({
 	},
 	// Sidebar nav panel. Rows reuse menu.ts's `.s-menu-item`/`.s-menu-sep`, so the
 	// sidebar and the floating dropdown stay visually identical. Borderless and
-	// transparent, so its only chrome is the active item's accent colouring.
+	// transparent, so its only chrome is the current row's pill.
 	".s-nav-panel": {
 		// The horizontal padding keeps rows clear of the content separator and the
-		// shell edge. `--s-nav-w` measures the whole column, hairline included, so
-		// the panel gives that 1px back and the two widths add up to the full page.
-		"&": "display:flex flex-direction:column overflow-y:auto flex-shrink:0 width: calc(var(--s-nav-w) - 1px); padding:$3 gap:$1",
+		// shell edge, adding up to the bar's `$3` with the rows' own `$2` (menu.ts),
+		// so icons line up with the logo above them. `--s-nav-w` measures the whole
+		// column, hairline included, so the panel gives that 1px back and the two
+		// widths add up to the full page.
+		"&": "display:flex flex-direction:column overflow-y:auto flex-shrink:0 width: calc(var(--s-nav-w) - 1px); padding: $3 $2; gap:$1",
 	},
 	// The narrow-screen nav: a full page sliding in over the content from the left,
 	// not a dropdown. Picking an item slides it back out as the chosen screen comes

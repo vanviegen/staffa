@@ -4,7 +4,7 @@
   "title": "table: rows that are buttons, sorting, grouping, adding one, columns of its own, and stacking on a phone",
   "steps": [
     {
-      "image": "a1d08e68955cf679",
+      "image": "08d65c258a1efcba",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -13,8 +13,8 @@
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 17ms",
-          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:170:13"
+          "message": "Aberdeen queue took 13ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
           "type": "page",
@@ -31,7 +31,7 @@
             "height": 42
           },
           "source": "tests/table.spec.ts:23",
-          "duration": 276
+          "duration": 198
         },
         {
           "type": "describe",
@@ -48,12 +48,12 @@
             "height": 43
           },
           "source": "tests/table.spec.ts:26",
-          "duration": 220
+          "duration": 173
         }
       ]
     },
     {
-      "image": "6e1cc86f4fdc1647",
+      "image": "5ddcc1b394a5ef1c",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -69,24 +69,24 @@
             "height": 61
           },
           "source": "tests/table.spec.ts:27",
-          "duration": 259
+          "duration": 195
         },
         {
           "type": "action",
           "message": "click",
           "box": {
-            "x": 1228,
+            "x": 1229,
             "y": 840,
-            "width": 16,
+            "width": 15,
             "height": 18
           },
           "source": "tests/table.spec.ts:29",
-          "duration": 226
+          "duration": 164
         }
       ]
     },
     {
-      "image": "a1d08e68955cf679",
+      "image": "08d65c258a1efcba",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -96,7 +96,7 @@
           "type": "assert",
           "message": "expect count 0 (locator('.s-toast'))",
           "source": "tests/table.spec.ts:30",
-          "duration": 3039
+          "duration": 2955
         },
         {
           "type": "describe",
@@ -113,12 +113,12 @@
             "height": 44
           },
           "source": "tests/table.spec.ts:34",
-          "duration": 228
+          "duration": 152
         }
       ]
     },
     {
-      "image": "e2a213fa4e3c77ae",
+      "image": "581cbd26405b8b84",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -128,7 +128,7 @@
           "type": "assert",
           "message": "expect text /Grace Hopper/, /Grete Hermann/ (locator('.s-table').first().locator('[data-key]'))",
           "source": "tests/table.spec.ts:35",
-          "duration": 206
+          "duration": 147
         },
         {
           "type": "action",
@@ -140,12 +140,12 @@
             "height": 44
           },
           "source": "tests/table.spec.ts:36",
-          "duration": 222
+          "duration": 159
         }
       ]
     },
     {
-      "image": "937ad4d503050746",
+      "image": "2241d3eac57b7267",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -155,7 +155,7 @@
           "type": "assert",
           "message": "expect count 10 (locator('.s-table').first().locator('[data-key]'))",
           "source": "tests/table.spec.ts:37",
-          "duration": 221
+          "duration": 144
         },
         {
           "type": "describe",
@@ -166,18 +166,18 @@
           "type": "action",
           "message": "click",
           "box": {
-            "x": 1162,
+            "x": 1161,
             "y": 221,
-            "width": 48,
+            "width": 49,
             "height": 20
           },
           "source": "tests/table.spec.ts:41",
-          "duration": 226
+          "duration": 163
         }
       ]
     },
     {
-      "image": "aae123f65383d1b1",
+      "image": "d66500fd8b7cc6ab",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -193,7 +193,7 @@
             "height": 38
           },
           "source": "tests/table.spec.ts:42",
-          "duration": 242
+          "duration": 175
         },
         {
           "type": "assert",
@@ -205,24 +205,24 @@
             "height": 43
           },
           "source": "tests/table.spec.ts:43",
-          "duration": 230
+          "duration": 164
         },
         {
           "type": "action",
           "message": "click",
           "box": {
-            "x": 1143,
+            "x": 1141,
             "y": 221,
-            "width": 67,
+            "width": 68,
             "height": 20
           },
           "source": "tests/table.spec.ts:44",
-          "duration": 229
+          "duration": 161
         }
       ]
     },
     {
-      "image": "759c29c08875c8a3",
+      "image": "5e3ea21f03c51201",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -238,7 +238,7 @@
             "height": 38
           },
           "source": "tests/table.spec.ts:45",
-          "duration": 248
+          "duration": 177
         },
         {
           "type": "assert",
@@ -250,7 +250,7 @@
             "height": 43
           },
           "source": "tests/table.spec.ts:46",
-          "duration": 240
+          "duration": 161
         },
         {
           "type": "describe",
@@ -263,16 +263,16 @@
           "box": {
             "x": 1037,
             "y": 221,
-            "width": 45,
+            "width": 48,
             "height": 20
           },
           "source": "tests/table.spec.ts:49",
-          "duration": 229
+          "duration": 147
         }
       ]
     },
     {
-      "image": "dc51277a89730400",
+      "image": "24c362c3c1721697",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -282,7 +282,7 @@
           "type": "assert",
           "message": "expect text \"DE\", \"HU\", \"NL\", \"UK\", \"US\" (getByRole('rowheader'))",
           "source": "tests/table.spec.ts:50",
-          "duration": 207
+          "duration": 137
         },
         {
           "type": "assert",
@@ -294,7 +294,7 @@
             "height": 43
           },
           "source": "tests/table.spec.ts:51",
-          "duration": 219
+          "duration": 160
         },
         {
           "type": "assert",
@@ -306,7 +306,7 @@
             "height": 43
           },
           "source": "tests/table.spec.ts:52",
-          "duration": 215
+          "duration": 159
         },
         {
           "type": "describe",
@@ -319,16 +319,16 @@
           "box": {
             "x": 236,
             "y": 221,
-            "width": 35,
+            "width": 36,
             "height": 20
           },
           "source": "tests/table.spec.ts:55",
-          "duration": 221
+          "duration": 154
         }
       ]
     },
     {
-      "image": "7fc93cf280eb5ce8",
+      "image": "08d65c258a1efcba",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -338,24 +338,24 @@
           "type": "assert",
           "message": "expect count 0 (getByRole('rowheader'))",
           "source": "tests/table.spec.ts:56",
-          "duration": 2199
+          "duration": 2124
         },
         {
           "type": "action",
           "message": "click",
           "box": {
             "x": 1231,
-            "y": 214,
+            "y": 215,
             "width": 26,
             "height": 26
           },
           "source": "tests/table.spec.ts:57",
-          "duration": 219
+          "duration": 165
         }
       ]
     },
     {
-      "image": "856021efb4cac6b1",
+      "image": "40bf2ed83153c5a2",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -371,12 +371,12 @@
             "height": 44
           },
           "source": "tests/table.spec.ts:58",
-          "duration": 299
+          "duration": 240
         }
       ]
     },
     {
-      "image": "8bc6bf2d1a38d3bb",
+      "image": "09e438f89b853764",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -386,18 +386,18 @@
           "type": "action",
           "message": "click",
           "box": {
-            "x": 726,
+            "x": 725,
             "y": 504,
             "width": 56,
             "height": 37
           },
           "source": "tests/table.spec.ts:59",
-          "duration": 228
+          "duration": 168
         }
       ]
     },
     {
-      "image": "49beb6e2dc5d03f3",
+      "image": "b15f6f28d4b5c642",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -413,7 +413,7 @@
             "height": 43
           },
           "source": "tests/table.spec.ts:60",
-          "duration": 296
+          "duration": 228
         },
         {
           "type": "describe",
@@ -424,24 +424,24 @@
           "type": "assert",
           "message": "expect text \"First name\", \"Last name\", \"Born\" (locator('.s-table').nth(1).getByRole('columnheader'))",
           "source": "tests/table.spec.ts:63",
-          "duration": 201
+          "duration": 124
         },
         {
           "type": "action",
           "message": "click",
           "box": {
-            "x": 1216,
+            "x": 1215,
             "y": 771,
-            "width": 27,
+            "width": 29,
             "height": 20
           },
           "source": "tests/table.spec.ts:64",
-          "duration": 216
+          "duration": 149
         }
       ]
     },
     {
-      "image": "cf798eebe6d21513",
+      "image": "451f916c3b8425d9",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -451,18 +451,18 @@
           "type": "action",
           "message": "click",
           "box": {
-            "x": 1197,
+            "x": 1196,
             "y": 771,
-            "width": 47,
+            "width": 48,
             "height": 20
           },
           "source": "tests/table.spec.ts:65",
-          "duration": 228
+          "duration": 162
         }
       ]
     },
     {
-      "image": "3dbf7aa40b9084c5",
+      "image": "2ab17e1a5c61307e",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -478,12 +478,12 @@
             "height": 43
           },
           "source": "tests/table.spec.ts:66",
-          "duration": 232
+          "duration": 165
         }
       ]
     },
     {
-      "image": "338cf004fec4ce61",
+      "image": "4b75dd2e448227fd",
       "viewport": {
         "width": 390,
         "height": 800
@@ -505,35 +505,35 @@
           "box": {
             "x": 36,
             "y": 371,
-            "width": 242,
+            "width": 246,
             "height": 22
           },
           "source": "tests/table.spec.ts:70",
-          "duration": 237
+          "duration": 198
         },
         {
           "type": "assert",
           "message": "expect visible",
           "box": {
-            "x": 273,
+            "x": 276,
             "y": 308,
             "width": 48,
             "height": 20
           },
           "source": "tests/table.spec.ts:71",
-          "duration": 155
+          "duration": 126
         },
         {
           "type": "assert",
           "message": "expect visible",
           "box": {
             "x": 341,
-            "y": 301,
+            "y": 302,
             "width": 26,
             "height": 26
           },
           "source": "tests/table.spec.ts:72",
-          "duration": 149
+          "duration": 131
         }
       ]
     }

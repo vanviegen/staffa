@@ -197,23 +197,31 @@ A.insertGlobalCss({
 	// revealed row (the scrollIntoView in `drawLeaf`) clear of the scrollport edge.
 	".s-menu-item":
 		"display:flex align-items:center gap:$2 w:100% scroll-margin:$2 " +
-		"padding: $m2 0; line-height:1.1 r:$s-radius cursor:pointer text-align:left font-weight:450 " +
+		"padding: $m2 $2; line-height:1.1 r:$s-radius cursor:pointer text-align:left font-weight:450 " +
 		"font-size:0.9em border:0 background:transparent fg:$s-text text-decoration:none " +
-		"transition: color 0.12s, transform 0.12s, text-shadow 0.12s;",
+		"transition: color 0.12s, background 0.12s, transform 0.12s, text-shadow 0.12s;",
 	".s-menu-item:focus-visible:not([aria-current=page]), .s-menu-item:hover:not([aria-disabled=true]):not([aria-current=page])":
 		"filter:none color: color-mix(in lab, $s-primary 33%, $s-text);",
+	// The pointer's band, which yields to the focus band below where both apply.
+	".s-menu-item:hover:not([aria-disabled=true]):not([aria-current=page]):not(:focus-visible)":
+		"background: color-mix(in srgb, $s-text 6%, transparent);",
+	// The current row: a pill tinted with the accent, which is deepened toward the
+	// ink for the label, so it reads on any ground. `filter:none` also keeps the
+	// global `a:hover` brighten off it.
+	// Its icon takes the accent at full strength, and a short bar of it marks the
+	// pill's leading edge.
+	".s-menu-item[aria-current=page]": {
+		"&":
+			"color: color-mix(in oklab, $s-accent, $s-text 25%); background: color-mix(in srgb, $s-accent 13%, transparent); font-weight:600 filter:none position:relative",
+		"> .s-menu-icon": "color:$s-accent",
+		"&::before": "content:'' position:absolute left:0 top:25% bottom:25% width:3px r:99px background:$s-accent",
+	},
 	// Arrowing through a list is aiming blind unless the row you are on says so, and
-	// the hover colour alone doesn't — least of all on the current-page row, which
-	// already wears the accent. So: a tinted band, plus the theme's focus ring, inset
-	// because a row runs the full width of its list and an outset ring would clip.
+	// a band alone doesn't — the pointer's leaves one too, and the current row wears
+	// one already. So: a tinted band, plus the theme's focus ring, inset because a
+	// row runs the full width of its list and an outset ring would clip.
 	".s-menu-item:focus-visible":
 		"outline-offset:-2px background: color-mix(in srgb, $s-accent 14%, transparent);",
-	// The active row is simply drawn in the surface's accent — no glow, no brightening.
-	// `filter:none` also keeps the global `a:hover` brighten off it.
-	".s-menu-item[aria-current=page]": "color:$s-accent filter:none",
-	// Dropdown rows bring their own horizontal padding; the panel's thin `$1` inset
-	// alone leaves labels nearly touching its edge. Sidebar rows stay flush.
-	".s-menu-list .s-menu-item": "padding-inline:$2",
 	".s-menu-item[aria-disabled=true]":
 		"opacity:0.45 cursor:not-allowed pointer-events:none",
 	".s-menu-icon": "flex-shrink:0",

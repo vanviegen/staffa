@@ -60,7 +60,8 @@ A.insertGlobalCss({
 		"&.hidden": "opacity:0 pointer-events:none",
 	},
 	// Border, radius and the deep floating shadow come from the panel's
-	// `.s-s.neutral.extra-shadow` surface (see theme.ts).
+	// `.s-s.neutral.extra-shadow` surface (see theme.ts). Header and footer lie on
+	// its own colour, set off by a single divider, as a box's do.
 	".s-dialog": {
 		"&":
 			"position:fixed z-index:200 top:50% left:50% " +
@@ -71,10 +72,10 @@ A.insertGlobalCss({
 			"transition: opacity 0.2s ease-out, transform 0.2s ease-out;",
 		"> header":
 			"display:flex align-items:center gap:$2 padding: $2 $3; " +
-			"border:0 border-bottom: 1px solid $s-faint; r:0 font-weight:600 flex-shrink:0",
+			"border-bottom: 1px solid $s-faint; font-weight:600 flex-shrink:0",
 		"> footer":
 			"display:flex align-items:center justify-content:flex-end gap:$2 padding: $2 $3; " +
-			"border:0 border-top: 1px solid $s-faint; r:0 flex-shrink:0",
+			"border-top: 1px solid $s-faint; flex-shrink:0",
 		"> div": "p:$3 gap:$3 display:flex flex-direction:column overflow-y:auto flex:1 min-height:0",
 		"&.hidden": "opacity:0 pointer-events:none transform: translate(-50%, calc(-50% + 20px)); pointer-events:none",
 	},
@@ -157,7 +158,7 @@ mountPortal(() => {
 					// withdrawn with the header), rather than pointing at an id that
 					// isn't there.
 					A("aria-labelledby=", labelId);
-					A("header.s-s.neutral id=", labelId, opts.headerAttrs, () => drawSlot(opts.header));
+					A("header id=", labelId, opts.headerAttrs, () => drawSlot(opts.header));
 				}
 			});
 
@@ -167,7 +168,7 @@ mountPortal(() => {
 
 			A(() => {
 				if (opts.footer != null) {
-					A("footer.s-s.neutral", opts.footerAttrs, () => drawSlot(opts.footer));
+					A("footer", opts.footerAttrs, () => drawSlot(opts.footer));
 				}
 			});
 		}) as HTMLElement;

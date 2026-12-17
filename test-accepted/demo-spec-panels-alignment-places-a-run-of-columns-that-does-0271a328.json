@@ -4,7 +4,7 @@
   "title": "panels: alignment places a run of columns that doesn't fill the area",
   "steps": [
     {
-      "image": "cc6eaa57548ae34f",
+      "image": "308f6ff760e6f78f",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -18,7 +18,7 @@
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 11ms",
+          "message": "Aberdeen queue took 13ms",
           "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
@@ -36,15 +36,16 @@
             "height": 43
           },
           "source": "tests/demo.spec.ts:924",
-          "duration": 261
+          "duration": 228
         }
       ]
     },
     {
-      "gap": "Aim the navigator at Small A — push, from this panel"
+      "gap": "Aim the navigator at Small A — push, from this panel",
+      "source": "tests/demo.spec.ts:53"
     },
     {
-      "image": "cc6eaa57548ae34f",
+      "image": "308f6ff760e6f78f",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -60,12 +61,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 196
+          "duration": 162
         }
       ]
     },
     {
-      "image": "b48a8eaa03134903",
+      "image": "dc42c402e2783b46",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -81,15 +82,16 @@
             "height": 797
           },
           "source": "tests/demo.spec.ts:926",
-          "duration": 297
+          "duration": 257
         }
       ]
     },
     {
-      "gap": "Set Alignment to left in the display settings"
+      "gap": "Set Alignment to left in the display settings",
+      "source": "tests/demo.spec.ts:67"
     },
     {
-      "image": "02811c39377f4c83",
+      "image": "7f7077b34df97a35",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -109,15 +111,16 @@
           "type": "screenshot",
           "message": "alignment-left",
           "source": "tests/demo.spec.ts:941",
-          "duration": 231
+          "duration": 196
         }
       ]
     },
     {
-      "gap": "Set Alignment to right in the display settings"
+      "gap": "Set Alignment to right in the display settings",
+      "source": "tests/demo.spec.ts:67"
     },
     {
-      "image": "ba06a225e5681f76",
+      "image": "be154c5effcc6473",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -127,15 +130,16 @@
           "type": "screenshot",
           "message": "alignment-right",
           "source": "tests/demo.spec.ts:944",
-          "duration": 257
+          "duration": 199
         }
       ]
     },
     {
-      "gap": "Set Alignment to spaced in the display settings"
+      "gap": "Set Alignment to spaced in the display settings",
+      "source": "tests/demo.spec.ts:67"
     },
     {
-      "image": "b357e577bf382f09",
+      "image": "468c610dd3488b80",
       "viewport": {
         "width": 1920,
         "height": 900
@@ -150,7 +154,7 @@
           "type": "screenshot",
           "message": "alignment-spaced",
           "source": "tests/demo.spec.ts:949",
-          "duration": 244
+          "duration": 194
         }
       ]
     }

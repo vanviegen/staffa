@@ -62,9 +62,9 @@ A.insertGlobalCss({
 	".s-help": "font-size:0.82em fg:$s-muted",
 	".s-error": "font-size:0.82em fg:$s-danger",
 	".s-input": {
-		// Derived from the surrounding surface — its background nudged toward its ink —
-		// so the field adapts to any surface and mode, with no fixed input colour.
-		"&": "w:100% background: color-mix(in oklab, $s-bg, $s-text 4%); color:$s-text border: 1px solid $s-faint; r:$s-radius padding: 0.55em 0.7em; transition: border-color 0.15s, box-shadow 0.15s;",
+		// The surrounding surface's own colour, set off by its border, so the field
+		// adapts to any surface and mode, with no fixed input colour.
+		"&": "w:100% background:$s-bg color:$s-text border: 1px solid $s-faint; r:$s-radius padding: 0.55em 0.7em; transition: border-color 0.15s, box-shadow 0.15s;",
 		"&:hover:not(:disabled)": "border-color: color-mix(in oklab, $s-text, $s-bg 55%);",
 		"&:focus-visible": "border-color:$s-accent box-shadow: 0 0 0 3px $s-focus; outline:none",
 "&[aria-invalid=true]": "border-color:$s-danger",

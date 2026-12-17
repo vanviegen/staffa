@@ -4,12 +4,18 @@
   "title": "list: an array loaded as the user scrolls down, in the server's order, under a heading for each day",
   "steps": [
     {
-      "image": "ec9743122782c53f",
+      "image": "2b250050e1976e34",
       "viewport": {
         "width": 1280,
         "height": 900
       },
       "events": [
+        {
+          "type": "console",
+          "consoleType": "debug",
+          "message": "Aberdeen queue took 14ms",
+          "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
+        },
         {
           "type": "page",
           "message": "goto ./tables/inbox",
@@ -24,7 +30,7 @@
           "type": "assert",
           "message": "expect count 90 (locator('.s-panel:not(.s-panel-closing)').last().locator(':scope > .s-content')…)",
           "source": "tests/list.spec.ts:25",
-          "duration": 2019
+          "duration": 1973
         },
         {
           "type": "assert",
@@ -36,7 +42,7 @@
             "height": 67
           },
           "source": "tests/list.spec.ts:26",
-          "duration": 203
+          "duration": 161
         },
         {
           "type": "assert",
@@ -48,7 +54,7 @@
             "height": 67
           },
           "source": "tests/list.spec.ts:27",
-          "duration": 195
+          "duration": 148
         },
         {
           "type": "assert",
@@ -60,18 +66,18 @@
             "height": 25
           },
           "source": "tests/list.spec.ts:29",
-          "duration": 202
+          "duration": 165
         },
         {
           "type": "assert",
           "message": "expect count 23 (locator('.s-panel:not(.s-panel-closing)').last().locator(':scope > .s-content')…)",
           "source": "tests/list.spec.ts:30",
-          "duration": 179
+          "duration": 147
         }
       ]
     },
     {
-      "image": "b762bd6dcadd443f",
+      "image": "eb4083f7fe333ac0",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -86,48 +92,18 @@
           "type": "wait",
           "message": "waitForTimeout 50ms",
           "source": "tests/list.spec.ts:35",
-          "duration": 180
-        }
-      ]
-    },
-    {
-      "image": "ef5e0551b7f718c4",
-      "viewport": {
-        "width": 1280,
-        "height": 900
-      },
-      "events": [
-        {
-          "type": "wait",
-          "message": "waitForTimeout 800ms",
-          "source": "tests/list.spec.ts:18",
-          "duration": 932
-        }
-      ]
-    },
-    {
-      "image": "01ae8a4c6bcb2609",
-      "viewport": {
-        "width": 1280,
-        "height": 900
-      },
-      "events": [
-        {
-          "type": "wait",
-          "message": "waitForTimeout 50ms",
-          "source": "tests/list.spec.ts:35",
-          "duration": 170
+          "duration": 152
         },
         {
           "type": "wait",
           "message": "waitForTimeout 800ms",
           "source": "tests/list.spec.ts:18",
-          "duration": 915
+          "duration": 889
         }
       ]
     },
     {
-      "image": "7adf767ada93f911",
+      "image": "b2bf3885dc481952",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -137,108 +113,102 @@
           "type": "wait",
           "message": "waitForTimeout 50ms",
           "source": "tests/list.spec.ts:35",
-          "duration": 194
-        }
-      ]
-    },
-    {
-      "image": "edfb7f3667984910",
-      "viewport": {
-        "width": 1280,
-        "height": 900
-      },
-      "events": [
-        {
-          "type": "wait",
-          "message": "waitForTimeout 800ms",
-          "source": "tests/list.spec.ts:18",
-          "duration": 926
-        }
-      ]
-    },
-    {
-      "image": "a2613f916f4cfcf1",
-      "viewport": {
-        "width": 1280,
-        "height": 900
-      },
-      "events": [
-        {
-          "type": "wait",
-          "message": "waitForTimeout 50ms",
-          "source": "tests/list.spec.ts:35",
-          "duration": 165
-        }
-      ]
-    },
-    {
-      "image": "39076f4630576b3a",
-      "viewport": {
-        "width": 1280,
-        "height": 900
-      },
-      "events": [
-        {
-          "type": "wait",
-          "message": "waitForTimeout 800ms",
-          "source": "tests/list.spec.ts:18",
-          "duration": 933
-        }
-      ]
-    },
-    {
-      "image": "a5253b3fee8eaef6",
-      "viewport": {
-        "width": 1280,
-        "height": 900
-      },
-      "events": [
-        {
-          "type": "wait",
-          "message": "waitForTimeout 50ms",
-          "source": "tests/list.spec.ts:35",
-          "duration": 171
-        }
-      ]
-    },
-    {
-      "image": "6fcb6d6bf69caa8d",
-      "viewport": {
-        "width": 1280,
-        "height": 900
-      },
-      "events": [
-        {
-          "type": "wait",
-          "message": "waitForTimeout 800ms",
-          "source": "tests/list.spec.ts:18",
-          "duration": 941
-        }
-      ]
-    },
-    {
-      "image": "ed169040ab2c922b",
-      "viewport": {
-        "width": 1280,
-        "height": 900
-      },
-      "events": [
-        {
-          "type": "wait",
-          "message": "waitForTimeout 50ms",
-          "source": "tests/list.spec.ts:35",
-          "duration": 166
+          "duration": 150
         },
         {
           "type": "wait",
           "message": "waitForTimeout 800ms",
           "source": "tests/list.spec.ts:18",
-          "duration": 948
+          "duration": 904
         }
       ]
     },
     {
-      "image": "ed51408c4081682b",
+      "image": "f29619b05cd43b05",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/list.spec.ts:35",
+          "duration": 152
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/list.spec.ts:18",
+          "duration": 881
+        }
+      ]
+    },
+    {
+      "image": "97687188ed9ba221",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/list.spec.ts:35",
+          "duration": 151
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/list.spec.ts:18",
+          "duration": 901
+        }
+      ]
+    },
+    {
+      "image": "8da4eb5934cfaec4",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/list.spec.ts:35",
+          "duration": 161
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/list.spec.ts:18",
+          "duration": 907
+        }
+      ]
+    },
+    {
+      "image": "0adb852b1d8080fe",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "events": [
+        {
+          "type": "wait",
+          "message": "waitForTimeout 50ms",
+          "source": "tests/list.spec.ts:35",
+          "duration": 155
+        },
+        {
+          "type": "wait",
+          "message": "waitForTimeout 800ms",
+          "source": "tests/list.spec.ts:18",
+          "duration": 902
+        }
+      ]
+    },
+    {
+      "image": "314007259b8e8b4d",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -254,7 +224,7 @@
             "height": 59
           },
           "source": "tests/list.spec.ts:44",
-          "duration": 264
+          "duration": 233
         }
       ]
     }

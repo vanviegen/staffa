@@ -48,8 +48,8 @@ export interface AutocompleteOptions extends FieldOptions {
 
 A.insertGlobalCss({
 	".s-ac": {
-		// Same light inset field as `.s-input` (see field.ts), derived from the surface.
-		"> .s-control": "display:flex flex-wrap:wrap align-items:center gap:$1 background: color-mix(in oklab, $s-bg, $s-text 4%); color:$s-text border: 1px solid $s-faint; r:$s-radius padding: 0.3em 0.4em; cursor:text; transition: border-color 0.15s, box-shadow 0.15s;",
+		// Same field as `.s-input` (see field.ts), in the surface's own colour.
+		"> .s-control": "display:flex flex-wrap:wrap align-items:center gap:$1 background:$s-bg color:$s-text border: 1px solid $s-faint; r:$s-radius padding: 0.3em 0.4em; cursor:text; transition: border-color 0.15s, box-shadow 0.15s;",
 		"> .s-control:hover": "border-color: color-mix(in oklab, $s-text, $s-bg 55%);",
 		"> .s-control:focus-within": "border-color:$s-accent box-shadow: 0 0 0 3px $s-focus;",
 		"&[aria-invalid=true] > .s-control": "border-color:$s-danger",

@@ -28,26 +28,15 @@ import A from "aberdeen";
  */
 
 /**
- * The subtle single-colour wash a surface is painted with, as a `background:`
- * declaration, at the given angle. A shared constant rather than a `--s-sheen`
- * custom property: `var()`s inside a custom property resolve where it is
- * *defined*, so every surface would get the page's wash instead of its own.
- * The shorthand names `$s-bg` as well as the gradient: a `background:` that
- * gave only an image would reset the colour under it to transparent.
+ * The sheen every accent surface is painted with, as a `background:`
+ * declaration: its colour, lit a little from above. A shared constant rather
+ * than a `--s-sheen` custom property: `var()`s inside a custom property
+ * resolve where it is *defined*, so every surface would get the page's sheen
+ * instead of its own. The shorthand names `$s-bg` as well as the gradient: a
+ * `background:` that gave only an image would reset the colour under it to
+ * transparent.
  */
-const sheen = (angle: string) =>
-	`background: $s-bg linear-gradient(${angle}, color-mix(in oklab, $s-bg, white 9%), color-mix(in oklab, $s-bg, black 9%));`;
-
-/** The surface sheen: the wash every surface (and the page) is painted with. */
-export const SURFACE_SHEEN = sheen("170deg");
-
-/**
- * The same wash, straight down — for panels.ts, where the routed columns and the
- * ground beside them have to look like one continuous surface. An angled gradient
- * takes its extent from the box's *width* as well as its height, so boxes of
- * different widths would paint different slices of it and meet at a visible step.
- */
-export const PANEL_SHEEN = sheen("180deg");
+const SURFACE_SHEEN = "background: $s-bg linear-gradient(color-mix(in oklab, $s-bg, white 14%), $s-bg);";
 
 const STORAGE_KEY = "staffa:darkMode";
 
@@ -96,18 +85,20 @@ export function getDarkMode(allowAuto = false): boolean | undefined {
 // The only mode-dependent thing: the neutral shades and their ink, written
 // straight onto the surfaces (no intermediate palette vars). `:root` is the page
 // (depth 0); each nested `.neutral` steps a shade up, capped at the second level.
+// Plain greys, the brand colour being the only hue, and a surface is lifted
+// toward the light in either mode.
 A(() => {
 	if (getDarkMode()) {
 		A.insertGlobalCss({
-			":root, .s-s.neutral": "--s-bg:#0e0f12 --s-text:#e9eaec",
-			".s-s.neutral": "--s-bg:#191b1f --s-text:#e9eaec",
-			".s-s.neutral .s-s.neutral": "--s-bg:#23262b",
+			":root, .s-s.neutral": "--s-bg:#0f0f12 --s-text:#ececef",
+			".s-s.neutral": "--s-bg:#1a1a1e",
+			".s-s.neutral .s-s.neutral": "--s-bg:#232328",
 		});
 	} else {
 		A.insertGlobalCss({
-			":root, .s-s.neutral": "--s-bg:#eef0f3 --s-text:#1d1f24",
-			".s-s.neutral, .s-s.neutral": "--s-bg:#ffffff --s-text:#1d1f24",
-			".s-s.neutral .s-s.neutral": "--s-bg:#f6f7f9",
+			":root, .s-s.neutral": "--s-bg:#f2f2f4 --s-text:#18181b",
+			".s-s.neutral": "--s-bg:#ffffff",
+			".s-s.neutral .s-s.neutral": "--s-bg:#f6f6f8",
 		});
 	}
 });
@@ -122,14 +113,7 @@ A.insertGlobalCss({
 	// A lightweight reset: bare semantic HTML, with less ugly defaults.
 	"*, *::before, *::after": "box-sizing:border-box",
 	html: "text-size-adjust:100%",
-	// The page wears the same wash as a surface, on a page at least as tall as
-	// what that wash is painted on: <body>'s background is propagated to the
-	// canvas, which covers the whole viewport, while the gradient is still
-	// *sized* from the root box. So a page shorter than the viewport — a bare
-	// spinner while an app boots — would tile its wash down the rest of the
-	// canvas in bands. `dvh`, not `vh`: a mobile viewport that grows as the URL
-	// bar retracts would open a band again.
-	body: "m:0 p:$3 min-height:100dvh line-height:1.5 font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; -webkit-font-smoothing:antialiased text:$s-text " + SURFACE_SHEEN,
+	body: "m:0 p:$3 line-height:1.5 font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; -webkit-font-smoothing:antialiased text:$s-text background:$s-bg",
 	// The contextual link colour: `--s-link` on neutral surfaces, the ink on accent ones.
 	a: "color: $s-link-fg; text-decoration:underline text-underline-offset:2px; transition: color 0.12s, filter 0.12s;",
 	"a:hover": "filter: brightness(1.15)",
@@ -166,6 +150,9 @@ A.insertGlobalCss({
 	hr: "border:0 border-top: 1px solid $s-faint;",
 	"::placeholder": "color: $s-muted; opacity:1",
 	":focus-visible": "outline: 2px solid $s-focus; outline-offset:2px",
+	// Selected text takes a tint of the surface's accent, like the caret and the
+	// form controls (see the `:root, .s-s` rule).
+	"::selection": "background: color-mix(in srgb, $s-accent 28%, transparent)",
 	small: "color:$s-muted font-size:0.9em",
 	// Respect users who prefer less motion: keep transitions essentially instant.
 	"@media (prefers-reduced-motion: reduce)": {
@@ -179,20 +166,21 @@ A.insertGlobalCss({
 		// Shape/effect — single values, reused across components.
 		"--s-radius-sm:6px --s-radius:12px --s-radius-lg:18px " +
 		"--s-focus: color-mix(in srgb, $s-primary 38%, transparent); " +
-		// Brand sweep for the headline mark, the active nav pill, the selected tab.
+		// Brand sweep for the headline mark and the selected tab.
 		"--s-gradient: linear-gradient(135deg, color-mix(in oklab, $s-primary, white 16%), color-mix(in oklab, $s-primary, black 14%));",
 
 	// Neutral surfaces (and the page); their bg/ink come from the mode block above.
 	":root, .s-s.neutral": "--s-accent:$s-primary --s-link-fg:$s-link",
 
-	// Accent surfaces: bright fill, white ink. The bare `:not(.neutral)` holds the
-	// shared defaults; each role below names its own fill.
+	// Accent surfaces: bright fill under the sheen, white ink. The bare
+	// `:not(.neutral)` holds the shared defaults; each role below names its own fill.
 	".s-s:not(.neutral)":
 		"--s-bg:$s-primary " + // Default .s-s to .primary
 		"border:0 " +
 		"--s-text:#eee --s-accent:#fff --s-link-fg:#eef " +
 		"--s-muted: color-mix(in srgb, #fff 70%, transparent); " +
-		"--s-faint: color-mix(in srgb, #fff 30%, transparent);",
+		"--s-faint: color-mix(in srgb, #fff 30%, transparent); " +
+		SURFACE_SHEEN,
 	".s-s.danger": "--s-bg:$s-danger",
 	".s-s.success": "--s-bg:$s-success",
 	".s-s.warning": "--s-bg:$s-warning",
@@ -203,28 +191,31 @@ A.insertGlobalCss({
 	// text/bg pair it resolved to above.
 	":root, .s-s":
 		"--s-muted: color-mix(in oklab, $s-text, $s-bg 42%); " +
-		"--s-faint: color-mix(in oklab, $s-text, $s-bg 80%); " +
-		"color:$s-text accent-color:$s-accent scrollbar-width:thin scrollbar-color: $s-faint transparent;",
-	// Subtle single-colour gradient sheen, painted on every surface (the page
-	// gets its own, up in the reset).
-	".s-s": SURFACE_SHEEN + " r:$s-radius",
-	// A neutral surface owns a hairline border, so a card reads as a card without
-	// any component help. `:where()` keeps it zero-specificity, so a bar that wants
-	// only a divider overrides it with a single plain rule.
-	":where(.s-s.neutral)": "border: 1px solid $s-faint;",
+		"--s-faint: color-mix(in oklab, $s-text, $s-bg 86%); " +
+		"color:$s-text accent-color:$s-accent caret-color:$s-accent scrollbar-width:thin scrollbar-color: $s-faint transparent;",
+	".s-s": "r:$s-radius",
+	// A neutral surface is flat, its own shade with a hairline border, so a card
+	// reads as a card without any component help. `:where()` keeps it
+	// zero-specificity, so a bar that wants only a divider, or none of its fill,
+	// overrides it with a single plain rule.
+	":where(.s-s.neutral)": "background:$s-bg border: 1px solid $s-faint;",
 	".s-s::-webkit-scrollbar, .s-s ::-webkit-scrollbar": "width:10px height:10px",
 	".s-s::-webkit-scrollbar-track, .s-s ::-webkit-scrollbar-track": "background:transparent",
 	".s-s::-webkit-scrollbar-thumb, .s-s ::-webkit-scrollbar-thumb":
 		"background:$s-faint border-radius:99px border: 2px solid transparent; background-clip:padding-box",
 
-	// Elevation: `.shadow`/`.extra-shadow` give a neutral surface a drop shadow and
-	// an accent one a self-coloured glow; tonal/outlined have nothing to lift. A
-	// `.neutral` button stays flat, so segmented groups gain no stray shadows.
-	// `.no-shadow` comes last and needs `!important` to beat the glow rules.
-	".s-s.shadow.neutral:not(.s-btn)": "box-shadow: 0 4px 14px rgba(0,0,0,0.13);",
-	".s-s.extra-shadow.neutral:not(.s-btn)": "box-shadow: 0 18px 50px rgba(0,0,0,0.28);",
-	".s-s.shadow:not(.neutral):not(.tonal):not(.outlined)": "box-shadow: 0 4px 14px color-mix(in srgb, $s-bg 30%, transparent);",
-	".s-s.extra-shadow:not(.neutral):not(.tonal):not(.outlined)": "box-shadow: 0 14px 40px color-mix(in srgb, $s-bg 40%, transparent);",
+	// Elevation: `.shadow`/`.extra-shadow` give a neutral surface a soft, layered
+	// drop shadow — a tight one for its edge, a wide faint one for its lift — and
+	// an accent one a self-coloured glow under a lit top edge; tonal/outlined have
+	// nothing to lift. A `.neutral` button stays flat, so segmented groups gain no
+	// stray shadows. `.no-shadow` comes last and needs `!important` to beat the
+	// glow rules.
+	".s-s.shadow.neutral:not(.s-btn)": "box-shadow: 0 1px 2px rgb(0 0 0 / 0.05), 0 6px 20px -6px rgb(0 0 0 / 0.1);",
+	".s-s.extra-shadow.neutral:not(.s-btn)": "box-shadow: 0 2px 6px rgb(0 0 0 / 0.06), 0 28px 64px -16px rgb(0 0 0 / 0.35);",
+	".s-s.shadow:not(.neutral):not(.tonal):not(.outlined)":
+		"box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.2), 0 1px 2px rgb(0 0 0 / 0.1), 0 4px 14px -4px color-mix(in srgb, $s-bg 60%, transparent);",
+	".s-s.extra-shadow:not(.neutral):not(.tonal):not(.outlined)":
+		"box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.2), 0 2px 4px rgb(0 0 0 / 0.1), 0 14px 36px -8px color-mix(in srgb, $s-bg 60%, transparent);",
 	".s-s.no-shadow": "box-shadow: none !important;",
 
 	// Accent variants: the fill colour becomes the ink, over a soft self-tint

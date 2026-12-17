@@ -74,7 +74,7 @@ S.box({ attrs: ".primary", content: () => { ... } });
 
 Inside any surface (including `:root`), CSS variables hold the background and a set of safe foreground colours: `$s-bg`, `$s-text` (also applied as `color`), `$s-muted`, `$s-accent` (the surface's "pop" — the brand primary on neutral surfaces, the ink on accent ones) and `$s-faint` (hairlines). Use these and components adapt to wherever they're nested.
 
-The colour tokens themselves are mode-independent and settable: `$s-primary` (the one brand colour — it tints the neutrals and defines `.s-s.primary`), `$s-danger`, `$s-success`, `$s-warning` and `$s-link` (also the fill of the `.s-s.link` surface). Links render in `$s-link` on neutral surfaces, in the ink on accent ones.
+The colour tokens themselves are mode-independent and settable: `$s-primary` (the one brand colour — it defines `.s-s.primary`), `$s-danger`, `$s-success`, `$s-warning` and `$s-link` (also the fill of the `.s-s.link` surface). Links render in `$s-link` on neutral surfaces, in the ink on accent ones.
 
 **Borders & shadows.** Neutral surfaces carry a subtle hairline border on their own, so a card looks like a card without any component help. Any surface can be lifted with `.shadow` or `.extra-shadow` — a neutral drop shadow on a neutral surface, a self-coloured glow on an accent one, ignored on `.tonal`/`.outlined`. `.no-shadow` removes a component's built-in shadow:
 
@@ -101,7 +101,7 @@ Staffa includes a lightweight CSS reset that makes bare semantic HTML look a bit
 
 ### Theming
 
-Theming usually starts and ends with setting some CSS variables. Everything derives from the single brand colour `s-primary` (the neutral surface shades are tinted toward it too). Set them through CSS directly, or through Aberdeen:
+Theming usually starts and ends with setting some CSS variables. Everything derives from the single brand colour `s-primary`, the only hue among plain grey neutral surfaces. Set them through CSS directly, or through Aberdeen:
 
 ```ts
 A.cssVars["s-primary"] = "#fdda58";

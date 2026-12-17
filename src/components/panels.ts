@@ -5,7 +5,6 @@ import {
 	circle as dotIcon, pin as pinIcon, pinOff as pinOffIcon,
 	slash as sepIcon, x as closeIcon,
 } from "../icons.js";
-import { PANEL_SHEEN } from "../theme.js";
 import { addContextMenu } from "./menu.js";
 import { scrollStrip, revealInStrip } from "./tabs.js";
 
@@ -447,15 +446,12 @@ A.insertGlobalCss({
 	":root": `--s-panel-ms:${PAGE_MS}ms`,
 	// The clipping viewport the columns slide through; panels are absolutely
 	// positioned inside it, sized and offset from JS (see `layout()`).
-	// `isolation` keeps their z-index layers below the shell's own chrome. It
-	// paints the same PANEL_SHEEN as every panel, so columns and the ground
-	// beside them read as one surface.
+	// `isolation` keeps their z-index layers below the shell's own chrome.
 	// `overflow:clip`, not `hidden`: a hidden box is still a scroll container,
 	// and anything that scrolls it (find-in-page, an in-page anchor) shifts every
 	// column sideways permanently, with nothing to scroll it back.
 	".s-panels":
-		"flex:1 min-width:0 min-height:0 position:relative overflow:clip isolation:isolate " +
-		PANEL_SHEEN,
+		"flex:1 min-width:0 min-height:0 position:relative overflow:clip isolation:isolate",
 	".s-panel": {
 		// The shell knows three motions, and this vocabulary is all of them:
 		// a panel that MOVES slides — every mover in a pass shares this one
@@ -479,11 +475,10 @@ A.insertGlobalCss({
 		// overlap each other (the strip keeps them adjacent, see `layout()`), so
 		// only the fading ones need an order — below, in both directions, per
 		// the classes underneath.
-		// PANEL_SHEEN gives every panel an opaque ground (panels animate over one
-		// another, and two transparent ones mean text sliding over text).
+		// Every panel has the page's ground, opaque: panels animate over one
+		// another, and two transparent ones mean text sliding over text.
 		"&":
-			"position:absolute top:0 bottom:0 left:0 display:flex flex-direction:column " +
-			PANEL_SHEEN + " " +
+			"position:absolute top:0 bottom:0 left:0 display:flex flex-direction:column background:$s-bg " +
 			`z-index:2 transition: transform ${PAGE_MS}ms ease-out, opacity ${PAGE_MS}ms linear;`,
 		// The hairline between two columns, fading at both ends (like the sidebar's
 		// `.s-nav-sep`). Columns tile with no gutter — each brings its own `$3` of

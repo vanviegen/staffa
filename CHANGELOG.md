@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.25.0
+
+- A new default look: plain grey neutrals with the brand colour the only hue, flat surfaces, text fields in their surface's own colour, finer hairlines and softer shadows. Box and dialog headers and footers lie on the box's own colour, and a strip of the brand colour runs along the top of `S.main`'s bar.
+- The current row of a nav or menu sits on a pill tinted with the brand colour, with a short brand bar at its edge and its icon in full brand colour; rows show a band under the pointer.
+- Filled buttons rise a pixel under the pointer, and selected text and the text cursor take the brand colour.
+
 ## 0.24.0
 
 - `S.list`: a list of reactive rows, drawn as you like, that keeps the user's place as rows come and go, groups them under headings, and loads a long list bit by bit as the user scrolls, starting over for a new search.

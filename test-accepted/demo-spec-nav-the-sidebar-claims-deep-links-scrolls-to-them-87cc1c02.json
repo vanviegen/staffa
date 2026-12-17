@@ -4,7 +4,7 @@
   "title": "nav: the sidebar claims deep links, scrolls to them, and leads home",
   "steps": [
     {
-      "image": "38472d9c6455ca61",
+      "image": "552e4d5ba8ba7f99",
       "viewport": {
         "width": 900,
         "height": 320
@@ -18,7 +18,7 @@
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 10ms",
+          "message": "Aberdeen queue took 13ms",
           "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
@@ -36,12 +36,12 @@
             "height": 43
           },
           "source": "tests/demo.spec.ts:718",
-          "duration": 187
+          "duration": 167
         }
       ]
     },
     {
-      "image": "cda5326f496212ae",
+      "image": "5a248c346e060911",
       "viewport": {
         "width": 900,
         "height": 320
@@ -63,7 +63,7 @@
           "box": {
             "x": 325,
             "y": 150,
-            "width": 196,
+            "width": 198,
             "height": 37
           },
           "source": "tests/demo.spec.ts:733",
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "image": "dc7825cc38db6122",
+      "image": "609a2531db3de199",
       "viewport": {
         "width": 900,
         "height": 320
@@ -88,19 +88,19 @@
             "height": 43
           },
           "source": "tests/demo.spec.ts:734",
-          "duration": 214
+          "duration": 207
         },
         {
           "type": "assert",
           "message": "expect attribute value \"aria-current\" \"page\"",
           "box": {
-            "x": 18,
+            "x": 9,
             "y": 224,
-            "width": 164,
+            "width": 181,
             "height": 45
           },
           "source": "tests/demo.spec.ts:735",
-          "duration": 138
+          "duration": 141
         },
         {
           "type": "describe",
@@ -113,16 +113,16 @@
           "box": {
             "x": 59,
             "y": 9,
-            "width": 45,
+            "width": 47,
             "height": 21
           },
           "source": "tests/demo.spec.ts:740",
-          "duration": 138
+          "duration": 130
         }
       ]
     },
     {
-      "image": "3f47306862150669",
+      "image": "46b76e2b0e590c2f",
       "viewport": {
         "width": 900,
         "height": 320
@@ -136,7 +136,7 @@
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 11ms",
+          "message": "Aberdeen queue took 13ms",
           "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
@@ -154,12 +154,12 @@
             "height": 43
           },
           "source": "tests/demo.spec.ts:746",
-          "duration": 227
+          "duration": 213
         }
       ]
     },
     {
-      "image": "4b8b5136d52279dd",
+      "image": "fe4e3bbcece2f3a6",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -178,7 +178,7 @@
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 10ms",
+          "message": "Aberdeen queue took 13ms",
           "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
@@ -196,25 +196,25 @@
             "height": 59
           },
           "source": "tests/demo.spec.ts:754",
-          "duration": 245
+          "duration": 237
         },
         {
           "type": "assert",
           "message": "expect text \"Icons\", \"heart\" (locator('.s-crumb'))",
           "source": "tests/demo.spec.ts:755",
-          "duration": 179
+          "duration": 147
         },
         {
           "type": "assert",
           "message": "expect attribute value \"aria-current\" \"page\"",
           "box": {
-            "x": 18,
+            "x": 9,
             "y": 327,
-            "width": 164,
+            "width": 181,
             "height": 45
           },
           "source": "tests/demo.spec.ts:756",
-          "duration": 185
+          "duration": 176
         },
         {
           "type": "describe",
@@ -227,16 +227,16 @@
           "box": {
             "x": 59,
             "y": 9,
-            "width": 45,
+            "width": 47,
             "height": 21
           },
           "source": "tests/demo.spec.ts:759",
-          "duration": 191
+          "duration": 167
         }
       ]
     },
     {
-      "image": "28894d173af4ed35",
+      "image": "188965983b5d0850",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -252,13 +252,13 @@
             "height": 797
           },
           "source": "tests/demo.spec.ts:761",
-          "duration": 198
+          "duration": 156
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-crumb'))",
           "source": "tests/demo.spec.ts:763",
-          "duration": 2149
+          "duration": 2123
         },
         {
           "type": "assert",
@@ -266,16 +266,16 @@
           "box": {
             "x": 59,
             "y": 30,
-            "width": 153,
+            "width": 157,
             "height": 20
           },
           "source": "tests/demo.spec.ts:764",
-          "duration": 184
+          "duration": 149
         }
       ]
     },
     {
-      "image": "1e0291773bd471a2",
+      "image": "687db275d14f326b",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -307,7 +307,7 @@
             "height": 48
           },
           "source": "tests/demo.spec.ts:768",
-          "duration": 272
+          "duration": 232
         },
         {
           "type": "action",
@@ -319,12 +319,12 @@
             "height": 24
           },
           "source": "tests/demo.spec.ts:769",
-          "duration": 178
+          "duration": 161
         }
       ]
     },
     {
-      "image": "28894d173af4ed35",
+      "image": "188965983b5d0850",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -340,7 +340,7 @@
             "height": 797
           },
           "source": "tests/demo.spec.ts:771",
-          "duration": 212
+          "duration": 176
         },
         {
           "type": "assert",
@@ -348,11 +348,11 @@
           "box": {
             "x": 59,
             "y": 30,
-            "width": 153,
+            "width": 157,
             "height": 20
           },
           "source": "tests/demo.spec.ts:772",
-          "duration": 186
+          "duration": 168
         }
       ]
     }

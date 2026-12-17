@@ -4,7 +4,7 @@
   "title": "panels: columns tile the area, centre in it, and crowd one another out",
   "steps": [
     {
-      "image": "d9a85dc64ffea9b7",
+      "image": "2b98e89662818ba4",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -18,7 +18,7 @@
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 16ms",
+          "message": "Aberdeen queue took 13ms",
           "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
@@ -36,7 +36,7 @@
             "height": 43
           },
           "source": "tests/demo.spec.ts:782",
-          "duration": 317
+          "duration": 207
         },
         {
           "type": "describe",
@@ -47,7 +47,7 @@
           "type": "assert",
           "message": "expect count 0 (locator('.s-panel-actions'))",
           "source": "tests/demo.spec.ts:807",
-          "duration": 2208
+          "duration": 2120
         },
         {
           "type": "assert",
@@ -59,7 +59,7 @@
             "height": 24
           },
           "source": "tests/demo.spec.ts:808",
-          "duration": 246
+          "duration": 167
         },
         {
           "type": "assert",
@@ -67,23 +67,23 @@
           "box": {
             "x": 59,
             "y": 9,
-            "width": 45,
+            "width": 47,
             "height": 21
           },
           "source": "tests/demo.spec.ts:809",
-          "duration": 234
+          "duration": 164
         },
         {
           "type": "assert",
           "message": "expect text \"Panels\"",
           "box": {
-            "x": 18,
+            "x": 9,
             "y": 377,
-            "width": 164,
+            "width": 181,
             "height": 45
           },
           "source": "tests/demo.spec.ts:813",
-          "duration": 250
+          "duration": 154
         },
         {
           "type": "assert",
@@ -91,25 +91,26 @@
           "box": {
             "x": 59,
             "y": 30,
-            "width": 153,
+            "width": 157,
             "height": 20
           },
           "source": "tests/demo.spec.ts:814",
-          "duration": 246
+          "duration": 179
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-crumb'))",
           "source": "tests/demo.spec.ts:815",
-          "duration": 2216
+          "duration": 2134
         }
       ]
     },
     {
-      "gap": "Aim the navigator at Small A — push, from this panel"
+      "gap": "Aim the navigator at Small A — push, from this panel",
+      "source": "tests/demo.spec.ts:53"
     },
     {
-      "image": "d9a85dc64ffea9b7",
+      "image": "2b98e89662818ba4",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -130,12 +131,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 238
+          "duration": 156
         }
       ]
     },
     {
-      "image": "71c326c2931b294a",
+      "image": "b064fbc043ef6767",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -151,7 +152,7 @@
             "height": 797
           },
           "source": "tests/demo.spec.ts:821",
-          "duration": 280
+          "duration": 232
         },
         {
           "type": "assert",
@@ -163,7 +164,7 @@
             "height": 50
           },
           "source": "tests/demo.spec.ts:823",
-          "duration": 209
+          "duration": 142
         },
         {
           "type": "assert",
@@ -175,7 +176,7 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:824",
-          "duration": 211
+          "duration": 150
         },
         {
           "type": "assert",
@@ -187,7 +188,7 @@
             "height": 50
           },
           "source": "tests/demo.spec.ts:826",
-          "duration": 217
+          "duration": 151
         },
         {
           "type": "assert",
@@ -195,31 +196,32 @@
           "box": {
             "x": 59,
             "y": 9,
-            "width": 45,
+            "width": 47,
             "height": 21
           },
           "source": "tests/demo.spec.ts:828",
-          "duration": 216
+          "duration": 165
         },
         {
           "type": "assert",
           "message": "expect text \"Panels\", \"Small A\" (locator('.s-crumb'))",
           "source": "tests/demo.spec.ts:829",
-          "duration": 215
+          "duration": 148
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('header .s-subtitle'))",
           "source": "tests/demo.spec.ts:830",
-          "duration": 2184
+          "duration": 2119
         }
       ]
     },
     {
-      "gap": "Aim the navigator at Small B — push, from this panel"
+      "gap": "Aim the navigator at Small B — push, from this panel",
+      "source": "tests/demo.spec.ts:53"
     },
     {
-      "image": "5f50f03834d6ff08",
+      "image": "0da60df38e7d657a",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -240,12 +242,12 @@
             "height": 32
           },
           "source": "tests/demo.spec.ts:58",
-          "duration": 220
+          "duration": 156
         }
       ]
     },
     {
-      "image": "a98369c7e342c0df",
+      "image": "58843f77f942d5f7",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -261,19 +263,19 @@
             "height": 797
           },
           "source": "tests/demo.spec.ts:837",
-          "duration": 296
+          "duration": 257
         },
         {
           "type": "assert",
           "message": "expect count 3 (locator('.s-panel:not(.s-panel-closing)'))",
           "source": "tests/demo.spec.ts:838",
-          "duration": 184
+          "duration": 141
         },
         {
           "type": "assert",
           "message": "expect count 2 (locator('.s-panel:not(.s-panel-closing):not([inert])'))",
           "source": "tests/demo.spec.ts:839",
-          "duration": 182
+          "duration": 113
         },
         {
           "type": "assert",
@@ -285,30 +287,30 @@
             "height": 43
           },
           "source": "tests/demo.spec.ts:843",
-          "duration": 208
+          "duration": 146
         },
         {
           "type": "assert",
           "message": "expect text \"Panels\", \"Small A\", \"Small B\" (locator('.s-crumb'))",
           "source": "tests/demo.spec.ts:844",
-          "duration": 183
+          "duration": 130
         },
         {
           "type": "assert",
           "message": "expect text \"Small A\", \"Small B\" (locator('.s-crumb.s-crumb-on'))",
           "source": "tests/demo.spec.ts:845",
-          "duration": 179
+          "duration": 152
         },
         {
           "type": "assert",
           "message": "expect text \"/demo/panels\", \"/demo/panels/a\", \"/demo/panels/b ← current\" (getByTestId('stack-list').first().locator('li'))",
           "source": "tests/demo.spec.ts:849",
-          "duration": 197
+          "duration": 145
         }
       ]
     },
     {
-      "image": "7e94343c86ad0f38",
+      "image": "0064d80398d295bb",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -339,7 +341,7 @@
             "height": 797
           },
           "source": "tests/demo.spec.ts:868",
-          "duration": 230
+          "duration": 195
         },
         {
           "type": "assert",
@@ -351,13 +353,13 @@
             "height": 24
           },
           "source": "tests/demo.spec.ts:869",
-          "duration": 186
+          "duration": 155
         },
         {
           "type": "assert",
           "message": "expect count 0 (locator('.s-crumb'))",
           "source": "tests/demo.spec.ts:871",
-          "duration": 2212
+          "duration": 2124
         },
         {
           "type": "assert",
@@ -365,16 +367,16 @@
           "box": {
             "x": 59,
             "y": 30,
-            "width": 153,
+            "width": 157,
             "height": 20
           },
           "source": "tests/demo.spec.ts:872",
-          "duration": 234
+          "duration": 165
         }
       ]
     },
     {
-      "image": "29f4be4dd8388278",
+      "image": "3124d268eb6e386f",
       "viewport": {
         "width": 1600,
         "height": 900
@@ -388,7 +390,7 @@
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 17ms",
+          "message": "Aberdeen queue took 13ms",
           "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
@@ -406,18 +408,18 @@
             "height": 24
           },
           "source": "tests/demo.spec.ts:877",
-          "duration": 257
+          "duration": 185
         },
         {
           "type": "screenshot",
           "message": "large-panel-fills-area",
           "source": "tests/demo.spec.ts:883",
-          "duration": 134
+          "duration": 85
         }
       ]
     },
     {
-      "image": "e9736ee4551cae65",
+      "image": "53ece0a2bcba8c9e",
       "viewport": {
         "width": 1280,
         "height": 900
@@ -436,7 +438,7 @@
         {
           "type": "console",
           "consoleType": "debug",
-          "message": "Aberdeen queue took 16ms",
+          "message": "Aberdeen queue took 13ms",
           "source": "http://localhost:25841/node_modules/aberdeen/dist/src/aberdeen.js:168:13"
         },
         {
@@ -450,40 +452,40 @@
           "box": {
             "x": 758,
             "y": 152,
-            "width": 160,
-            "height": 20
+            "width": 163,
+            "height": 19
           },
           "source": "tests/demo.spec.ts:890",
-          "duration": 228
+          "duration": 186
         },
         {
           "type": "assert",
           "message": "expect count 4 (locator('.s-crumb'))",
           "source": "tests/demo.spec.ts:895",
-          "duration": 166
+          "duration": 142
         },
         {
           "type": "assert",
           "message": "expect text \"Appendix C: methodology, data sources and the small print\"",
           "box": {
-            "x": 757,
+            "x": 769,
             "y": 30,
-            "width": 351,
+            "width": 358,
             "height": 20
           },
           "source": "tests/demo.spec.ts:896",
-          "duration": 182
+          "duration": 151
         },
         {
           "type": "screenshot",
           "message": "crumbs-roomy",
           "source": "tests/demo.spec.ts:898",
-          "duration": 107
+          "duration": 73
         }
       ]
     },
     {
-      "image": "427f7ad4f0e94a62",
+      "image": "f9fe57196c750f4e",
       "viewport": {
         "width": 800,
         "height": 900
@@ -503,12 +505,12 @@
           "type": "screenshot",
           "message": "crumbs-equalised",
           "source": "tests/demo.spec.ts:906",
-          "duration": 133
+          "duration": 108
         }
       ]
     },
     {
-      "image": "12a509810f334abc",
+      "image": "38a3f1f9b62ed078",
       "viewport": {
         "width": 360,
         "height": 800
@@ -534,13 +536,13 @@
             "height": 20
           },
           "source": "tests/demo.spec.ts:910",
-          "duration": 193
+          "duration": 182
         },
         {
           "type": "screenshot",
           "message": "crumbs-floored-scrolling",
           "source": "tests/demo.spec.ts:915",
-          "duration": 69
+          "duration": 57
         }
       ]
     }

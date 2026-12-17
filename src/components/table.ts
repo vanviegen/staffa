@@ -166,7 +166,7 @@ A.insertGlobalCss({
 		"[role=cell], [role=columnheader]": "padding: $2 $3; min-width:0 overflow:hidden text-overflow:ellipsis white-space:nowrap",
 		"[data-align=end]": "text-align:end",
 		"[data-align=center]": "text-align:center",
-		// The header: a raised bar, like a box's.
+		// The header: a raised bar.
 		header: "align-items:center border:0 r:0",
 		"[role=columnheader]": "font-weight:600 font-size:0.85em fg:$s-muted",
 		"[role=columnheader] > button": {
